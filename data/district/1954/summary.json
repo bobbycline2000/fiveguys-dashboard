@@ -1,20 +1,20 @@
 {
   "store_id": "1954",
   "store_name": "FG-1954 Jeffersonville",
-  "generated": "2026-11-28 18:22 ET",
+  "generated": "2026-11-29 18:49 ET",
   "_status": "live CrunchTime KPIs (WTD); Brink/Steritech pending",
   "kpis": {
     "net_sales": {
-      "value": "$17,676",
-      "raw": 17675.95,
+      "value": "$23,639",
+      "raw": 23639.08,
       "label": "Net Sales",
       "source": "CrunchTime",
       "status": "live",
       "window": "WTD"
     },
     "labor_pct": {
-      "value": "22.0%",
-      "raw": 22.0299,
+      "value": "20.4%",
+      "raw": 20.4196,
       "label": "Labor %",
       "source": "CrunchTime",
       "status": "live",
@@ -41,8 +41,8 @@
       "window": "WTD"
     },
     "sales_guest": {
-      "value": "$5.51",
-      "raw": 5.5134,
+      "value": "$5.53",
+      "raw": 5.5283,
       "label": "Sales / Guest",
       "source": "CrunchTime",
       "status": "live",
