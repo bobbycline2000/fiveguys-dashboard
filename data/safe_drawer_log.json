@@ -2287,12 +2287,12 @@
     "safe_mid": 643,
     "d1_mid": 200,
     "d2_mid": 200,
-    "safe_close": 0,
+    "safe_close": 643,
     "d1_close": 0,
     "d2_close": 0,
     "ct_os": -99.05,
     "notes": "",
-    "submitted_at": "2026-11-29T03:47:03.644Z"
+    "submitted_at": "2026-11-29T03:47:06.807Z"
   },
   {
     "date": "2099-01-01",
