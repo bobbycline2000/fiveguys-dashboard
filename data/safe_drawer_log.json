@@ -2285,14 +2285,14 @@
     "d1_open": 200,
     "d2_open": 200,
     "safe_mid": 643,
-    "d1_mid": 0,
+    "d1_mid": 200,
     "d2_mid": 0,
     "safe_close": 0,
     "d1_close": 0,
     "d2_close": 0,
     "ct_os": -99.05,
     "notes": "",
-    "submitted_at": "2026-11-29T03:46:56.737Z"
+    "submitted_at": "2026-11-29T03:47:01.049Z"
   },
   {
     "date": "2099-01-01",
