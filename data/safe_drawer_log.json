@@ -2278,6 +2278,23 @@
     "submitted_at": "2026-11-28T03:51:01.832Z"
   },
   {
+    "date": "2026-11-28",
+    "mgr": "vll",
+    "deposit": 0,
+    "safe_open": 643,
+    "d1_open": 0,
+    "d2_open": 0,
+    "safe_mid": 0,
+    "d1_mid": 0,
+    "d2_mid": 0,
+    "safe_close": 0,
+    "d1_close": 0,
+    "d2_close": 0,
+    "ct_os": -99.05,
+    "notes": "",
+    "submitted_at": "2026-11-29T03:46:47.096Z"
+  },
+  {
     "date": "2099-01-01",
     "mgr": "TEST",
     "deposit": 0,
