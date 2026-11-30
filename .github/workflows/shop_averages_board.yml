@@ -1,0 +1,53 @@
+name: Monday Shop Averages Board (2065)
+
+# Weekly Secret Shop Averages board sheet (Bobby, 2026-11-28).
+# One-page PDF of every active employee's 2026 shop average, red below the
+# 87% standard, emailed to fg2065@estep-co.com for Bobby to print + post on
+# the communications board. Reads shop_onshift_2026.json committed by the
+# daily_dashboard.yml run (10:00 UTC) — so this runs after it.
+
+on:
+  schedule:
+    - cron: "30 12 * * 1"   # 8:30 AM EDT / 7:30 AM EST, Mondays
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests reportlab
+
+      - name: Build + email Shop Averages board
+        env:
+          GRAPH_TENANT_ID:     ${{ secrets.GRAPH_TENANT_ID }}
+          GRAPH_CLIENT_ID:     ${{ secrets.GRAPH_CLIENT_ID }}
+          GRAPH_REFRESH_TOKEN: ${{ secrets.GRAPH_REFRESH_TOKEN }}
+          GRAPH_RT_OUT:        ${{ runner.temp }}/graph_rt.txt
+        run: python scraper/build_shop_averages_board.py --email --force
+
+      # Microsoft rotates the delegated refresh token on exchange — save it so
+      # the daily run's SharePoint fill and tip email keep working.
+      - name: Persist rotated Graph refresh token
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          RT_FILE="${{ runner.temp }}/graph_rt.txt"
+          if [ -s "$RT_FILE" ]; then
+            gh secret set GRAPH_REFRESH_TOKEN --repo "${{ github.repository }}" < "$RT_FILE"
+            echo "GRAPH_REFRESH_TOKEN updated (rotated)."
+            rm -f "$RT_FILE"
+          else
+            echo "No token rotation this run."
+          fi

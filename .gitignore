@@ -55,3 +55,6 @@ data/supwage_*.json
 
 # Indeed employer session tokens (session-scoped, never commit)
 data/indeed_session.json
+
+# Weekly shop averages board PDFs (emailed, not committed)
+data/shop-averages/
