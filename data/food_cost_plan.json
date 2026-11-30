@@ -1,14 +1,14 @@
 {
   "store": "2065",
-  "week_start": "2026-11-16",
-  "week_end": "2026-11-22",
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
   "variance_week_start": "2026-11-16",
   "variance_week_end": "2026-11-22",
-  "cogs_pct_week": 22.4,
-  "cogs_pct_week_label": "2026-11-22",
+  "cogs_pct_week": 24.9,
+  "cogs_pct_week_label": "2026-11-29",
   "cogs_goal_pct": 27.5,
   "total_over": 251.26,
-  "generated": "2026-11-29 18:38 ET",
+  "generated": "2026-11-30 11:50 ET",
   "items": [
     {
       "rank": 1,

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "current_month": "2026-11",
   "current_month_label": "November 2026",
   "store_avg_month": 74.0,
@@ -30,14 +30,6 @@
       "month_n": 1,
       "ytd_avg": 84.9,
       "ytd_n": 8
-    },
-    {
-      "first": "Madelynn",
-      "name": "Madelynn Smith",
-      "month_avg": null,
-      "month_n": 0,
-      "ytd_avg": 95.9,
-      "ytd_n": 11
     },
     {
       "first": "Madison",

@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "source": "CrunchTime Net Chef \u2014 purchasesbygl/location/details + registerSales/summary (GL/purchase basis; see cogs_basis)",
+    "cogs_basis": "Purchase/delivery-date basis, NOT P&L COGS-sold basis. Can swing +/-2-4pts week-to-week on delivery timing; month/quarter track closer.",
+    "item_source": "api_ingredient_level",
+    "category": "Food",
+    "store": "2065",
+    "week_start": "2026-11-23",
+    "week_end": "2026-11-29",
+    "variance_week_start": "2026-11-16",
+    "variance_week_end": "2026-11-22",
+    "month_start": "2026-11-01",
+    "last_month_start": "2026-10-01",
+    "last_month_end": "2026-10-31",
+    "through": "2026-11-29",
+    "pulled": "2026-11-30 07:49 ET",
+    "method": "api+playwright (GL-based, 2026-08-03)"
+  },
+  "cogs_goal_pct": 27.5,
+  "cogs_pct_week": 24.9,
+  "cogs_pct_month": 22.1,
+  "cogs_pct_last_month": 22.8,
+  "variance_to_goal_week": -2.6,
+  "variance_to_goal_month": -5.4,
+  "variance_to_goal_last_mo": -4.7,
+  "items": [
+    {
+      "name": "Cheese",
+      "actual": 427.57,
+      "theoretical": 316.03,
+      "over_dollars": 111.54,
+      "variance_pct": -35.3,
+      "rank": 1
+    },
+    {
+      "name": "Lettuce",
+      "actual": 210.49,
+      "theoretical": 121.61,
+      "over_dollars": 88.88,
+      "variance_pct": -73.1,
+      "rank": 2
+    },
+    {
+      "name": "Bun, Burger",
+      "actual": 919.24,
+      "theoretical": 868.4,
+      "over_dollars": 50.84,
+      "variance_pct": -5.9,
+      "rank": 3
+    },
+    {
+      "name": "Strawberry Marinade",
+      "actual": 44.97,
+      "theoretical": 25.77,
+      "over_dollars": 19.2,
+      "variance_pct": -74.5,
+      "rank": 4
+    },
+    {
+      "name": "Bacon, Raw Sliced",
+      "actual": 364.13,
+      "theoretical": 349.67,
+      "over_dollars": 14.46,
+      "variance_pct": -4.1,
+      "rank": 5
+    },
+    {
+      "name": "Peanut Butter inv",
+      "actual": 27.01,
+      "theoretical": 12.78,
+      "over_dollars": 14.23,
+      "variance_pct": -111.3,
+      "rank": 6
+    },
+    {
+      "name": "Banana Marinade",
+      "actual": 23.63,
+      "theoretical": 9.57,
+      "over_dollars": 14.06,
+      "variance_pct": -146.9,
+      "rank": 7
+    },
+    {
+      "name": "Cup, Shake",
+      "actual": 29.35,
+      "theoretical": 41.41,
+      "over_dollars": -12.06,
+      "variance_pct": 29.1,
+      "rank": 8
+    },
+    {
+      "name": "Potato, Idaho",
+      "actual": 768.32,
+      "theoretical": 819.26,
+      "over_dollars": -50.94,
+      "variance_pct": 6.2,
+      "rank": 9
+    },
+    {
+      "name": "Ground Beef",
+      "actual": 2308.42,
+      "theoretical": 2408,
+      "over_dollars": -99.58,
+      "variance_pct": 4.1,
+      "rank": 10
+    }
+  ],
+  "ranking": "over_dollars_desc"
+}

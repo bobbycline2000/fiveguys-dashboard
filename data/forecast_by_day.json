@@ -1,107 +1,107 @@
 {
   "meta": {
-    "generated": "2026-11-29T18:33:39",
-    "today": "2026-11-29",
-    "this_week_mon": "2026-11-23",
-    "next_week_mon": "2026-11-30",
+    "generated": "2026-11-30T11:47:46",
+    "today": "2026-11-30",
+    "this_week_mon": "2026-11-30",
+    "next_week_mon": "2026-12-07",
     "week_convention": "Mon-Sun"
   },
   "days": [
-    {
-      "date": "2026-11-23",
-      "name": "MON",
-      "forecast": 4210.0,
-      "actual": 4193.88,
-      "is_next_week": false
-    },
-    {
-      "date": "2026-11-24",
-      "name": "TUE",
-      "forecast": 4573.0,
-      "actual": 3837.25,
-      "is_next_week": false
-    },
-    {
-      "date": "2026-11-25",
-      "name": "WED",
-      "forecast": 5240.0,
-      "actual": 5540.45,
-      "is_next_week": false
-    },
-    {
-      "date": "2026-11-26",
-      "name": "THU",
-      "forecast": 0.0,
-      "actual": null,
-      "is_next_week": false
-    },
-    {
-      "date": "2026-11-27",
-      "name": "FRI",
-      "forecast": 5757.0,
-      "actual": 4104.37,
-      "is_next_week": false
-    },
-    {
-      "date": "2026-11-28",
-      "name": "SAT",
-      "forecast": 5250.0,
-      "actual": 5963.13,
-      "is_next_week": false
-    },
-    {
-      "date": "2026-11-29",
-      "name": "SUN",
-      "forecast": 5010.0,
-      "actual": 855.74,
-      "is_next_week": false
-    },
     {
       "date": "2026-11-30",
       "name": "MON",
       "forecast": 3693.0,
       "actual": null,
-      "is_next_week": true
+      "is_next_week": false
     },
     {
       "date": "2026-12-01",
       "name": "TUE",
       "forecast": 4206.0,
       "actual": null,
-      "is_next_week": true
+      "is_next_week": false
     },
     {
       "date": "2026-12-02",
       "name": "WED",
       "forecast": 4871.0,
       "actual": null,
-      "is_next_week": true
+      "is_next_week": false
     },
     {
       "date": "2026-12-03",
       "name": "THU",
       "forecast": 4595.0,
       "actual": null,
-      "is_next_week": true
+      "is_next_week": false
     },
     {
       "date": "2026-12-04",
       "name": "FRI",
       "forecast": 5703.0,
       "actual": null,
-      "is_next_week": true
+      "is_next_week": false
     },
     {
       "date": "2026-12-05",
       "name": "SAT",
       "forecast": 5311.0,
       "actual": null,
-      "is_next_week": true
+      "is_next_week": false
     },
     {
       "date": "2026-12-06",
       "name": "SUN",
       "forecast": 5567.0,
+      "actual": null,
+      "is_next_week": false
+    },
+    {
+      "date": "2026-12-07",
+      "name": "MON",
+      "forecast": 3849.0,
+      "actual": null,
+      "is_next_week": true
+    },
+    {
+      "date": "2026-12-08",
+      "name": "TUE",
+      "forecast": 4179.0,
+      "actual": null,
+      "is_next_week": true
+    },
+    {
+      "date": "2026-12-09",
+      "name": "WED",
+      "forecast": 4897.0,
+      "actual": null,
+      "is_next_week": true
+    },
+    {
+      "date": "2026-12-10",
+      "name": "THU",
+      "forecast": 4617.0,
+      "actual": null,
+      "is_next_week": true
+    },
+    {
+      "date": "2026-12-11",
+      "name": "FRI",
+      "forecast": 5746.0,
+      "actual": null,
+      "is_next_week": true
+    },
+    {
+      "date": "2026-12-12",
+      "name": "SAT",
+      "forecast": 5887.0,
+      "actual": null,
+      "is_next_week": true
+    },
+    {
+      "date": "2026-12-13",
+      "name": "SUN",
+      "forecast": 5508.0,
       "actual": null,
       "is_next_week": true
     }

@@ -222,5 +222,33 @@
   "2026-12-06": {
     "forecast": 5567.0,
     "actual": null
+  },
+  "2026-12-07": {
+    "forecast": 3849.0,
+    "actual": null
+  },
+  "2026-12-08": {
+    "forecast": 4179.0,
+    "actual": null
+  },
+  "2026-12-09": {
+    "forecast": 4897.0,
+    "actual": null
+  },
+  "2026-12-10": {
+    "forecast": 4617.0,
+    "actual": null
+  },
+  "2026-12-11": {
+    "forecast": 5746.0,
+    "actual": null
+  },
+  "2026-12-12": {
+    "forecast": 5887.0,
+    "actual": null
+  },
+  "2026-12-13": {
+    "forecast": 5508.0,
+    "actual": null
   }
 }
