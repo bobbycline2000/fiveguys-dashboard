@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T06:51:57",
+  "generated": "2026-11-30T23:14:25",
   "window_start": "2026-11-02",
   "window_end": "2026-11-30",
   "employees": [
@@ -9,9 +9,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-11-29",
+      "last_worked": "2026-11-30",
       "first_seen_in_window": "2026-11-03",
-      "hours_window": 125.5,
+      "hours_window": 132.9,
       "role": "Manager"
     },
     {
@@ -31,9 +31,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-11-29",
+      "last_worked": "2026-11-30",
       "first_seen_in_window": "2026-11-02",
-      "hours_window": 148.7,
+      "hours_window": 156.8,
       "role": "Manager"
     },
     {
@@ -42,9 +42,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-11-29",
+      "last_worked": "2026-11-30",
       "first_seen_in_window": "2026-11-02",
-      "hours_window": 161.1,
+      "hours_window": 164.1,
       "role": "Manager"
     },
     {
@@ -97,9 +97,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-11-29",
+      "last_worked": "2026-11-30",
       "first_seen_in_window": "2026-11-21",
-      "hours_window": 28.8,
+      "hours_window": 30.5,
       "role": "Crew"
     },
     {
@@ -108,9 +108,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-11-28",
+      "last_worked": "2026-11-30",
       "first_seen_in_window": "2026-11-02",
-      "hours_window": 109.1,
+      "hours_window": 110.9,
       "role": "Crew"
     },
     {
@@ -152,9 +152,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-11-29",
+      "last_worked": "2026-11-30",
       "first_seen_in_window": "2026-11-28",
-      "hours_window": 11.4,
+      "hours_window": 16.8,
       "role": "Crew"
     },
     {
@@ -163,9 +163,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-11-29",
+      "last_worked": "2026-11-30",
       "first_seen_in_window": "2026-11-02",
-      "hours_window": 156.9,
+      "hours_window": 164.0,
       "role": "Crew"
     },
     {
@@ -174,9 +174,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-11-29",
+      "last_worked": "2026-11-30",
       "first_seen_in_window": "2026-11-18",
-      "hours_window": 67.9,
+      "hours_window": 71.1,
       "role": "Crew"
     },
     {
@@ -207,9 +207,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-11-29",
+      "last_worked": "2026-11-30",
       "first_seen_in_window": "2026-11-04",
-      "hours_window": 126.2,
+      "hours_window": 132.8,
       "role": "Crew"
     },
     {
