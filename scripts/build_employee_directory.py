@@ -16,7 +16,6 @@ EMPLOYEES = [
     ("Alexandra Campbell",         "(502) 926-9757", "Shift Leader"),
     ("Anthony Pirtle",             "(502) 938-5182", "Shift Leader"),
     ("Cortez Brown",               "(502) 599-4837", "Shift Leader"),
-    ("Madelynn Smith",             "(502) 938-3999", "Shift Leader"),
     ("Madison Cureton",            "(502) 938-9208", "Shift Leader"),
     ("Rusul Kadhim",               "(502) 656-9660", "Shift Leader"),
     ("Vicki Lucey",                "(502) 701-9597", "Shift Leader"),
@@ -34,7 +33,7 @@ EMPLOYEES = [
     ("Samuel Muradas",             "(305) 458-0475", "Crew"),
     ("Zack Whitten",               "(502) 422-9088", "Crew"),
     ("Hannah Dorilas",             "(502) 658-0951", "Starting"),
-    ("Laura Logan",                "(502) 379-2480", "Starting"),
+    ("Laura Logan",                "(502) 379-2480", "Crew"),
 ]
 
 
