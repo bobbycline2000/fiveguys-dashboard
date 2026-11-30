@@ -25,7 +25,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install requests reportlab
+        run: pip install requests reportlab openpyxl
 
       - name: Build + email Shop Averages board
         env:
