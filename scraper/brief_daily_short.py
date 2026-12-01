@@ -230,8 +230,11 @@ def _section_shops() -> list[str]:
     out = ["## 🛒 Secret Shops", ""]
     ls = (sp.get("latest_shops") or [None])[0]
     if ls:
-        out.append(f"Latest: **{ls['date'][5:]} {ls['meal_period']} — {ls['score']:.0f}%** · "
-                   f"Month avg **{sp.get('store_avg_month', '—')}%** ({sp.get('shop_count_month', 0)}) · "
+        # 1st of the month: no shops yet -> never print "None%" (audit 2026-12-01).
+        _mo = sp.get("store_avg_month")
+        _mo_txt = f"Month avg **{_mo}%** ({sp.get('shop_count_month', 0)})" if _mo is not None \
+            else "Month avg: no shops yet this month"
+        out.append(f"Latest: **{ls['date'][5:]} {ls['meal_period']} — {ls['score']:.0f}%** · {_mo_txt} · "
                    f"YTD **{sp.get('store_avg_ytd', '—')}%**")
         # Every shop lists who was on shift, any score (shop-names-in-brief rule; audit 2026-11-26).
         names = [(o.get("name") if isinstance(o, dict) else o) for o in ls.get("on_shift") or []]
@@ -351,10 +354,16 @@ def _section_action(categorized: dict) -> list[str]:
         body = re.sub(r"\s+", " ", em.get("body") or em.get("snippet") or "").strip()
         body = re.split(r"\b(Thanks,|Thank you,|Thank You,|From: |HR Generalist)", body)[0].strip()
         body = re.sub(r"\[(image|cid:)[^\]]*\]", "", body).strip()
+        # Jeni re-sends the same reminder to each store group: list it once (audit 2026-12-01).
+        if any(body[:200] and body[:200] in i for i in items):
+            continue
         items.append(f"🧑‍💼 **HR — {em.get('subject', '')}:** {body[:400]}{'…' if len(body) > 400 else ''}")
     for em in categorized.get("Finance / Deposits", []):
         items.append(f"💵 **Deposits:** {em.get('subject', '')}")
     for em in categorized.get("Secret Shop", []):
+        # Corporate weekly "Secret Shopper Winners" award blast is not a store action (audit 2026-12-01).
+        if "secret shopper winners" in em.get("subject", "").lower():
+            continue
         items.append(f"🛒 {em.get('subject', '')}")
     # FoodLogiQ / Steritech land in other categories; managers must see them (audit 2026-11-22).
     for cat, ems in categorized.items():

@@ -1,23 +1,16 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-11-30 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-01 by the daily brief audit.*
 
-**Jeff's site visit (11/27): "very good visit." Finish anything still open today:**
-- **Clean:** splatter on the BOH wall above the ice machine; sweep under the BOH racks; inside of BOH + line trash cans; chef base gaskets; shake cooler filter; peeling sticker inside the fryer hood.
-- **Organize:** shake brushes in the gray tote, under the shake cabinet. Pull loose strings off the lobby potato bags. **Delivery date on every Oreo bag.** Keep mushroom/onion water at the right level. Replace the bent-tip BOH knife.
-- **Post an "ICE OUT OF ORDER" sign on the Coke machine** and **post the Shop Tracker on the info board.**
+**Jeff's 11/27 visit: all items fixed and reported to Jeff + Brad (11/30). Brad: "I appreciate your follow through."** They're on the daily walk now: **BOH wall above the ice machine, under the racks, trash can insides, chef base gaskets, shake cooler filter, shake brushes in the gray tote, Oreo bags dated, mushroom/onion water level.** Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
-**Holidays & Deliveries**
-- **Christmas Eve: close at 4 PM. Christmas Day: closed. New Year's Eve and Day: regular hours.**
+**Holidays**
+- **Christmas Eve: close at 4 PM. Christmas Day: closed.** Olo and delivery apps switch automatically. **New Year's Eve and Day: regular hours.**
 
 **Promotions**
-- **Online-only BOGO burger code ends TODAY (Mon 11/30).** **The code does not work on the POS**, so send guests to the app or website.
-- **$10 Bonus Card** (gift cards bought online, Nov 27–Dec 1): it's digital, so key it in. **1 per transaction.** It doesn't work on 3rd-party orders, tips, gift cards or with other discounts. Good through Feb 28.
-- **Shake Hacks starts Mon Dec 7.** The first register board panel was defective, so a **replacement panel is shipping. Hold all Shake Hacks materials until it arrives**, then peel off the old panel, put on the new one, add the strips and make sure they stick. **No new panel by 12/7? Don't put the board up; tell Bobby.** Goal: **5 more shakes a day.**
+- **Shake Hacks starts Mon Dec 7.** **Hold ALL materials (board, panel, strips, window cling) until the replacement panel arrives.** Then peel the old panel off, put the new one on, add the strips, check they hold. **No panel by 12/7? Don't put the board up; tell Bobby.** No new POS button: ring it as a regular shake with the mix-ins. Combos: PB + Chocolate + Bacon · Salted Caramel + Coffee + Oreo · Chocolate + Strawberry + Oreo. Goal: **5 more shakes a day.**
+- **$10 Bonus Cards are redeemable through Feb 28.** Digital, **key it in.** **1 per transaction**, takes $10 off the subtotal. Not on 3rd-party orders, tips, gift cards or with other discounts. No cash back.
 - **3rd-party promos through Dec 31:** dollars off orders over $30, plus a free shake or regular fry.
-
-**HR**
-- **Open enrollment closes TODAY (Mon 11/30) at 5 PM.** Everyone on Jeni's list (including Kayla) must **log in and elect or waive**, or they have no 2027 coverage. **Vicki is handled:** Jeni will waive her benefits for her Fri or Mon.
 
 **Brad & Jeff's Standards**
 - **Crew labor 20% or under.** Schedules out **Monday by 5 PM**, built from CrunchTime forecasts. **Keep the Daily Report current every day, forecasts included.**
@@ -26,18 +19,20 @@
 - **FGU 0% overdue.** Bonuses depend on it.
 - **Steritech 100%, MMCCA under 10.** Every bread bag dated in 2 spots, date labels on the **side** of containers, no unapproved chemicals in the building.
 
-**Kitchen (Patty Press 11/23)**
-- **Cut potatoes: shake off the extra water before they go in the white buckets.** Use the perforated tub so water drains out. Less water = better fries, less oil used.
+**Kitchen & Tools (Patty Press 11/23 + 11/30)**
+- **Cut potatoes: shake off the extra water before the white buckets.** Use the perforated tub.
+- **New CrunchTime report: Labor > Reports > Employee Attendance.** Shows no-shows, late-ins, early-ins and late-outs with the dollar cost. **Sort by Shift Value Variance and run it weekly.**
+- **Zendesk:** Open/Close Store tickets now auto-fill "Turn on/off delivery."
 - **Gift card display racks are on backorder.** Keep ordering through The Howard Company in OnTrack.
 
 **Open Items at Dixie**
-- **11/25 Lunch secret shop scored 20%** (month avg now 74%). **Debrief Alexandra, Vicki, Lidy and Rodolfo today if not done.** Greet, upsell fries/drink/shake, tickets under 6 minutes.
-- **Payroll needs a pay card for Daiden Gray.** Send it to Victoria Barkhimer (payroll) right away.
-- **Laura Logan is on the schedule (worked 11/28–29).** Make sure she's **added to FGU** and started on training.
-- **Alex's certification paperwork went to Jeff 11/27** (videos 100%). Waiting on Jeff.
-- **Steritech self-assessment 11/27: 96, 0 critical, 2 non-critical.** Pull the report and fix the 2 items.
-- **KPI (rolling quarter thru 11/12):** Dixie is **#2 of 12 in the district** (overall rank 305). Weak spots: **Secret shop 84.9 and ticket times 80%.** Strong: CC/100K 12.7, FSA 99, CSAT 4.4.
-- **One probe is out for repair. Use the backup probe.** If the tablet or internet goes down, **do paper temp logs every hour.**
+- **11/25 Lunch secret shop scored 20%.** **Debrief Alexandra, Vicki, Lidy and Rodolfo if not done.** Greet, upsell fries/drink/shake, tickets under 6 minutes.
+- **New hires not in FGU yet: Rodolfo (overdue), Samuel, Laura, Hannah, Daiden.** Get them added and started.
+- **Payroll needs a pay card for Daiden Gray.** Send it to Victoria Barkhimer if not done.
+- **Vicki's benefits login:** company identifier is **EstepandCo** (from Jeni).
+- **Alex's certification paperwork is with Jeff** (since 11/27).
+- **Steritech self-assessment 11/27: 96, 2 non-critical.** Fix the 2 items.
+- **One probe is out for repair. Use the backup probe.** Tablet or internet down? **Paper temp logs every hour.**
 - **Secret shop names:** answer the office's request the **same day**, or the crew's payout gets held.
 
-**Scams:** we never refund over the phone, and fake PAR or delivery-partner callers are active. **Olo orders for a single bottle of water are fraud: mark them Fraud in Olo.**
+**Scams:** never refund over the phone. Fake PAR/POS callers ask for catering refunds, and fake delivery-partner callers ask drivers to "call for security." **Log the number and tell Bobby/Jeff.** Holiday gift card scams are up. **Olo orders for a single bottle of water are fraud: mark them Fraud in Olo.**

@@ -1,6 +1,6 @@
-- **Today (Mon 11/30):** last day of the online-only BOGO code, and **open enrollment closes at 5 PM.**
-- **Tue 12/1:** last day of the $10 Bonus Card (gift cards bought online). Potato freight up 12%, ground beef down slightly.
-- **Thu 12/3, 11 AM:** Market Force webinar on secret shops + guest surveys (Q3 results).
-- **Mon 12/7 Shake Hacks starts.** Hold the signs until the replacement register panel arrives.
-- **Christmas Eve: close 4 PM. Christmas Day: closed.**
-- **2027 sales calendar** (it comes in the holiday signage package): keep it posted and current in the office.
+- **Thu 12/3, 11 AM:** Market Force webinar on secret shops + guest surveys (Q3 results), about 30 minutes.
+- **Mon 12/7: Shake Hacks starts.** Board goes up only once the replacement panel arrives.
+- **Thu 12/24 Christmas Eve: close 4 PM. Fri 12/25 Christmas: closed.**
+- **New Year's Eve and Day: regular hours.**
+- **Costs:** potato freight +12% (about +$30/week) through Feb 28; ground beef down slightly; fuel surcharge forecast up in Q1.
+- **2027 sales calendar** (comes in the holiday signage package): keep it posted in the office.
