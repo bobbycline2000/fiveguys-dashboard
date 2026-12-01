@@ -1,41 +1,41 @@
 {
-  "as_of": "2026-11-30",
-  "current_month": "2026-11",
-  "current_month_label": "November 2026",
-  "store_avg_month": 74.0,
+  "as_of": "2026-12-01",
+  "current_month": "2026-12",
+  "current_month_label": "December 2026",
+  "store_avg_month": null,
   "store_avg_ytd": 83.3,
-  "shop_count_month": 6,
+  "shop_count_month": 0,
   "shop_count_ytd": 65,
   "managers": [
     {
       "first": "Alexandra",
       "name": "Alexandra Campbell",
-      "month_avg": 60.0,
-      "month_n": 2,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 73.3,
       "ytd_n": 3
     },
     {
       "first": "Anthony",
       "name": "Anthony Pirtle",
-      "month_avg": 100.0,
-      "month_n": 2,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 87.4,
       "ytd_n": 18
     },
     {
       "first": "Cortez",
       "name": "Cortez Brown",
-      "month_avg": 92.0,
-      "month_n": 1,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 84.9,
       "ytd_n": 8
     },
     {
       "first": "Madison",
       "name": "Madison Cureton",
-      "month_avg": 83.0,
-      "month_n": 4,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 82.4,
       "ytd_n": 40
     },
@@ -50,8 +50,8 @@
     {
       "first": "Vicki",
       "name": "Vicki Lucey",
-      "month_avg": 66.7,
-      "month_n": 3,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 82.1,
       "ytd_n": 23
     }
@@ -60,16 +60,16 @@
     {
       "first": "Katherine",
       "name": "Katherine Valentin",
-      "month_avg": 76.0,
-      "month_n": 2,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 88.0,
       "ytd_n": 4
     },
     {
       "first": "Mykenize",
       "name": "Mykenize Milledge",
-      "month_avg": 90.0,
-      "month_n": 2,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 87.5,
       "ytd_n": 11
     },
@@ -84,32 +84,32 @@
     {
       "first": "Ailen",
       "name": "Ailen Gonzalez Cardero",
-      "month_avg": 77.3,
-      "month_n": 3,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 85.2,
       "ytd_n": 22
     },
     {
       "first": "Lidy",
       "name": "Lidy Henry",
-      "month_avg": 50.0,
-      "month_n": 2,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 85.1,
       "ytd_n": 32
     },
     {
       "first": "Javeh",
       "name": "Javeh Goodman",
-      "month_avg": 100.0,
-      "month_n": 1,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 83.4,
       "ytd_n": 8
     },
     {
       "first": "Robert",
       "name": "Robert Muncy Jr",
-      "month_avg": 80.0,
-      "month_n": 1,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 82.2,
       "ytd_n": 4
     },
@@ -124,32 +124,32 @@
     {
       "first": "Francisco",
       "name": "Francisco Llorente Mejias",
-      "month_avg": 66.0,
-      "month_n": 2,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 81.1,
       "ytd_n": 38
     },
     {
       "first": "Emanuela",
       "name": "Emanuela Kamara",
-      "month_avg": 83.0,
-      "month_n": 4,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 80.0,
       "ytd_n": 21
     },
     {
       "first": "Rodolfo",
       "name": "Rodolfo Trujillo",
-      "month_avg": 66.0,
-      "month_n": 4,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 71.2,
       "ytd_n": 5
     },
     {
       "first": "Samuel",
       "name": "Samuel Muradas",
-      "month_avg": 52.0,
-      "month_n": 1,
+      "month_avg": null,
+      "month_n": 0,
       "ytd_avg": 52.0,
       "ytd_n": 1
     }
