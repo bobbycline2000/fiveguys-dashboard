@@ -1,6 +1,6 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-12-01 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-03 by the daily brief audit.*
 
 **Jeff's 11/27 visit: all items fixed and reported to Jeff + Brad (11/30). Brad: "I appreciate your follow through."** They're on the daily walk now: **BOH wall above the ice machine, under the racks, trash can insides, chef base gaskets, shake cooler filter, shake brushes in the gray tote, Oreo bags dated, mushroom/onion water level.** Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
@@ -17,6 +17,8 @@
 - **Ticket times:** call it out at **6 minutes**, keep them **under 8.** Over 10 minutes costs 20 points. **4 of every 6 shops are at dinner.**
 - **"No ticket, no taco":** every employee meal gets rung in. Crew can't have shakes with burgers.
 - **FGU 0% overdue.** Bonuses depend on it.
+- **Winter readiness (Brad 12/2): snow shovels and ice melt on site ASAP.** Need shovels? Tell Jeff. **Order ice melt on the next PFG truck.**
+- **All Market GM Call: Thursdays 2:30–3:30 PM (Teams), through Jan 14.** GM on the call.
 - **Steritech 100%, MMCCA under 10.** Every bread bag dated in 2 spots, date labels on the **side** of containers, no unapproved chemicals in the building.
 
 **Kitchen & Tools (Patty Press 11/23 + 11/30)**
@@ -33,6 +35,7 @@
 - **Alex's certification paperwork is with Jeff** (since 11/27).
 - **Steritech self-assessment 11/27: 96, 2 non-critical.** Fix the 2 items.
 - **One probe is out for repair. Use the backup probe.** Tablet or internet down? **Paper temp logs every hour.**
+- **ComplianceMate support ticket ("closed Thursday 11/26") is waiting on us.** Reply to it, or let it close if the Thanksgiving day is fixed.
 - **Secret shop names:** answer the office's request the **same day**, or the crew's payout gets held.
 
 **Scams:** never refund over the phone. Fake PAR/POS callers ask for catering refunds, and fake delivery-partner callers ask drivers to "call for security." **Log the number and tell Bobby/Jeff.** Holiday gift card scams are up. **Olo orders for a single bottle of water are fraud: mark them Fraud in Olo.**
