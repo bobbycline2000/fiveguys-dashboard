@@ -1,20 +1,20 @@
 {
   "store_id": "1704",
   "store_name": "FG-1704 Shelbyville Road",
-  "generated": "2026-12-02 08:11 ET",
+  "generated": "2026-12-03 12:48 ET",
   "_status": "live CrunchTime KPIs (WTD); Brink/Steritech pending",
   "kpis": {
     "net_sales": {
-      "value": "$8,343",
-      "raw": 8343.09,
+      "value": "$13,124",
+      "raw": 13123.79,
       "label": "Net Sales",
       "source": "CrunchTime",
       "status": "live",
       "window": "WTD"
     },
     "labor_pct": {
-      "value": "21.3%",
-      "raw": 21.3353,
+      "value": "19.4%",
+      "raw": 19.4072,
       "label": "Labor %",
       "source": "CrunchTime",
       "status": "live",
@@ -34,15 +34,15 @@
     },
     "cash_os": {
       "value": "$0",
-      "raw": 0.0,
+      "raw": 0.03,
       "label": "Cash O/S",
       "source": "CrunchTime",
       "status": "live",
       "window": "WTD"
     },
     "sales_guest": {
-      "value": "$5.64",
-      "raw": 5.641,
+      "value": "$5.62",
+      "raw": 5.6206,
       "label": "Sales / Guest",
       "source": "CrunchTime",
       "status": "live",
