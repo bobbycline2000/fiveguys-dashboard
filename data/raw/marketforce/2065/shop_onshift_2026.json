@@ -7550,5 +7550,161 @@
     ]
    }
   ]
+ },
+ "21008971": {
+  "date": "2026-11-29",
+  "meal_period": "Dinner",
+  "score": 100.0,
+  "window": [
+   16.0,
+   19.0
+  ],
+  "window_source": "knowledgeforce",
+  "on_shift": [
+   {
+    "name": "Alexandra Campbell",
+    "ct_name": "Campbell, Alexandra",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      12.08,
+      15.35
+     ],
+     [
+      15.8,
+      20.0
+     ]
+    ]
+   },
+   {
+    "name": "Cortez Brown",
+    "ct_name": "Brown, Cortez",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      12.03,
+      15.5
+     ],
+     [
+      16.03,
+      20.08
+     ]
+    ]
+   },
+   {
+    "name": "Madison Cureton",
+    "ct_name": "Cureton, Madison",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      14.8,
+      23.15
+     ]
+    ]
+   },
+   {
+    "name": "Vicki Lucey",
+    "ct_name": "Lucey, Vicki",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      7.02,
+      10.53
+     ],
+     [
+      10.95,
+      16.33
+     ]
+    ]
+   },
+   {
+    "name": "Daiden Gray",
+    "ct_name": "Gray, Daiden",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      7.98,
+      10.4
+     ],
+     [
+      10.95,
+      14.47
+     ],
+     [
+      14.62,
+      16.27
+     ]
+    ]
+   },
+   {
+    "name": "Francisco Llorente Mejias",
+    "ct_name": "Llorente Mejias, Francisco",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      14.98,
+      17.6
+     ],
+     [
+      17.93,
+      23.13
+     ]
+    ]
+   },
+   {
+    "name": "Katherine Valentin",
+    "ct_name": "Valentin, Katherine",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      16.97,
+      18.62
+     ],
+     [
+      19.18,
+      23.15
+     ]
+    ]
+   },
+   {
+    "name": "Maylin Hernandez Rodriguez",
+    "ct_name": "Hernandez Rodriguez, Maylin",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      14.98,
+      18.0
+     ],
+     [
+      18.25,
+      23.13
+     ]
+    ]
+   },
+   {
+    "name": "Rodolfo Trujillo",
+    "ct_name": "Trujillo, Rodolfo",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      17.05,
+      19.03
+     ],
+     [
+      19.57,
+      23.13
+     ]
+    ]
+   }
+  ]
  }
 }

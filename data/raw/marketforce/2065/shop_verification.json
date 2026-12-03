@@ -2427,5 +2427,122 @@
         ]
       }
     ]
+  },
+  "21008971": {
+    "date": "2026-11-29",
+    "meal_period": "Dinner",
+    "score": 100.0,
+    "visit_window_bucket": null,
+    "visit_window_hours": [
+      16.0,
+      19.0
+    ],
+    "verification_status": "UNVERIFIED-EXACT-TIME",
+    "exact_time": null,
+    "exact_time_source": null,
+    "verification_note": "KnowledgeForce does not expose a numeric visit timestamp anywhere in the shop payload (confirmed by full-text search across all comment/narrative fields and the page header) -- only a 2.5-3hr Time-In bucket. The 'Cashier' free-text answer (Q64) names who was working the register at the moment of the visit and is treated as a direct on-clock confirmation when that person's CrunchTime punch overlaps the bucket at all. Everyone else who merely overlaps the bucket (without full coverage or being the named cashier) is listed as an unverified candidate, not silently dropped and not auto-credited.",
+    "cashier_raw": null,
+    "cashier_resolved": null,
+    "cashier_confirmed_on_clock": false,
+    "confirmed_on_clock": [
+      "Madison"
+    ],
+    "unverified_candidates": [
+      {
+        "employee": "Brown, Cortez - E2065352109",
+        "intervals": [
+          [
+            12.033333333333333,
+            15.5
+          ],
+          [
+            16.033333333333335,
+            20.083333333333332
+          ]
+        ]
+      },
+      {
+        "employee": "Gray, Daiden - E2065361085",
+        "intervals": [
+          [
+            7.983333333333333,
+            10.4
+          ],
+          [
+            10.95,
+            14.466666666666667
+          ],
+          [
+            14.616666666666667,
+            16.266666666666666
+          ]
+        ]
+      },
+      {
+        "employee": "Hernandez Rodriguez, Maylin - E2065286918",
+        "intervals": [
+          [
+            14.983333333333333,
+            18.0
+          ],
+          [
+            18.25,
+            23.133333333333333
+          ]
+        ]
+      },
+      {
+        "employee": "Llorente Mejias, Francisco - E2065292376",
+        "intervals": [
+          [
+            14.983333333333333,
+            17.6
+          ],
+          [
+            17.933333333333334,
+            23.133333333333333
+          ]
+        ]
+      },
+      {
+        "employee": "Lucey, Vicki - E047592186",
+        "intervals": [
+          [
+            7.016666666666667,
+            10.533333333333333
+          ],
+          [
+            10.95,
+            16.333333333333332
+          ]
+        ]
+      },
+      {
+        "employee": "Trujillo, Rodolfo - E2065359120",
+        "intervals": [
+          [
+            17.05,
+            19.033333333333335
+          ],
+          [
+            19.566666666666666,
+            23.133333333333333
+          ]
+        ]
+      },
+      {
+        "employee": "Valentin, Katherine - E2065357246",
+        "intervals": [
+          [
+            16.966666666666665,
+            18.616666666666667
+          ],
+          [
+            19.183333333333334,
+            23.15
+          ]
+        ]
+      }
+    ]
   }
 }

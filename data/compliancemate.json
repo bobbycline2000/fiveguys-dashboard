@@ -1,12 +1,12 @@
 {
   "meta": {
-    "date": "2026-12-01",
-    "generated": "12/02/2026 at 08:14 AM",
+    "date": "2026-12-02",
+    "generated": "12/03/2026 at 12:18 PM",
     "location": "2065",
     "status": "ok",
     "source": "api"
   },
-  "overall_pct": 55,
+  "overall_pct": 50,
   "lists": [
     {
       "name": "11AM: Time and Temp",
@@ -49,14 +49,14 @@
       "raw": "PM Pre-Shift Check\n100% | 100%"
     },
     {
-      "name": "Tuesday Milkshake Cleaning Check",
+      "name": "Milkshake Pump Cleaning Check",
       "pct": 100,
-      "raw": "Tuesday Milkshake Cleaning Check\n100% | 100%"
+      "raw": "Milkshake Pump Cleaning Check\n100% | 100%"
     },
     {
       "name": "Closing Checklist",
-      "pct": 100,
-      "raw": "Closing Checklist\n100% | 100%"
+      "pct": 0,
+      "raw": "Closing Checklist\n0% | 0%"
     },
     {
       "name": "Pre Open",
