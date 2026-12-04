@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T06:13:46",
+  "generated": "2026-12-04T18:51:15",
   "window_start": "2026-11-02",
   "window_end": "2026-12-04",
   "employees": [
@@ -53,9 +53,9 @@
       "positions": [
         "General Manager-Salary"
       ],
-      "last_worked": "2026-12-03",
+      "last_worked": "2026-12-04",
       "first_seen_in_window": "2026-11-02",
-      "hours_window": 203.0,
+      "hours_window": 204.1,
       "role": "Manager"
     },
     {
@@ -75,9 +75,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-03",
+      "last_worked": "2026-12-04",
       "first_seen_in_window": "2026-11-03",
-      "hours_window": 179.1,
+      "hours_window": 185.8,
       "role": "Manager"
     },
     {
@@ -152,9 +152,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-02",
+      "last_worked": "2026-12-04",
       "first_seen_in_window": "2026-11-28",
-      "hours_window": 22.7,
+      "hours_window": 27.7,
       "role": "Crew"
     },
     {
@@ -163,9 +163,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-03",
+      "last_worked": "2026-12-04",
       "first_seen_in_window": "2026-11-02",
-      "hours_window": 177.4,
+      "hours_window": 182.9,
       "role": "Crew"
     },
     {
@@ -207,9 +207,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-03",
+      "last_worked": "2026-12-04",
       "first_seen_in_window": "2026-11-04",
-      "hours_window": 146.9,
+      "hours_window": 149.1,
       "role": "Crew"
     },
     {
