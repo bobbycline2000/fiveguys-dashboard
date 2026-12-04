@@ -1,6 +1,6 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-12-03 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-04 by the daily brief audit.*
 
 **Jeff's 11/27 visit: all items fixed and reported to Jeff + Brad (11/30). Brad: "I appreciate your follow through."** They're on the daily walk now: **BOH wall above the ice machine, under the racks, trash can insides, chef base gaskets, shake cooler filter, shake brushes in the gray tote, Oreo bags dated, mushroom/onion water level.** Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
@@ -25,6 +25,7 @@
 - **Cut potatoes: shake off the extra water before the white buckets.** Use the perforated tub.
 - **New CrunchTime report: Labor > Reports > Employee Attendance.** Shows no-shows, late-ins, early-ins and late-outs with the dollar cost. **Sort by Shift Value Variance and run it weekly.**
 - **Zendesk:** Open/Close Store tickets now auto-fill "Turn on/off delivery."
+- **Potatoes may arrive in a wider, shorter temporary bag** (corporate alert 12/3). Same weight, same count: accept the delivery. Gone by Dec 31.
 - **Gift card display racks are on backorder.** Keep ordering through The Howard Company in OnTrack.
 
 **Open Items at Dixie**

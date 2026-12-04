@@ -1,6 +1,5 @@
-- **Thu 12/3, 11 AM:** Market Force webinar on secret shops + guest surveys (Q3 results), about 30 minutes.
 - **Mon 12/7: Shake Hacks starts.** Board goes up only once the replacement panel arrives.
-- **Thu 12/3, 2:30 PM:** All Market GM Call (Teams), every Thursday through Jan 14.
+- **Thu 12/10, 2:30 PM:** All Market GM Call (Teams), every Thursday through Jan 14.
 - **Thu 12/24 Christmas Eve: close 4 PM. Fri 12/25 Christmas: closed.** New Year's Eve and Day: regular hours.
 - **Costs:** potato freight +12% (about +$30/week) through Feb 28; ground beef down slightly; fuel surcharge forecast up in Q1.
 - **2027 sales calendar** (comes in the holiday signage package): keep it posted in the office.
