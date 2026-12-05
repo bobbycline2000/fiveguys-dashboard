@@ -13,7 +13,7 @@
     "last_month_start": "2026-11-01",
     "last_month_end": "2026-11-30",
     "through": "2026-12-04",
-    "pulled": "2026-12-05 14:41 ET",
+    "pulled": "2026-12-05 14:59 ET",
     "method": "api+playwright (GL-based, 2026-08-03)"
   },
   "cogs_goal_pct": 27.5,
