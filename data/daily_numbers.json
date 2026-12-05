@@ -1,7 +1,7 @@
 {
   "store_id": "2065",
   "month": "December 2026",
-  "generated": "2026-12-04 18:51 ET",
+  "generated": "2026-12-05 18:45 ET",
   "rows": [
     {
       "day": 1,
@@ -43,18 +43,25 @@
       "day": 4,
       "date": "2026-12-04",
       "empty": false,
+      "net_sales": 5834.88,
+      "labor_pct": 15.58,
+      "labor_hours": 82.72,
+      "guests": 1049,
+      "sales_guest": 5.56,
+      "discounts": 242.37,
+      "cash_os": 0.0
+    },
+    {
+      "day": 5,
+      "date": "2026-12-05",
+      "empty": false,
       "net_sales": null,
       "labor_pct": null,
       "labor_hours": null,
       "guests": null,
       "sales_guest": null,
       "discounts": null,
-      "cash_os": -89.36
-    },
-    {
-      "day": 5,
-      "date": "2026-12-05",
-      "empty": true
+      "cash_os": -75.25
     },
     {
       "day": 6,
@@ -188,11 +195,11 @@
     }
   ],
   "totals": {
-    "net_sales": 9476.98,
-    "discounts": 394.07,
-    "labor_hours": 127.3,
+    "net_sales": 15311.86,
+    "discounts": 636.44,
+    "labor_hours": 210.02,
     "cash_os": 0.0,
-    "avg_labor_pct": 16.92,
-    "days_with_data": 2
+    "avg_labor_pct": 16.47,
+    "days_with_data": 3
   }
 }

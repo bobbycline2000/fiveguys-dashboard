@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-03",
-  "labor_percent": 17.7811,
-  "labor_dollars": 835.28,
-  "actual_hours": 71.04,
-  "scheduled_hours": 72.0,
-  "avg_hourly_wage": 11.76,
-  "labor_percent_wtd": 19.2761,
-  "labor_dollars_wtd": 3434.64,
-  "actual_hours_wtd": 276.97,
+  "date": "2026-12-04",
+  "labor_percent": 15.5784,
+  "labor_dollars": 909.16,
+  "actual_hours": 82.7,
+  "scheduled_hours": 83.25,
+  "avg_hourly_wage": 10.99,
+  "labor_percent_wtd": 18.364,
+  "labor_dollars_wtd": 4343.8,
+  "actual_hours_wtd": 357.88,
   "hourly_breakdown": [
     {
       "label": "11A",
       "hour_24": 11,
-      "labor_percent": 18.6
+      "labor_percent": 31.6
     },
     {
       "label": "12P",
       "hour_24": 12,
-      "labor_percent": 18.2
+      "labor_percent": 12.0
     },
     {
       "label": "1P",
       "hour_24": 13,
-      "labor_percent": 47.1
+      "labor_percent": 15.1
     }
   ],
   "meta": {
     "source": "crunchtime_api",
-    "pulled_at": "2026-12-04T18:46:20",
-    "calc_id_yesterday": 5
+    "pulled_at": "2026-12-05T18:40:23",
+    "calc_id_yesterday": 6
   }
 }
