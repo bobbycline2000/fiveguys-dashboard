@@ -978,5 +978,10 @@
     "business_date": "2026-12-04",
     "over_short": 0.0,
     "captured_at": "2026-12-05T18:45:04"
+  },
+  {
+    "business_date": "2026-12-05",
+    "over_short": 50.0,
+    "captured_at": "2026-12-06T18:40:05"
   }
 ]
