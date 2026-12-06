@@ -2335,7 +2335,7 @@
     "safe_open": 636,
     "d1_open": 200,
     "d2_open": 200,
-    "safe_mid": 0,
+    "safe_mid": 636,
     "d1_mid": 0,
     "d2_mid": 0,
     "safe_close": 0,
@@ -2343,7 +2343,7 @@
     "d2_close": 0,
     "ct_os": -337.55,
     "notes": "",
-    "submitted_at": "2026-12-06T04:00:00.756Z"
+    "submitted_at": "2026-12-06T04:00:04.504Z"
   },
   {
     "date": "2099-01-01",
