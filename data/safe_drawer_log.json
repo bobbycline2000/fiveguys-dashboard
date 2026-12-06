@@ -2340,10 +2340,10 @@
     "d2_mid": 200,
     "safe_close": 636,
     "d1_close": 200,
-    "d2_close": 0,
+    "d2_close": 200,
     "ct_os": -337.55,
     "notes": "",
-    "submitted_at": "2026-12-06T04:00:17.528Z"
+    "submitted_at": "2026-12-06T04:00:20.801Z"
   },
   {
     "date": "2099-01-01",
