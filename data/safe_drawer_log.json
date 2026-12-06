@@ -2329,6 +2329,23 @@
     "submitted_at": "2026-12-03T15:27:41.546Z"
   },
   {
+    "date": "2026-12-05",
+    "mgr": "VLL",
+    "deposit": 0,
+    "safe_open": 636,
+    "d1_open": 0,
+    "d2_open": 0,
+    "safe_mid": 0,
+    "d1_mid": 0,
+    "d2_mid": 0,
+    "safe_close": 0,
+    "d1_close": 0,
+    "d2_close": 0,
+    "ct_os": -337.55,
+    "notes": "",
+    "submitted_at": "2026-12-06T03:59:52.088Z"
+  },
+  {
     "date": "2099-01-01",
     "mgr": "TEST",
     "deposit": 0,
