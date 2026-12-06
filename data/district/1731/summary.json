@@ -1,20 +1,20 @@
 {
   "store_id": "1731",
   "store_name": "FG-1731 Outer Loop",
-  "generated": "2026-12-05 18:53 ET",
+  "generated": "2026-12-06 18:50 ET",
   "_status": "live CrunchTime KPIs (WTD); Brink/Steritech pending",
   "kpis": {
     "net_sales": {
-      "value": "$23,655",
-      "raw": 23654.95,
+      "value": "$29,431",
+      "raw": 29430.65,
       "label": "Net Sales",
       "source": "CrunchTime",
       "status": "live",
       "window": "WTD"
     },
     "labor_pct": {
-      "value": "18.4%",
-      "raw": 18.364,
+      "value": "18.3%",
+      "raw": 18.2563,
       "label": "Labor %",
       "source": "CrunchTime",
       "status": "live",
@@ -33,16 +33,16 @@
       "status": "pending"
     },
     "cash_os": {
-      "value": "$0",
-      "raw": 0.03,
+      "value": "-$50",
+      "raw": -49.97,
       "label": "Cash O/S",
       "source": "CrunchTime",
       "status": "live",
       "window": "WTD"
     },
     "sales_guest": {
-      "value": "$5.62",
-      "raw": 5.6174,
+      "value": "$5.61",
+      "raw": 5.6091,
       "label": "Sales / Guest",
       "source": "CrunchTime",
       "status": "live",
