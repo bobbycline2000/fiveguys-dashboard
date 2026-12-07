@@ -97,5 +97,106 @@
    ]
   ],
   "written": "2026-11-25T13:34"
+ },
+ "2026-12-06": {
+  "red": [
+   "Variances",
+   "QTD Labor",
+   "OT Hours",
+   "Labor all in with tax",
+   "Shops QTD",
+   "Shops previous Q"
+  ],
+  "rows": [
+   [
+    "COST OF GOODS",
+    "Actual COGS %: 23.92%  | Target: 27.5%  | Variance: -0.81% (goal -0.50% or better)  | Supplies 1.16%  | QTD COGS 26.17%",
+    "Red: Variances -0.81% vs -0.50% or better. Work the top 3 variance items below daily; MOD recounts Big Six on Thursday; verify every truck invoice vs received.",
+    "Bobby Cline",
+    "12/13/2026",
+    "Not Started"
+   ],
+   [
+    "COGS \u2014 TOP VARIANCE ITEM #1",
+    "Item: none over theoretical",
+    "\u2014",
+    "Bobby Cline",
+    "12/13/2026",
+    "On Track \u2014 maintain"
+   ],
+   [
+    "COGS \u2014 TOP VARIANCE ITEM #2",
+    "Item: none over theoretical",
+    "\u2014",
+    "Bobby Cline",
+    "12/13/2026",
+    "On Track \u2014 maintain"
+   ],
+   [
+    "COGS \u2014 TOP VARIANCE ITEM #3",
+    "Item: none over theoretical",
+    "\u2014",
+    "Bobby Cline",
+    "12/13/2026",
+    "On Track \u2014 maintain"
+   ],
+   [
+    "LABOR",
+    "Actual labor %: all-in 24.75% | hourly 18.40% | QTD 25.98%  | Budget / target: all-in 24%, hourly 19-20%, QTD 22%  | Variance: 0.75% (~$259)",
+    "Red: QTD Labor 25.98% vs 22%, Labor all in with tax 24.75% vs 24%. Cut ~$259 (~19 crew hrs at ~$14/hr) from next week's Teamworx schedule against forecast. MOD sends early cuts in slow hours (2-4 PM, after 8 PM). GM checks labor vs sales daily in CT.",
+    "Bobby Cline",
+    "12/13/2026",
+    "Not Started"
+   ],
+   [
+    "OVERTIME",
+    "Hours / team members affected: 7.93 hrs total \u2014 Maylin Hernandez Rodriguez 5.85 hrs, Vicki Lucey 1.63 hrs, Francisco Llorente Mejias 0.45 hrs",
+    "Schedule Maylin Hernandez Rodriguez, Vicki Lucey, Francisco Llorente Mejias at or under 38 hrs. GM checks Time Detail on Thursday and sends anyone near 40 home early. Target ZERO OT.",
+    "Bobby Cline",
+    "12/10/2026",
+    "Not Started"
+   ],
+   [
+    "COMPLIANCE MATE",
+    "Completion / outstanding items: Cmate 100.0%, short completions 0, milkshake pics 100%, Steritech \u2014, criticals \u2014",
+    "All CM tasks complete. GM spot-checks CM each morning.",
+    "Bobby Cline",
+    "12/13/2026",
+    "On Track \u2014 maintain"
+   ],
+   [
+    "SHOPPER / SECRET SHOP",
+    "Latest score: no shop this week  | Opportunities: none  | Week 100%, QTD 86.38%, prev Q 77.13%",
+    "Shop score under 87% \u2014 full SMART plan per shop (build_shop_action_plan.py). Previous quarter shops 77.13% vs 87% \u2014 closed quarter; hold QTD above 87% to recover.",
+    "Bobby Cline",
+    "12/13/2026",
+    "Not Started"
+   ],
+   [
+    "AMM CHECKLIST",
+    "Completion: AM/PM 100%, Midshift 100%  | Open items: none",
+    "AMM complete. Opening manager keeps it done before open.",
+    "Bobby Cline",
+    "12/13/2026",
+    "On Track \u2014 maintain"
+   ],
+   [
+    "STAFFING / TEAM READINESS",
+    "Open positions / attendance concerns: roster 20 (1 new hires not on the clock yet); FGU overdue \u2014; CSP \u2014",
+    "Confirm weekend coverage Friday; keep FGU at 0 overdue.",
+    "Bobby Cline",
+    "12/11/2026",
+    "On Track \u2014 maintain"
+   ],
+   [
+    "FOLLOW-UP / WEEK-END REVIEW",
+    "Results vs. plan: First week of the plan \u2014 baseline set.",
+    "Review this plan with Jeff Reiss on the Monday call; carry anything still red into next week with a new owner/date.",
+    "Bobby Cline",
+    "12/14/2026",
+    "Not Started"
+   ]
+  ],
+  "written": "2026-12-07T11:05"
  }
 }
