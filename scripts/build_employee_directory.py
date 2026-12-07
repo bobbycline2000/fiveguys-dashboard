@@ -17,7 +17,6 @@ EMPLOYEES = [
     ("Anthony Pirtle",             "(502) 938-5182", "Shift Leader"),
     ("Cortez Brown",               "(502) 599-4837", "Shift Leader"),
     ("Madison Cureton",            "(502) 938-9208", "Shift Leader"),
-    ("Rusul Kadhim",               "(502) 656-9660", "Shift Leader"),
     ("Vicki Lucey",                "(502) 701-9597", "Shift Leader"),
     ("Ailen Gonzalez Cardero",     "(407) 334-3088", "Crew"),
     ("Daiden Gray",                "(502) 910-0842", "Crew"),

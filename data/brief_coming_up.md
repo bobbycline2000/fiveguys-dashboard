@@ -1,4 +1,4 @@
-- **Mon 12/7: Shake Hacks starts.** Board goes up only once the replacement panel arrives.
+- **Shake Hacks live Dec 7 – Jan 24.** Window cling down Jan 25; register board stays.
 - **Thu 12/10, 2:30 PM:** All Market GM Call (Teams), every Thursday through Jan 14.
 - **Thu 12/24 Christmas Eve: close 4 PM. Fri 12/25 Christmas: closed.** New Year's Eve and Day: regular hours.
 - **Costs:** potato freight +12% (about +$30/week) through Feb 28; ground beef down slightly; fuel surcharge forecast up in Q1.
