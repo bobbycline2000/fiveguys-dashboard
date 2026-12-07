@@ -1,29 +1,16 @@
 {
   "store": "2065",
-  "date": "2026-11-30",
-  "day_of_week": "Monday",
-  "generated_at": "2026-12-01T10:26:20.413196-04:00",
+  "date": "2026-12-06",
+  "day_of_week": "Sunday",
+  "generated_at": "2026-12-07T06:52:55.230505-04:00",
   "schedule": {
-    "date": "2026-11-30",
-    "day_of_week": null,
-    "am_manager": "(Teamworx unavailable)",
-    "pm_manager": "(Teamworx unavailable)",
-    "shift_change_manager": "(Teamworx unavailable)"
+    "date": "2026-12-06",
+    "day_of_week": "Sunday",
+    "am_manager": "Vicki Lucey",
+    "pm_manager": "Madison Cureton",
+    "shift_change_manager": "Anthony Pirtle"
   },
-  "missing_count": 1,
-  "missing_items": [
-    {
-      "date": "2026-11-30",
-      "day_of_week": "Monday",
-      "category": "CHECKLIST",
-      "shift": "N/A",
-      "task_name": "Closing Checklist",
-      "status": "MISSED",
-      "required_pct": 0,
-      "all_pct": 0,
-      "manager": "(Teamworx unavailable)",
-      "manager_basis": "pm_manager (closing task)"
-    }
-  ],
-  "markdown": "### \ud83c\udf21\ufe0f Missing Time & Temps & Checklists \u2014 Monday 2026-11-30\n**1 missed/incomplete** (AM mgr: (Teamworx unavailable) \u00b7 PM mgr: (Teamworx unavailable))\n\n- **Checklist: Closing Checklist** \u2014 MISSED \u2192 **(Teamworx unavailable)**\n"
+  "missing_count": 0,
+  "missing_items": [],
+  "markdown": "### \ud83c\udf21\ufe0f Missing Time & Temps & Checklists \u2014 Sunday 2026-12-06\n\u2705 All temps and checklists complete. Clean day.\n"
 }
