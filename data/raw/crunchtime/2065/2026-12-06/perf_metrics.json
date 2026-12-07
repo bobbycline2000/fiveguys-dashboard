@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "report_date": "2026-12-06",
+    "report_display": "Sunday, December 6, 2026",
+    "generated": "12/7/2026 at 7:36 PM"
+  },
+  "sales": {
+    "net": 5118.4,
+    "net_week": 34549.05,
+    "ly": null,
+    "ly_week": null,
+    "forecast": 5567.0,
+    "forecast_week": 33946.0,
+    "vs_ly": null,
+    "vs_ly_week": null,
+    "vs_forecast": -448.60000000000036,
+    "per_guest": null,
+    "per_guest_week": null
+  },
+  "labor": {
+    "cost": null,
+    "cost_week": null,
+    "pct": null,
+    "pct_week": null,
+    "actual_hours": null,
+    "actual_hours_week": null,
+    "sched_hours": null,
+    "sched_hours_week": null,
+    "hours_variance": null,
+    "productivity": null,
+    "productivity_week": null,
+    "hours_var": null
+  },
+  "cash": {
+    "over_short": null
+  },
+  "comps": [],
+  "raw": {
+    "Actual Net Sales": {
+      "day": "$5,118.40",
+      "week": "$34,549.05"
+    },
+    "Forecasted Sales": {
+      "day": "$5,567.00",
+      "week": "$33,946.00"
+    }
+  }
+}

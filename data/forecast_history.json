@@ -225,7 +225,7 @@
   },
   "2026-12-07": {
     "forecast": 3849.0,
-    "actual": null
+    "actual": 2566.58
   },
   "2026-12-08": {
     "forecast": 4179.0,
@@ -249,6 +249,34 @@
   },
   "2026-12-13": {
     "forecast": 5508.0,
+    "actual": null
+  },
+  "2026-12-14": {
+    "forecast": 3969.0,
+    "actual": null
+  },
+  "2026-12-15": {
+    "forecast": 3794.0,
+    "actual": null
+  },
+  "2026-12-16": {
+    "forecast": 5251.0,
+    "actual": null
+  },
+  "2026-12-17": {
+    "forecast": 4592.0,
+    "actual": null
+  },
+  "2026-12-18": {
+    "forecast": 5266.0,
+    "actual": null
+  },
+  "2026-12-19": {
+    "forecast": 5974.0,
+    "actual": null
+  },
+  "2026-12-20": {
+    "forecast": 5757.0,
     "actual": null
   }
 }

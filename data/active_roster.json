@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T05:55:38",
+  "generated": "2026-12-07T23:41:55",
   "window_start": "2026-11-09",
   "window_end": "2026-12-07",
   "employees": [
@@ -9,9 +9,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-05",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 121.0,
+      "hours_window": 128.5,
       "role": "Manager"
     },
     {
@@ -20,9 +20,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-06",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-12",
-      "hours_window": 134.7,
+      "hours_window": 135.4,
       "role": "Manager"
     },
     {
@@ -31,9 +31,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-01",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 127.8,
+      "hours_window": 136.5,
       "role": "Manager"
     },
     {
@@ -53,9 +53,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-06",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 155.9,
+      "hours_window": 159.4,
       "role": "Manager"
     },
     {
@@ -66,7 +66,7 @@
       ],
       "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 173.0,
+      "hours_window": 184.5,
       "role": "Manager"
     },
     {
@@ -77,7 +77,7 @@
       ],
       "last_worked": "2026-12-06",
       "first_seen_in_window": "2026-11-10",
-      "hours_window": 158.8,
+      "hours_window": 160.2,
       "role": "Manager"
     },
     {
@@ -86,9 +86,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-06",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 74.5,
+      "hours_window": 75.0,
       "role": "Crew"
     },
     {
@@ -97,9 +97,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-05",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-21",
-      "hours_window": 48.0,
+      "hours_window": 49.8,
       "role": "Crew"
     },
     {
@@ -108,9 +108,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-06",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 109.1,
+      "hours_window": 110.8,
       "role": "Crew"
     },
     {
@@ -152,9 +152,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-04",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-28",
-      "hours_window": 27.7,
+      "hours_window": 32.2,
       "role": "Crew"
     },
     {
@@ -174,9 +174,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-06",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-18",
-      "hours_window": 113.7,
+      "hours_window": 116.5,
       "role": "Crew"
     },
     {
@@ -207,9 +207,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-06",
+      "last_worked": "2026-12-07",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 134.9,
+      "hours_window": 141.8,
       "role": "Crew"
     },
     {
@@ -242,9 +242,9 @@
       "position": "Shift Leader-Hourly",
       "shifts": [
         "07:05-10:39",
-        "10:49-16:05"
+        "10:49-17:30"
       ],
-      "hours": 8.84
+      "hours": 10.25
     },
     {
       "name": "Emanuela Kamara",

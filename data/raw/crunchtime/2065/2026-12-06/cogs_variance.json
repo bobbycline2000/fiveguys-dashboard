@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "source": "CrunchTime Net Chef \u2014 purchasesbygl/location/details + registerSales/summary (GL/purchase basis; see cogs_basis)",
+    "cogs_basis": "Purchase/delivery-date basis, NOT P&L COGS-sold basis. Can swing +/-2-4pts week-to-week on delivery timing; month/quarter track closer.",
+    "item_source": "api_ingredient_level",
+    "category": "Food",
+    "store": "2065",
+    "week_start": "2026-11-30",
+    "week_end": "2026-12-06",
+    "variance_week_start": "2026-11-30",
+    "variance_week_end": "2026-11-30",
+    "month_start": "2026-12-01",
+    "last_month_start": "2026-11-01",
+    "last_month_end": "2026-11-30",
+    "through": "2026-12-06",
+    "pulled": "2026-12-07 19:38 ET",
+    "method": "api+playwright (GL-based, 2026-08-03)"
+  },
+  "cogs_goal_pct": 27.5,
+  "cogs_pct_week": 20.3,
+  "cogs_pct_month": 23.4,
+  "cogs_pct_last_month": 21.4,
+  "variance_to_goal_week": -7.2,
+  "variance_to_goal_month": -4.1,
+  "variance_to_goal_last_mo": -6.1,
+  "items": [
+    {
+      "name": "Shake Mix",
+      "actual": 42.02,
+      "theoretical": 30.12,
+      "over_dollars": 11.9,
+      "variance_pct": -39.5,
+      "rank": 1
+    },
+    {
+      "name": "Cajun Season",
+      "actual": 23.69,
+      "theoretical": 14.28,
+      "over_dollars": 9.41,
+      "variance_pct": -65.9,
+      "rank": 2
+    },
+    {
+      "name": "Peanut Butter inv",
+      "actual": 10.55,
+      "theoretical": 1.83,
+      "over_dollars": 8.72,
+      "variance_pct": -476.5,
+      "rank": 3
+    },
+    {
+      "name": "Cup, Shake",
+      "actual": -3.77,
+      "theoretical": 4.81,
+      "over_dollars": -8.58,
+      "variance_pct": 178.4,
+      "rank": 4
+    },
+    {
+      "name": "Topping, Fudge Bittersweet / NEW Chocolate Fudge Sauce",
+      "actual": -9.19,
+      "theoretical": 1.72,
+      "over_dollars": -10.91,
+      "variance_pct": 634.3,
+      "rank": 5
+    },
+    {
+      "name": "Mushroom Pcs",
+      "actual": 0,
+      "theoretical": 13.56,
+      "over_dollars": -13.56,
+      "variance_pct": 100,
+      "rank": 6
+    },
+    {
+      "name": "Tomatoes, Fresh",
+      "actual": 17,
+      "theoretical": 33.49,
+      "over_dollars": -16.49,
+      "variance_pct": 49.2,
+      "rank": 7
+    },
+    {
+      "name": "Lettuce",
+      "actual": -4.73,
+      "theoretical": 16.46,
+      "over_dollars": -21.19,
+      "variance_pct": 128.7,
+      "rank": 8
+    },
+    {
+      "name": "Pickles",
+      "actual": -6.82,
+      "theoretical": 15.22,
+      "over_dollars": -22.04,
+      "variance_pct": 144.8,
+      "rank": 9
+    },
+    {
+      "name": "Strawberry Marinade",
+      "actual": -35.59,
+      "theoretical": 3.79,
+      "over_dollars": -39.38,
+      "variance_pct": 1039.0,
+      "rank": 10
+    }
+  ],
+  "ranking": "over_dollars_desc"
+}
