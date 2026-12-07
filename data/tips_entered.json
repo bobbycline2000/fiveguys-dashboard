@@ -40,5 +40,12 @@
     "rows": 17,
     "total": 636.03,
     "verified": true
+  },
+  "12/06/2026": {
+    "enteredAt": "2026-12-07T06:04:06",
+    "expected": 691.14,
+    "rows": 16,
+    "total": 691.14,
+    "verified": true
   }
 }
