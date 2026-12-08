@@ -1,48 +1,102 @@
 {
   "meta": {
-    "report_date": "2026-12-06",
-    "report_display": "Sunday, December 6, 2026",
-    "generated": "12/7/2026 at 8:01 PM"
+    "report_date": "2026-12-07",
+    "report_display": "Monday, December 7, 2026",
+    "generated": "12/8/2026 at 1:41 PM"
   },
   "sales": {
-    "net": 5118.4,
-    "net_week": 34549.05,
-    "ly": null,
-    "ly_week": null,
-    "forecast": 5567.0,
-    "forecast_week": 33946.0,
-    "vs_ly": null,
-    "vs_ly_week": null,
-    "vs_forecast": -448.60000000000036,
-    "per_guest": null,
-    "per_guest_week": null
+    "net": 4601.0,
+    "net_week": 4601.0,
+    "ly": 3581.0,
+    "ly_week": 3581.0,
+    "forecast": 3849.0,
+    "forecast_week": 3849.0,
+    "vs_ly": 1020.0,
+    "vs_ly_week": 1020.0,
+    "vs_forecast": 752.0,
+    "per_guest": 5.52,
+    "per_guest_week": 5.52
   },
   "labor": {
-    "cost": null,
-    "cost_week": null,
-    "pct": null,
-    "pct_week": null,
-    "actual_hours": null,
-    "actual_hours_week": null,
-    "sched_hours": null,
-    "sched_hours_week": null,
+    "cost": 824.0,
+    "cost_week": 824.0,
+    "pct": 17.91,
+    "pct_week": 17.91,
+    "actual_hours": 160.0,
+    "actual_hours_week": 160.0,
+    "sched_hours": 77.5,
+    "sched_hours_week": 77.5,
     "hours_variance": null,
-    "productivity": null,
-    "productivity_week": null,
+    "productivity": 50.0,
+    "productivity_week": 50.0,
     "hours_var": null
   },
   "cash": {
-    "over_short": null
+    "over_short": 0.0
   },
-  "comps": [],
+  "comps": [
+    {
+      "name": "Comps and Discounts",
+      "day": "$31.76",
+      "week": "$31.76"
+    }
+  ],
   "raw": {
     "Actual Net Sales": {
-      "day": "$5,118.40",
-      "week": "$34,549.05"
+      "day": "$4,601",
+      "week": "$4,601"
+    },
+    "Last Year Same Day": {
+      "day": "$3,581",
+      "week": "$3,581"
     },
     "Forecasted Sales": {
-      "day": "$5,567.00",
-      "week": "$33,946.00"
+      "day": "$3,849",
+      "week": "$3,849"
+    },
+    "Net Sales to Last Year": {
+      "day": "$1,020",
+      "week": "$1,020"
+    },
+    "Actual Labor": {
+      "day": "$824",
+      "week": "$824"
+    },
+    "Hours Variance": {
+      "day": "",
+      "week": ""
+    },
+    "Labor % of Net Sales": {
+      "day": "17.91%",
+      "week": "17.91%"
+    },
+    "Total Cash Over/Short": {
+      "day": "$0.00",
+      "week": "$0.00"
+    },
+    "Comps and Discounts": {
+      "day": "$31.76",
+      "week": "$31.76"
+    },
+    "Sales / Guest": {
+      "day": "$5.52",
+      "week": "$5.52"
+    },
+    "Labor Productivity": {
+      "day": "$50",
+      "week": "$50"
+    },
+    "Actual Hours": {
+      "day": "160",
+      "week": "160"
+    },
+    "Scheduled Hours": {
+      "day": "77.50",
+      "week": "77.50"
+    },
+    "Guest Count": {
+      "day": "699",
+      "week": "$5.51"
     }
   }
 }

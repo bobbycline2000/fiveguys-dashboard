@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "report_date": "2026-12-07",
+    "report_display": "Monday, December 7, 2026",
+    "generated": "12/8/2026 at 1:41 PM"
+  },
+  "sales": {
+    "net": 4601.0,
+    "net_week": 4601.0,
+    "ly": 3581.0,
+    "ly_week": 3581.0,
+    "forecast": 3849.0,
+    "forecast_week": 3849.0,
+    "vs_ly": 1020.0,
+    "vs_ly_week": 1020.0,
+    "vs_forecast": 752.0,
+    "per_guest": 5.52,
+    "per_guest_week": 5.52
+  },
+  "labor": {
+    "cost": 824.0,
+    "cost_week": 824.0,
+    "pct": 17.91,
+    "pct_week": 17.91,
+    "actual_hours": 160.0,
+    "actual_hours_week": 160.0,
+    "sched_hours": 77.5,
+    "sched_hours_week": 77.5,
+    "hours_variance": null,
+    "productivity": 50.0,
+    "productivity_week": 50.0,
+    "hours_var": null
+  },
+  "cash": {
+    "over_short": 0.0
+  },
+  "comps": [
+    {
+      "name": "Comps and Discounts",
+      "day": "$31.76",
+      "week": "$31.76"
+    }
+  ],
+  "raw": {
+    "Actual Net Sales": {
+      "day": "$4,601",
+      "week": "$4,601"
+    },
+    "Last Year Same Day": {
+      "day": "$3,581",
+      "week": "$3,581"
+    },
+    "Forecasted Sales": {
+      "day": "$3,849",
+      "week": "$3,849"
+    },
+    "Net Sales to Last Year": {
+      "day": "$1,020",
+      "week": "$1,020"
+    },
+    "Actual Labor": {
+      "day": "$824",
+      "week": "$824"
+    },
+    "Hours Variance": {
+      "day": "",
+      "week": ""
+    },
+    "Labor % of Net Sales": {
+      "day": "17.91%",
+      "week": "17.91%"
+    },
+    "Total Cash Over/Short": {
+      "day": "$0.00",
+      "week": "$0.00"
+    },
+    "Comps and Discounts": {
+      "day": "$31.76",
+      "week": "$31.76"
+    },
+    "Sales / Guest": {
+      "day": "$5.52",
+      "week": "$5.52"
+    },
+    "Labor Productivity": {
+      "day": "$50",
+      "week": "$50"
+    },
+    "Actual Hours": {
+      "day": "160",
+      "week": "160"
+    },
+    "Scheduled Hours": {
+      "day": "77.50",
+      "week": "77.50"
+    },
+    "Guest Count": {
+      "day": "699",
+      "week": "$5.51"
+    }
+  }
+}
