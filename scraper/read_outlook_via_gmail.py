@@ -27,7 +27,15 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
+
+# CI runners are UTC. When GitHub delays the 5 AM cron past 8 PM ET, date.today()
+# rolls to tomorrow and the brief titles the wrong day (12/08 brief built at 7 PM 12/07).
+# Pin the process clock to Eastern so every date.today()/now() is store-local.
+os.environ["TZ"] = "America/New_York"
+if hasattr(time, "tzset"):
+    time.tzset()
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
