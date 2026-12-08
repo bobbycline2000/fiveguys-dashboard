@@ -1,54 +1,54 @@
 {
   "meta": {
     "store": "2065",
-    "week_start": "2026-11-23",
-    "week_end": "2026-11-29",
-    "week_label": "11/23-11/29",
+    "week_start": "2026-11-30",
+    "week_end": "2026-12-06",
+    "week_label": "11/30-12/6",
     "month": "November",
-    "generated": "2026-12-01T03:32:51",
+    "generated": "2026-12-08T02:46:49",
     "notes": [
-      "tips snapshot for w/e 2026-11-29 not found"
+      "Brink sales cover 6/7 days"
     ]
   },
   "sales": {
-    "forecast": 30040,
-    "net_sales": 29632.88,
-    "over_under": -407.12
+    "forecast": 33946,
+    "net_sales": 30787.57,
+    "over_under": -3158.43
   },
   "food_cost": {
-    "cogs_pct": 24.9,
+    "cogs_pct": 20.3,
     "supplies_pct": null,
     "total_pct": null,
     "qtd_cogs_pct": null,
-    "var_to_goal": -2.6,
+    "var_to_goal": -7.2,
     "goal_pct": 27.5,
     "top_var_items": [
-      "Cheese",
-      "Lettuce",
-      "Bun, Burger"
+      "Shake Mix",
+      "Cajun Season",
+      "Peanut Butter inv"
     ]
   },
   "labor": {
-    "hourly_labor_pct": 19.96,
+    "hourly_labor_pct": 17.23,
     "labor_all_in_pct": null,
     "labor_no_salary_pct": null,
-    "ot_hours": null,
+    "ot_hours": 7.93,
     "qtd_labor_pct": null,
     "qtd_labor_no_salary_pct": null,
-    "labor_hours": 462.66,
+    "labor_hours": 415.09,
     "cogs_labor_all_in_pct": null
   },
   "tips": {
-    "charged_tips": null
+    "charged_tips": 691.14
   },
   "food_safety": {
     "steritech_pct": null,
     "criticals": null,
-    "shops_month_pct": 74.0,
-    "shops_month_label": "November 2026",
-    "shops_qtd_pct": 68.8,
+    "shops_month_pct": null,
+    "shops_month_label": "December 2026",
+    "shops_qtd_pct": 72.8,
     "shops_qtd_count": 5,
-    "shops_ytd_pct": 83.3
+    "shops_ytd_pct": 83.5
   },
   "fgu": {
     "overdue_rate_pct": 54.29,
@@ -106,7 +106,7 @@
     "behind_count": 32
   },
   "compliancemate": {
-    "completion_pct": 85.7,
+    "completion_pct": 95.2,
     "shake_pct": null,
     "short_completions": null,
     "am_pm_pct": null,
