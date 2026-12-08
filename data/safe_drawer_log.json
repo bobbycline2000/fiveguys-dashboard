@@ -2351,7 +2351,7 @@
     "deposit": 0,
     "safe_open": 636,
     "d1_open": 200,
-    "d2_open": 0,
+    "d2_open": 200,
     "safe_mid": 0,
     "d1_mid": 0,
     "d2_mid": 0,
@@ -2360,7 +2360,7 @@
     "d2_close": 0,
     "ct_os": 0,
     "notes": "",
-    "submitted_at": "2026-12-08T14:47:53.790Z"
+    "submitted_at": "2026-12-08T14:47:58.977Z"
   },
   {
     "date": "2099-01-01",
