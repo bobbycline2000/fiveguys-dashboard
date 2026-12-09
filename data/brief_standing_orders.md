@@ -1,6 +1,6 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-12-08 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-09 by the daily brief audit.*
 
 **Jeff's 11/27 visit: all items fixed and reported to Jeff + Brad (11/30). Brad: "I appreciate your follow through."** They're on the daily walk now: **BOH wall above the ice machine, under the racks, trash can insides, chef base gaskets, shake cooler filter, shake brushes in the gray tote, Oreo bags dated, mushroom/onion water level.** Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
@@ -40,7 +40,7 @@
 - **Alex's certification paperwork is with Jeff** (since 11/27).
 - **Steritech self-assessment 12/5: 98, 0 critical, 2 non-critical** (up from 96). **Fix the 2 non-critical items.**
 - **Mop sink needs caulk:** Zendesk ticket #10414 open with Craig (12/5). Follow up if it isn't done this week.
-- **One probe is out for repair. Use the backup probe.** Tablet or internet down? **Paper temp logs every hour.**
+- **BOTH probes are broken. ComplianceMate put us on Manual Mode for 15 working days (12/8).** **On the tablet: three lines > Sync > Synchronize Data.** **Send both probes to ThermoWorks for repair** (1-800-393-6434, press 2) or we lose Manual Mode. Tell ComplianceMate (ticket 215294) when they're back. Tablet or internet down? **Paper temp logs every hour.**
 - **Secret shop names:** answer the office's request the **same day**, or the crew's payout gets held.
 
 **Scams:** never refund over the phone. Fake PAR/POS callers ask for catering refunds, and fake delivery-partner callers ask drivers to "call for security." **Log the number and tell Bobby/Jeff.** Holiday gift card scams are up. **Olo orders for a single bottle of water are fraud: mark them Fraud in Olo.**
