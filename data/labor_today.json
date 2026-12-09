@@ -17,12 +17,32 @@
     {
       "label": "12P",
       "hour_24": 12,
-      "labor_percent": 60.0
+      "labor_percent": 17.1
+    },
+    {
+      "label": "1P",
+      "hour_24": 13,
+      "labor_percent": 31.1
+    },
+    {
+      "label": "2P",
+      "hour_24": 14,
+      "labor_percent": 16.5
+    },
+    {
+      "label": "3P",
+      "hour_24": 15,
+      "labor_percent": 22.8
+    },
+    {
+      "label": "4P",
+      "hour_24": 16,
+      "labor_percent": 88.9
     }
   ],
   "meta": {
     "source": "crunchtime_api",
-    "pulled_at": "2026-12-08T17:42:52",
+    "pulled_at": "2026-12-08T21:47:11",
     "calc_id_yesterday": 2
   }
 }
