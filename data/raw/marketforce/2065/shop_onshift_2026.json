@@ -7706,5 +7706,177 @@
     ]
    }
   ]
+ },
+ "21014115": {
+  "date": "2026-12-03",
+  "meal_period": "Dinner",
+  "score": 100.0,
+  "window": [
+   15.0,
+   22.0
+  ],
+  "window_source": "meal-default",
+  "on_shift": [
+   {
+    "name": "Alexandra Campbell",
+    "ct_name": "Campbell, Alexandra",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      7.05,
+      10.43
+     ],
+     [
+      10.97,
+      15.37
+     ]
+    ]
+   },
+   {
+    "name": "Jaylon Hamilton",
+    "ct_name": "Hamilton, Jaylon",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      17.6,
+      24.25
+     ]
+    ]
+   },
+   {
+    "name": "Robert Cline",
+    "ct_name": "Cline, Robert",
+    "position": "General Manager-Salary",
+    "role": "Manager",
+    "intervals": [
+     [
+      8.25,
+      19.55
+     ]
+    ]
+   },
+   {
+    "name": "Vicki Lucey",
+    "ct_name": "Lucey, Vicki",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      7.02,
+      10.47
+     ],
+     [
+      10.95,
+      15.83
+     ]
+    ]
+   },
+   {
+    "name": "Daiden Gray",
+    "ct_name": "Gray, Daiden",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      16.48,
+      21.47
+     ]
+    ]
+   },
+   {
+    "name": "Emanuela Kamara",
+    "ct_name": "Kamara, Emanuela",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      16.57,
+      19.05
+     ],
+     [
+      19.45,
+      22.28
+     ]
+    ]
+   },
+   {
+    "name": "Francisco Llorente Mejias",
+    "ct_name": "Llorente Mejias, Francisco",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      15.0,
+      23.23
+     ]
+    ]
+   },
+   {
+    "name": "Katherine Valentin",
+    "ct_name": "Valentin, Katherine",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      16.95,
+      19.67
+     ],
+     [
+      20.17,
+      23.25
+     ]
+    ]
+   },
+   {
+    "name": "Lidy Henry",
+    "ct_name": "Henry, Lidy",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      7.88,
+      10.43
+     ],
+     [
+      10.98,
+      15.6
+     ]
+    ]
+   },
+   {
+    "name": "Maylin Hernandez Rodriguez",
+    "ct_name": "Hernandez Rodriguez, Maylin",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      15.0,
+      18.8
+     ],
+     [
+      19.17,
+      23.23
+     ]
+    ]
+   },
+   {
+    "name": "Rodolfo Trujillo",
+    "ct_name": "Trujillo, Rodolfo",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      15.6,
+      18.1
+     ],
+     [
+      18.72,
+      23.23
+     ]
+    ]
+   }
+  ]
  }
 }
