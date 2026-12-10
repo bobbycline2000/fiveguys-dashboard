@@ -832,7 +832,7 @@ body.sidebar-open .sidebar-backdrop { display: block; }
         <div class="page-title">Good morning, Bobby.</div>
         <div class="page-sub">Store 2065 &nbsp;&middot;&nbsp; Dixie Highway, Louisville KY</div>
       </div>
-      <div class="last-updated">Last updated <b>5:16 AM</b><br>Source: CrunchTime Net Chef</div>
+      <div class="last-updated">Last updated <b>6:00 AM</b><br>Source: CrunchTime Net Chef</div>
     </div>
 
     <!-- ══ THE CONTROLLABLES ══ -->
@@ -892,7 +892,7 @@ body.sidebar-open .sidebar-backdrop { display: block; }
         <div class="ctrl-eyebrow">The Controllables &nbsp;&mdash;&nbsp; Labor</div>
         <div class="ctrl-main">
           <div>
-            <div class="ctrl-value">17.9%</div>
+            <div class="ctrl-value">15.7%</div>
             <div class="ctrl-flag"><i data-lucide="flag"></i> Over Goal</div>
           </div>
           <div class="ctrl-meta">
@@ -902,11 +902,11 @@ body.sidebar-open .sidebar-backdrop { display: block; }
         <div class="ctrl-divider"></div>
         <div class="ctrl-stats" style="grid-template-columns: repeat(4, 1fr);">
           <div>
-            <div class="ctrl-stat-val">$640</div>
+            <div class="ctrl-stat-val">$862</div>
             <div class="ctrl-stat-lbl">Labor $ Today</div>
           </div>
           <div>
-            <div class="ctrl-stat-val">41.7</div>
+            <div class="ctrl-stat-val">58.2</div>
             <div class="ctrl-stat-lbl">Actual Hrs</div>
           </div>
           <div>
@@ -914,7 +914,7 @@ body.sidebar-open .sidebar-backdrop { display: block; }
             <div class="ctrl-stat-lbl">Sched Hrs</div>
           </div>
           <div>
-            <div class="ctrl-stat-val">$15.35</div>
+            <div class="ctrl-stat-val">$14.81</div>
             <div class="ctrl-stat-lbl">Avg Hrly Wage</div>
           </div>
         </div>
@@ -922,15 +922,15 @@ body.sidebar-open .sidebar-backdrop { display: block; }
         <div class="ctrl-section-lbl"><span>Week-to-Date Running Labor</span><span class="goal-tag">Goal 18.5%</span></div>
         <div class="period-var">
           <div class="period-box">
-            <div class="period-val">19.5%</div>
+            <div class="period-val">18.0%</div>
             <div class="period-lbl">WTD %</div>
           </div>
           <div class="period-box">
-            <div class="period-val">$1,680</div>
+            <div class="period-val">$2,542</div>
             <div class="period-lbl">WTD Labor $</div>
           </div>
           <div class="period-box">
-            <div class="period-val">148.2</div>
+            <div class="period-val">208.2</div>
             <div class="period-lbl">WTD Hours</div>
           </div>
         </div>
@@ -1384,7 +1384,7 @@ body.sidebar-open .sidebar-backdrop { display: block; }
   <!-- Footer -->
   <div class="footer-bar">
     <span>Five Guys Operations &mdash; Store 2065 &mdash; Dixie Highway, Louisville KY</span>
-    <span>CrunchTime Net Chef &nbsp;&middot;&nbsp; Updated <span>5:16 AM</span> &nbsp;&middot;&nbsp; December 10 2026</span>
+    <span>CrunchTime Net Chef &nbsp;&middot;&nbsp; Updated <span>6:00 AM</span> &nbsp;&middot;&nbsp; December 10 2026</span>
   </div>
 
 </div><!-- /main -->
@@ -1474,15 +1474,18 @@ function showShift(shift, btn) {
 // ── Labor % mini bars (11 AM – 10 PM, goal 18.5%) ──
 const LABOR_GOAL = 18.5;
 const laborData = [
-  { hr: '11A', pct: 8.8 },
-  { hr: '12P', pct: 13.4 },
+  { hr: '11A', pct: 9.1 },
+  { hr: '12P', pct: 13.5 },
   { hr: '1P', pct: 15.5 },
-  { hr: '2P', pct: 29.6 },
-  { hr: '3P', pct: 18.8 },
-  { hr: '4P', pct: 7.0 },
+  { hr: '2P', pct: 29.5 },
+  { hr: '3P', pct: 18.7 },
+  { hr: '4P', pct: 7.5 },
   { hr: '5P', pct: 8.5 },
-  { hr: '6P', pct: 23.6 },
-  { hr: '7P', pct: 0.0 }
+  { hr: '6P', pct: 11.9 },
+  { hr: '7P', pct: 9.0 },
+  { hr: '8P', pct: 9.9 },
+  { hr: '9P', pct: 14.5 },
+  { hr: '10P', pct: 100.0 }
 ];
 const realPcts = laborData.filter(d => d.pct !== null).map(d => d.pct);
 const maxPct = Math.max(...realPcts, LABOR_GOAL) * 1.1;
