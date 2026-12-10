@@ -2,10 +2,10 @@
   "as_of": "2026-12-10",
   "current_month": "2026-12",
   "current_month_label": "December 2026",
-  "store_avg_month": null,
-  "store_avg_ytd": 83.5,
-  "shop_count_month": 0,
-  "shop_count_ytd": 66,
+  "store_avg_month": 100.0,
+  "store_avg_ytd": 83.8,
+  "shop_count_month": 1,
+  "shop_count_ytd": 67,
   "managers": [
     {
       "first": "Alexandra",
@@ -164,6 +164,12 @@
   ],
   "latest_shops": [
     {
+      "date": "2026-12-03",
+      "score": 100.0,
+      "meal_period": "Dinner",
+      "on_shift": []
+    },
+    {
       "date": "2026-11-29",
       "score": 100.0,
       "meal_period": "Dinner",
@@ -211,21 +217,6 @@
       "on_shift": [
         "Cortez Brown",
         "Robert Cline",
-        "Rodolfo Trujillo"
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "score": 100.0,
-      "meal_period": "Dinner",
-      "on_shift": [
-        "Alexandra Campbell",
-        "Anthony Pirtle",
-        "Madison Cureton",
-        "Vicki Lucey",
-        "Emanuela Kamara",
-        "Javeh Goodman",
-        "Katherine Valentin",
         "Rodolfo Trujillo"
       ]
     }
