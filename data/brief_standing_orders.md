@@ -1,6 +1,6 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-12-09 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-10 by the daily brief audit.*
 
 **Jeff's 11/27 visit: all items fixed and reported to Jeff + Brad (11/30). Brad: "I appreciate your follow through."** They're on the daily walk now: **BOH wall above the ice machine, under the racks, trash can insides, chef base gaskets, shake cooler filter, shake brushes in the gray tote, Oreo bags dated, mushroom/onion water level.** Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
@@ -8,7 +8,7 @@
 - **Christmas Eve: close at 4 PM. Christmas Day: closed.** Olo and delivery apps switch automatically. **ezCater does NOT: set the holiday hours in the ezCater Manager Tool.** **New Year's Eve and Day: regular hours.**
 
 **Promotions**
-- **Shake Hacks is LIVE: Dec 7 – Jan 24.** **Board goes up only with the replacement panel:** old panel off, new panel on, strips stuck and checked. **No panel by Wed 12/9? Hold the board and contact Alyssa Murrell Ruiz (corporate), tell Bobby.** Window cling comes down Jan 25; the register board stays (Combo of the Month in February). No new POS button: ring it as a regular shake with the mix-ins. Combos: PB + Chocolate + Bacon · Salted Caramel + Coffee + Oreo · Chocolate + Strawberry + Oreo. Goal: **5 more shakes a day.**
+- **Shake Hacks is LIVE: Dec 7 – Jan 24.** **Board goes up only with the replacement panel:** old panel off, new panel on, strips stuck and checked. **Still no replacement panel? Keep the board down, contact Alyssa Murrell Ruiz (corporate), tell Bobby.** Window cling comes down Jan 25; the register board stays (Combo of the Month in February). No new POS button: ring it as a regular shake with the mix-ins. Combos: PB + Chocolate + Bacon · Salted Caramel + Coffee + Oreo · Chocolate + Strawberry + Oreo. Goal: **5 more shakes a day.**
 - **$10 Bonus Cards are redeemable through Feb 28.** Digital, **key it in.** **1 per transaction**, takes $10 off the subtotal. Not on 3rd-party orders, tips, gift cards or with other discounts. No cash back.
 - **3rd-party promos through Dec 31:** dollars off orders over $30, plus a free shake or regular fry.
 
@@ -19,6 +19,7 @@
 - **FGU 0% overdue.** Bonuses depend on it.
 - **Winter readiness (Brad 12/2): snow shovels and ice melt on site ASAP.** Need shovels? Tell Jeff. **PFG REFUSED the ice melt on the 12/8 truck (item locked, not approved). Buy it locally or ask Jeff where to get it.**
 - **This week: NO All Market GM Call. District call Thu 12/10, 2:30 PM** (invite comes from Jeff). GM on the call.
+- **KPIs week ending 12/6 (Brad 12/9):** sales **+13.9%**, COGS **24.63% (best in Jeff's district)**, prime 49.37%, crew labor **22.29% (over the 20% goal)**, overtime 7.9 hrs / $175, cash -$49.98. **Cut overtime and get labor to 20%.**
 - **Shift Lead Qualifier (Brad 12/7): print it and post it on the communications board.**
 - **Store hours changes: email Brad, not Zendesk** (Zendesk won't accept them). Temp closures under 5 days still go through Zendesk.
 - **Opening Manager Food Safety & Cleanliness Checklist (Jeff 12/4): every opener physically walks every area before doors open.** Bread labels, hoods, behind grill/fryers, shake machine + filter, dressing station, walk-in, mop sink, dish racks, chemicals approved + labeled, sanitizer PPM and 65–85°F, thermometer ice-bath check, **two working probes**, veggie wash tested, dumpster lids + gates closed. Fix it on the spot; report broken equipment.
@@ -41,6 +42,8 @@
 - **Steritech self-assessment 12/5: 98, 0 critical, 2 non-critical** (up from 96). **Fix the 2 non-critical items.**
 - **Mop sink needs caulk:** Zendesk ticket #10414 open with Craig (12/5). Follow up if it isn't done this week.
 - **BOTH probes are broken. ComplianceMate put us on Manual Mode for 15 working days (12/8).** **On the tablet: three lines > Sync > Synchronize Data.** **Send both probes to ThermoWorks for repair** (1-800-393-6434, press 2) or we lose Manual Mode. Tell ComplianceMate (ticket 215294) when they're back. Tablet or internet down? **Paper temp logs every hour.**
-- **Secret shop names:** answer the office's request the **same day**, or the crew's payout gets held.
+- **Secret shop names:** answer the office's request the **same day**, or the crew's payout gets held. **Pam asked 12/9 for the 11/29 Dinner names: reply today if not done.**
+- **Health permit expires Dec 31.** Renew online or call 502-574-6650 (invoice came in October). $100 late fee after 60 days.
+- **Hiring:** HR posted the **Assistant Manager + Shift Leader ads** (12/9). Watch Indeed for applicants.
 
 **Scams:** never refund over the phone. Fake PAR/POS callers ask for catering refunds, and fake delivery-partner callers ask drivers to "call for security." **Log the number and tell Bobby/Jeff.** Holiday gift card scams are up. **Olo orders for a single bottle of water are fraud: mark them Fraud in Olo.**

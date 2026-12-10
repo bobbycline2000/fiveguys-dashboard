@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T00:43:22",
+  "generated": "2026-12-10T06:14:31",
   "window_start": "2026-11-09",
   "window_end": "2026-12-10",
   "employees": [
@@ -33,7 +33,7 @@
       ],
       "last_worked": "2026-12-09",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 141.1,
+      "hours_window": 144.8,
       "role": "Manager"
     },
     {
@@ -110,7 +110,7 @@
       ],
       "last_worked": "2026-12-09",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 124.1,
+      "hours_window": 126.5,
       "role": "Crew"
     },
     {
@@ -176,7 +176,7 @@
       ],
       "last_worked": "2026-12-09",
       "first_seen_in_window": "2026-11-18",
-      "hours_window": 125.4,
+      "hours_window": 128.7,
       "role": "Crew"
     },
     {
@@ -198,7 +198,7 @@
       ],
       "last_worked": "2026-12-09",
       "first_seen_in_window": "2026-11-11",
-      "hours_window": 20.7,
+      "hours_window": 21.9,
       "role": "Crew"
     },
     {
@@ -220,7 +220,7 @@
       ],
       "last_worked": "2026-12-09",
       "first_seen_in_window": "2026-11-19",
-      "hours_window": 52.7,
+      "hours_window": 56.1,
       "role": "Crew"
     },
     {
@@ -277,51 +277,53 @@
       "position": "Shift Leader-Hourly",
       "shifts": [
         "14:54-18:43",
-        "19:15-19:42"
+        "19:15-23:25"
       ],
-      "hours": 4.28
+      "hours": 7.99
     },
     {
       "name": "Maylin Hernandez Rodriguez",
       "position": "2. Crew",
       "shifts": [
         "15:03-18:02",
-        "18:18-19:42"
+        "18:18-23:02"
       ],
-      "hours": 4.39
+      "hours": 7.71
     },
     {
       "name": "Samuel Muradas",
       "position": "2. Crew",
       "shifts": [
         "16:01-18:10",
-        "18:38-19:42"
+        "18:38-23:03"
       ],
-      "hours": 3.23
+      "hours": 6.57
     },
     {
       "name": "Robert Muncy Jr",
       "position": "2. Crew",
       "shifts": [
-        "16:56-19:42"
+        "16:56-20:56"
       ],
-      "hours": 2.78
+      "hours": 4.0
     },
     {
       "name": "Emanuela Kamara",
       "position": "2. Crew",
       "shifts": [
-        "17:07-19:42"
+        "17:07-19:28",
+        "19:55-22:39"
       ],
-      "hours": 2.59
+      "hours": 5.08
     },
     {
       "name": "Ailen Gonzalez Cardero",
       "position": "2. Crew",
       "shifts": [
-        "18:00-18:02"
+        "18:00-18:02",
+        "23:02-23:03"
       ],
-      "hours": 0.03
+      "hours": 0.05
     }
   ]
 }

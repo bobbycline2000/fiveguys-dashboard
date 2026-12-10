@@ -337,6 +337,8 @@ def _section_action(categorized: dict) -> list[str]:
             body = re.sub(r"\s+", " ", em.get("body", "")).strip()
             body = re.split(r"(Brad Davis|Jeff Reiss|Andrew Campbell|Crystal Hess) ", body)[0]
             body = re.sub(r"\[(image|cid:)[^\]]*\]", "", body).strip()
+            # Picture-only emails render as "[original-<guid>.jpeg]" (Brad's KPIs, audit 2026-12-10).
+            body = re.sub(r"\[[^\]]*\.(jpe?g|png|gif)\]", "", body, flags=re.I).strip()
             if not body:
                 body = "sent as a picture only. Open the email in fg2065 and read it (post KPI rankings in the office)."
             # Directives (checklists) must come through whole — Brad's Thanksgiving list was
@@ -364,7 +366,25 @@ def _section_action(categorized: dict) -> list[str]:
         # Corporate weekly "Secret Shopper Winners" award blast is not a store action (audit 2026-12-01).
         if "secret shopper winners" in em.get("subject", "").lower():
             continue
-        items.append(f"🛒 {em.get('subject', '')}")
+        subj = em.get("subject", "")
+        # Office (secretshop@) asks for names for payout: subject alone told managers nothing (audit 2026-12-10).
+        m = re.match(r"\s*(?:re:\s*)?secret shop,?\s*(\d{1,2})/(\d{1,2})\s*(\w+)?", subj, flags=re.I)
+        if m:
+            today_ = date.today()
+            mo, dy = int(m.group(1)), int(m.group(2))
+            iso = f"{today_.year - (1 if mo > today_.month else 0)}-{mo:02d}-{dy:02d}"
+            names = []
+            try:
+                onshift = json.loads((DATA / "raw/marketforce/2065/shop_onshift_2026.json").read_text(encoding="utf-8"))
+                for shop in onshift.values():
+                    if shop.get("date") == iso and (not m.group(3) or (shop.get("meal_period") or "").lower() == m.group(3).lower()):
+                        names = [p["name"] for p in shop.get("on_shift", [])]
+            except Exception:
+                pass
+            items.append(f"🛒 **Office needs names for the {mo}/{dy} {m.group(3) or ''} shop** (reply to secretshop@estep-co.com today or the payout is held): "
+                         + (", ".join(names) if names else "pull the on-shift list from CrunchTime Employee Time Detail."))
+            continue
+        items.append(f"🛒 {subj}")
     # FoodLogiQ / Steritech land in other categories; managers must see them (audit 2026-11-22).
     for cat, ems in categorized.items():
         if cat.startswith("_"):
