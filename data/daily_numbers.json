@@ -1,7 +1,7 @@
 {
   "store_id": "2065",
   "month": "December 2026",
-  "generated": "2026-12-08 21:51 ET",
+  "generated": "2026-12-10 00:43 ET",
   "rows": [
     {
       "day": 1,
@@ -97,12 +97,19 @@
       "guests": null,
       "sales_guest": null,
       "discounts": null,
-      "cash_os": -599.53
+      "cash_os": 0.0
     },
     {
       "day": 9,
       "date": "2026-12-09",
-      "empty": true
+      "empty": false,
+      "net_sales": null,
+      "labor_pct": null,
+      "labor_hours": null,
+      "guests": null,
+      "sales_guest": null,
+      "discounts": null,
+      "cash_os": -639.97
     },
     {
       "day": 10,
