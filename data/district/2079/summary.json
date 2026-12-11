@@ -1,20 +1,20 @@
 {
   "store_id": "2079",
   "store_name": "FG-2079 Elizabethtown",
-  "generated": "2026-12-10 01:02 ET",
+  "generated": "2026-12-11 03:44 ET",
   "_status": "live CrunchTime KPIs (WTD); Brink/Steritech pending",
   "kpis": {
     "net_sales": {
-      "value": "$8,636",
-      "raw": 8636.01,
+      "value": "$14,114",
+      "raw": 14113.94,
       "label": "Net Sales",
       "source": "CrunchTime",
       "status": "live",
       "window": "WTD"
     },
     "labor_pct": {
-      "value": "19.5%",
-      "raw": 19.4535,
+      "value": "18.0%",
+      "raw": 18.0105,
       "label": "Labor %",
       "source": "CrunchTime",
       "status": "live",
@@ -33,16 +33,16 @@
       "status": "pending"
     },
     "cash_os": {
-      "value": "$0",
-      "raw": 0.0,
+      "value": "$50",
+      "raw": 50.0,
       "label": "Cash O/S",
       "source": "CrunchTime",
       "status": "live",
       "window": "WTD"
     },
     "sales_guest": {
-      "value": "$5.62",
-      "raw": 5.6151,
+      "value": "$5.65",
+      "raw": 5.6456,
       "label": "Sales / Guest",
       "source": "CrunchTime",
       "status": "live",
