@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "current_month": "2026-12",
   "current_month_label": "December 2026",
   "store_avg_month": 100.0,
@@ -10,10 +10,10 @@
     {
       "first": "Alexandra",
       "name": "Alexandra Campbell",
-      "month_avg": 100.0,
-      "month_n": 1,
-      "ytd_avg": 84.0,
-      "ytd_n": 5
+      "month_avg": null,
+      "month_n": 0,
+      "ytd_avg": 80.0,
+      "ytd_n": 4
     },
     {
       "first": "Anthony",
@@ -50,10 +50,10 @@
     {
       "first": "Vicki",
       "name": "Vicki Lucey",
-      "month_avg": 100.0,
-      "month_n": 1,
-      "ytd_avg": 83.6,
-      "ytd_n": 25
+      "month_avg": null,
+      "month_n": 0,
+      "ytd_avg": 82.9,
+      "ytd_n": 24
     }
   ],
   "crew": [
@@ -90,20 +90,20 @@
       "ytd_n": 19
     },
     {
-      "first": "Lidy",
-      "name": "Lidy Henry",
-      "month_avg": 100.0,
-      "month_n": 1,
-      "ytd_avg": 85.6,
-      "ytd_n": 33
-    },
-    {
       "first": "Ailen",
       "name": "Ailen Gonzalez Cardero",
       "month_avg": null,
       "month_n": 0,
       "ytd_avg": 85.2,
       "ytd_n": 22
+    },
+    {
+      "first": "Lidy",
+      "name": "Lidy Henry",
+      "month_avg": null,
+      "month_n": 0,
+      "ytd_avg": 85.1,
+      "ytd_n": 32
     },
     {
       "first": "Maylin",
@@ -168,15 +168,12 @@
       "score": 100.0,
       "meal_period": "Dinner",
       "on_shift": [
-        "Alexandra Campbell",
         "Jaylon Hamilton",
         "Robert Cline",
-        "Vicki Lucey",
         "Daiden Gray",
         "Emanuela Kamara",
         "Francisco Llorente Mejias",
         "Katherine Valentin",
-        "Lidy Henry",
         "Maylin Hernandez Rodriguez",
         "Rodolfo Trujillo"
       ]
