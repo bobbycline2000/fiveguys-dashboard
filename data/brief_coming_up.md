@@ -1,5 +1,5 @@
 - **Shake Hacks live Dec 7 – Jan 24.** Still no replacement register panel? Contact Alyssa Murrell Ruiz.
-- **Thu 12/10, 2:30 PM:** District call (invite from Jeff). All Market GM Call is canceled this week.
+- **Tue 12/15, evening:** IPM pest control monthly service. Someone on the close lets them in.
 - **Mon 12/14:** new ezCater onboarding starts. **Thu 12/31:** health permit renewal deadline. **Thu 12/24 Christmas Eve: close 4 PM. Fri 12/25: closed** (set ezCater hours by hand).
 - **Mon 1/4:** new manager certification process takes effect.
 - **Costs:** ground beef down again Dec 16–31; Cintas aprons + towels cheaper; potato freight +12% through Feb 28; Q1 fuel surcharge forecast up ~$173.

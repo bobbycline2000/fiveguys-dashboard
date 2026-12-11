@@ -339,8 +339,16 @@ def _section_action(categorized: dict) -> list[str]:
             body = re.sub(r"\[(image|cid:)[^\]]*\]", "", body).strip()
             # Picture-only emails render as "[original-<guid>.jpeg]" (Brad's KPIs, audit 2026-12-10).
             body = re.sub(r"\[[^\]]*\.(jpe?g|png|gif)\]", "", body, flags=re.I).strip()
+            # Teams invites dumped the join link + passcode boilerplate (audit 2026-12-11).
+            if re.search(r"Microsoft Teams meeting", body):
+                body = "Teams meeting invite. Check the fg2065 calendar for the date and time, and join from the invite."
+            # Another store's Steritech score to All Markets is a shout-out, not our action (audit 2026-12-11).
+            if re.search(r"steritech", em.get("subject", ""), flags=re.I) and re.search(r"\b(?!2065)\d{3,4}\b", em.get("subject", "")):
+                continue
             if not body:
-                body = "sent as a picture only. Open the email in fg2065 and read it (post KPI rankings in the office)."
+                body = ("sent as a picture only. Open the email in fg2065 and read it (post KPI rankings in the office)."
+                        if re.search(r"kpi", em.get("subject", ""), flags=re.I)
+                        else "sent as a picture only. Open the email in fg2065 and read it.")
             # Directives (checklists) must come through whole — Brad's Thanksgiving list was
             # cut at 220 chars (audit 2026-11-25).
             # Jeff's 11/27 site-visit report (~3k chars) was cut mid-sentence at 2000 (audit 2026-11-28).
@@ -362,9 +370,20 @@ def _section_action(categorized: dict) -> list[str]:
         items.append(f"🧑‍💼 **HR — {em.get('subject', '')}:** {body[:400]}{'…' if len(body) > 400 else ''}")
     for em in categorized.get("Finance / Deposits", []):
         items.append(f"💵 **Deposits:** {em.get('subject', '')}")
+    # Corporate "ALERT:" blasts (gift card pause 12/11) were dropped from the short brief (audit 2026-12-11).
+    for em in categorized.get("Corporate Announcements", []):
+        subj = em.get("subject", "")
+        if not re.search(r"^\s*alert\b|action required|urgent", subj, flags=re.I):
+            continue
+        body = re.sub(r"\s+", " ", em.get("body") or em.get("snippet") or "").strip()
+        body = re.split(r"_{5,}|Confidential:", body)[0]
+        body = re.sub(r"This message was sent to .*?members\.\s*", "", body)
+        body = re.sub(r"<mailto:[^>]*>", "", body).strip()
+        items.append(f"📣 **Corporate — {subj}:** {body[:1200]}{'…' if len(body) > 1200 else ''}")
     for em in categorized.get("Secret Shop", []):
         # Corporate weekly "Secret Shopper Winners" award blast is not a store action (audit 2026-12-01).
-        if "secret shopper winners" in em.get("subject", "").lower():
+        # Marketforce "Scheduled Report" CSV links carry nothing for managers (audit 2026-12-11).
+        if re.search(r"secret shopper winners|scheduled report", em.get("subject", "").lower()):
             continue
         subj = em.get("subject", "")
         # Office (secretshop@) asks for names for payout: subject alone told managers nothing (audit 2026-12-10).
@@ -392,6 +411,9 @@ def _section_action(categorized: dict) -> list[str]:
         for em in ems:
             who = (em.get("from") or em.get("sender") or "").lower()
             subj = em.get("subject", "")
+            # Another store's Steritech thread (e.g. "Steritech 1959 Lafayette") is not ours (audit 2026-12-11).
+            if re.search(r"\b(?!2065)\d{3,4}\b", subj) and "steritech" in subj.lower() and "steritech" not in who:
+                continue
             if re.search(r"foodlogiq|steritech", who + " " + subj.lower()):
                 inc = re.search(r"#\s?\d{2}-\d{4,6}", em.get("body", "") + " " + subj)
                 items.append(f"🧾 **{'FoodLogiQ' if 'foodlogiq' in who + subj.lower() else 'Steritech'}"

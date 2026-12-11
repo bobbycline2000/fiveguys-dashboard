@@ -1,6 +1,6 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-12-10 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-11 by the daily brief audit.*
 
 **Jeff's 11/27 visit: all items fixed and reported to Jeff + Brad (11/30). Brad: "I appreciate your follow through."** They're on the daily walk now: **BOH wall above the ice machine, under the racks, trash can insides, chef base gaskets, shake cooler filter, shake brushes in the gray tote, Oreo bags dated, mushroom/onion water level.** Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
@@ -35,13 +35,13 @@
 
 **Open Items at Dixie**
 - **11/25 Lunch secret shop scored 20%.** **Debrief Alexandra, Vicki, Lidy and Rodolfo if not done.** Greet, upsell fries/drink/shake, tickets under 6 minutes.
-- **New hires not in FGU yet: Rodolfo (overdue), Samuel, Laura, Hannah, Daiden.** Get them added and started.
+- **New hires not in FGU yet: Rodolfo (overdue), Samuel, Laura, Hannah, Daiden, Raul.** Get them added and started. **Raul Guerrero:** background check sent 12/10, HR sent his onboarding packet 12/11.
 - **Payroll needs a pay card for Daiden Gray.** Send it to Victoria Barkhimer if not done.
 - **TriMark smallwares order (colander, cutter blades + bushings + block, grill blades, fry scoops, buckets, labels, ketchup pump) was placed 12/8.** Check it in when it lands.
 - **Alex's certification paperwork is with Jeff** (since 11/27).
 - **Steritech self-assessment 12/5: 98, 0 critical, 2 non-critical** (up from 96). **Fix the 2 non-critical items.**
 - **Mop sink needs caulk:** Zendesk ticket #10414 open with Craig (12/5). Follow up if it isn't done this week.
-- **BOTH probes are broken. ComplianceMate put us on Manual Mode for 15 working days (12/8).** **On the tablet: three lines > Sync > Synchronize Data.** **Send both probes to ThermoWorks for repair** (1-800-393-6434, press 2) or we lose Manual Mode. Tell ComplianceMate (ticket 215294) when they're back. Tablet or internet down? **Paper temp logs every hour.**
+- **BOTH probes are broken. ComplianceMate put us on Manual Mode for 15 working days (12/8).** **On the tablet: three lines > Sync > Synchronize Data.** **ThermoWorks RMA # N357291: the prepaid return label came 12/10 (in fg2065). Print it, box both probes (NOT a Priority Mail box), ship Ground, and reply to ThermoWorks with our return address + a contact name.** Ship them or we lose Manual Mode. Tell ComplianceMate (ticket 215294) when they're back. Tablet or internet down? **Paper temp logs every hour.**
 - **Secret shop names:** answer the office's request the **same day**, or the crew's payout gets held. **Pam asked 12/9 for the 11/29 Dinner names: reply today if not done.**
 - **Health permit expires Dec 31.** Renew online or call 502-574-6650 (invoice came in October). $100 late fee after 60 days.
 - **Hiring:** HR posted the **Assistant Manager + Shift Leader ads** (12/9). Watch Indeed for applicants.

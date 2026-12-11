@@ -15,6 +15,7 @@ EMPLOYEES = [
     # phones. Status: Shift Leader / Crew / Starting (hired, not on the clock yet).
     ("Alexandra Campbell",         "(502) 926-9757", "Shift Leader"),
     ("Anthony Pirtle",             "(502) 938-5182", "Shift Leader"),
+    ("Jaylon Hamilton",            "(PHONE PENDING)", "Shift Leader"),
     ("Cortez Brown",               "(502) 599-4837", "Shift Leader"),
     ("Madison Cureton",            "(502) 938-9208", "Shift Leader"),
     ("Vicki Lucey",                "(502) 701-9597", "Shift Leader"),
@@ -32,7 +33,7 @@ EMPLOYEES = [
     ("Samuel Muradas",             "(305) 458-0475", "Crew"),
     ("Zack Whitten",               "(502) 422-9088", "Crew"),
     ("Hannah Dorilas",             "(502) 658-0951", "Starting"),
-    ("Raul Guerrero",              "(PHONE PENDING)", "Starting"),
+    ("Raul Guerrero",              "(502) 718-7415", "Starting"),
     ("Laura Logan",                "(502) 379-2480", "Crew"),
 ]
 
