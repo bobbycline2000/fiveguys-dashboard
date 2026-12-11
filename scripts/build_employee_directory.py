@@ -15,7 +15,6 @@ EMPLOYEES = [
     # phones. Status: Shift Leader / Crew / Starting (hired, not on the clock yet).
     ("Alexandra Campbell",         "(502) 926-9757", "Shift Leader"),
     ("Anthony Pirtle",             "(502) 938-5182", "Shift Leader"),
-    ("Jaylon Hamilton",            "(PHONE PENDING)", "Shift Leader"),
     ("Cortez Brown",               "(502) 599-4837", "Shift Leader"),
     ("Madison Cureton",            "(502) 938-9208", "Shift Leader"),
     ("Vicki Lucey",                "(502) 701-9597", "Shift Leader"),
