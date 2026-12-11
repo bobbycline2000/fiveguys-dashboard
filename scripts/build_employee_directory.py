@@ -32,6 +32,7 @@ EMPLOYEES = [
     ("Samuel Muradas",             "(305) 458-0475", "Crew"),
     ("Zack Whitten",               "(502) 422-9088", "Crew"),
     ("Hannah Dorilas",             "(502) 658-0951", "Starting"),
+    ("Raul Guerrero",              "(PHONE PENDING)", "Starting"),
     ("Laura Logan",                "(502) 379-2480", "Crew"),
 ]
 

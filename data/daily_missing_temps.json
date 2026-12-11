@@ -1,53 +1,53 @@
 {
   "store": "2065",
-  "date": "2026-12-08",
-  "day_of_week": "Tuesday",
-  "generated_at": "2026-12-09T07:00:34.836172-04:00",
+  "date": "2026-12-10",
+  "day_of_week": "Thursday",
+  "generated_at": "2026-12-11T12:40:53.107224-04:00",
   "schedule": {
-    "date": "2026-12-08",
-    "day_of_week": "Tuesday",
-    "am_manager": "Vicki Lucey",
-    "pm_manager": "Anthony Pirtle",
-    "shift_change_manager": "Cortez Brown & Alexandra Campbell"
+    "date": "2026-12-10",
+    "day_of_week": "Thursday",
+    "am_manager": "Robert Cline",
+    "pm_manager": "Cortez Brown",
+    "shift_change_manager": "Vicki Lucey"
   },
   "missing_count": 3,
   "missing_items": [
     {
-      "date": "2026-12-08",
-      "day_of_week": "Tuesday",
-      "category": "PM_TEMP",
+      "date": "2026-12-10",
+      "day_of_week": "Thursday",
+      "category": "CHECKLIST",
       "shift": "PM",
-      "task_name": "7PM: Time and Temp",
+      "task_name": "PM Pre-Shift Check",
       "status": "INCOMPLETE",
-      "required_pct": 94,
-      "all_pct": 94,
-      "manager": "Anthony Pirtle",
+      "required_pct": 7,
+      "all_pct": 7,
+      "manager": "Cortez Brown",
       "manager_basis": "pm_manager"
     },
     {
-      "date": "2026-12-08",
-      "day_of_week": "Tuesday",
+      "date": "2026-12-10",
+      "day_of_week": "Thursday",
       "category": "CHECKLIST",
       "shift": "N/A",
       "task_name": "Closing Checklist",
       "status": "MISSED",
       "required_pct": 0,
       "all_pct": 0,
-      "manager": "Anthony Pirtle",
+      "manager": "Cortez Brown",
       "manager_basis": "pm_manager (closing task)"
     },
     {
-      "date": "2026-12-08",
-      "day_of_week": "Tuesday",
-      "category": "SHIFT_CHANGE_TEMP",
-      "shift": "SHIFT_CHANGE",
-      "task_name": "Shift Change",
+      "date": "2026-12-10",
+      "day_of_week": "Thursday",
+      "category": "CHECKLIST",
+      "shift": "N/A",
+      "task_name": "Pre Open",
       "status": "INCOMPLETE",
-      "required_pct": 57,
-      "all_pct": 55,
-      "manager": "Cortez Brown & Alexandra Campbell",
-      "manager_basis": "shift_change_manager"
+      "required_pct": 38,
+      "all_pct": 36,
+      "manager": "Robert Cline",
+      "manager_basis": "am_manager (opening task)"
     }
   ],
-  "markdown": "### \ud83c\udf21\ufe0f Missing Time & Temps & Checklists \u2014 Tuesday 2026-12-08\n**3 missed/incomplete** (AM mgr: Vicki Lucey \u00b7 PM mgr: Anthony Pirtle)\n\n- **Checklist: Closing Checklist** \u2014 MISSED \u2192 **Anthony Pirtle**\n- **PM temp: 7PM: Time and Temp** \u2014 INCOMPLETE (94%) \u2192 **Anthony Pirtle**\n- **Shift-change temp: Shift Change** \u2014 INCOMPLETE (57%) \u2192 **Cortez Brown & Alexandra Campbell**\n"
+  "markdown": "### \ud83c\udf21\ufe0f Missing Time & Temps & Checklists \u2014 Thursday 2026-12-10\n**3 missed/incomplete** (AM mgr: Robert Cline \u00b7 PM mgr: Cortez Brown)\n\n- **Checklist: Closing Checklist** \u2014 MISSED \u2192 **Cortez Brown**\n- **Checklist: PM Pre-Shift Check** \u2014 INCOMPLETE (7%) \u2192 **Cortez Brown**\n- **Checklist: Pre Open** \u2014 INCOMPLETE (38%) \u2192 **Robert Cline**\n"
 }
