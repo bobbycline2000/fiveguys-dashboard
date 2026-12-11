@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-11 03:10 ET",
-  "overall": "red",
+  "generated": "2026-12-11 16:48 ET",
+  "overall": "green",
   "sources": [
     {
       "key": "sales",
       "label": "Sales / Labor",
-      "status": "red",
-      "as_of": "2026-12-07",
-      "detail": "report 2026-12-07 (4d ago)"
+      "status": "green",
+      "as_of": "2026-12-10",
+      "detail": "report 2026-12-10 (1d ago)"
     },
     {
       "key": "crunchtime",
       "label": "CrunchTime",
-      "status": "yellow",
-      "as_of": "2026-12-09",
-      "detail": "report 2026-12-09 (2d ago)"
+      "status": "green",
+      "as_of": "2026-12-10",
+      "detail": "report 2026-12-10 (1d ago)"
     },
     {
       "key": "foodcost",
@@ -27,8 +27,8 @@
       "key": "shops",
       "label": "Secret Shops",
       "status": "green",
-      "as_of": "2026-12-10",
-      "detail": "pull 2026-12-10 (1d ago)"
+      "as_of": "2026-12-11",
+      "detail": "pull 2026-12-11 (0d ago)"
     },
     {
       "key": "compliance",

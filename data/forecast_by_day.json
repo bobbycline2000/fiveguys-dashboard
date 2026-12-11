@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-11T03:04:46",
+    "generated": "2026-12-11T16:45:41",
     "today": "2026-12-11",
     "this_week_mon": "2026-12-07",
     "next_week_mon": "2026-12-14",
@@ -32,7 +32,7 @@
       "date": "2026-12-10",
       "name": "THU",
       "forecast": 4617.0,
-      "actual": 4459.03,
+      "actual": 4856.91,
       "is_next_week": false
     },
     {

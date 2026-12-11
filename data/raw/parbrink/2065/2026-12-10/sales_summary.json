@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "store_id": "2065",
+    "report_date": "2026-12-10",
+    "generated": "2026-12-11T16:43:59",
+    "source_pdf": "data/raw/parbrink/2065/2026-12-10/Sales Summary.pdf"
+  },
+  "gross_sales": 4910.91,
+  "net_sales": 4856.91,
+  "order_count": 187,
+  "guest_count": 841,
+  "order_average": 25.97,
+  "labor_cost": 841.4,
+  "labor_hours": 59.6,
+  "labor_percent": 17.32
+}
