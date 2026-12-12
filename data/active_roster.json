@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T03:10:20",
+  "generated": "2026-12-12T11:08:06",
   "window_start": "2026-11-09",
   "window_end": "2026-12-12",
   "employees": [
@@ -66,7 +66,7 @@
       ],
       "last_worked": "2026-12-11",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 182.3,
+      "hours_window": 183.4,
       "role": "Manager"
     },
     {
@@ -99,7 +99,7 @@
       ],
       "last_worked": "2026-12-11",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 93.6,
+      "hours_window": 94.7,
       "role": "Crew"
     },
     {
@@ -132,7 +132,7 @@
       ],
       "last_worked": "2026-12-11",
       "first_seen_in_window": "2026-11-09",
-      "hours_window": 185.1,
+      "hours_window": 186.2,
       "role": "Crew"
     },
     {
@@ -154,7 +154,7 @@
       ],
       "last_worked": "2026-12-11",
       "first_seen_in_window": "2026-11-10",
-      "hours_window": 114.7,
+      "hours_window": 115.1,
       "role": "Crew"
     },
     {
@@ -187,7 +187,7 @@
       ],
       "last_worked": "2026-12-11",
       "first_seen_in_window": "2026-11-18",
-      "hours_window": 143.2,
+      "hours_window": 144.3,
       "role": "Crew"
     },
     {
@@ -231,7 +231,7 @@
       ],
       "last_worked": "2026-12-11",
       "first_seen_in_window": "2026-11-19",
-      "hours_window": 61.5,
+      "hours_window": 62.6,
       "role": "Crew"
     },
     {
@@ -288,44 +288,44 @@
       "position": "2. Crew",
       "shifts": [
         "14:57-18:02",
-        "18:24-21:58"
+        "18:24-23:03"
       ],
-      "hours": 6.65
+      "hours": 7.73
     },
     {
       "name": "Maylin Hernandez Rodriguez",
       "position": "2. Crew",
       "shifts": [
         "15:02-18:41",
-        "19:03-21:58"
+        "19:03-23:03"
       ],
-      "hours": 6.57
+      "hours": 7.65
     },
     {
       "name": "Madison Cureton",
       "position": "Shift Leader-Hourly",
       "shifts": [
-        "15:03-21:58"
+        "15:03-23:04"
       ],
-      "hours": 6.92
+      "hours": 8.02
     },
     {
       "name": "Samuel Muradas",
       "position": "2. Crew",
       "shifts": [
         "16:01-19:15",
-        "19:46-21:58"
+        "19:46-23:03"
       ],
-      "hours": 5.43
+      "hours": 6.51
     },
     {
       "name": "Katherine Valentin",
       "position": "2. Crew",
       "shifts": [
         "16:19-18:59",
-        "19:29-21:58"
+        "19:29-22:21"
       ],
-      "hours": 5.16
+      "hours": 5.54
     },
     {
       "name": "Christina Torres",
@@ -341,9 +341,9 @@
       "position": "2. Crew",
       "shifts": [
         "18:02-19:50",
-        "20:00-21:58"
+        "20:00-23:03"
       ],
-      "hours": 3.77
+      "hours": 4.85
     }
   ]
 }
