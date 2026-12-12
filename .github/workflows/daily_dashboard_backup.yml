@@ -97,6 +97,10 @@ jobs:
       - name: Generate daily email debrief (fg2065 → Gmail → brief)
         if: env.PARBRINK_SKIP != '1'
         continue-on-error: true
+        env:
+          GRAPH_TENANT_ID:    ${{ secrets.GRAPH_TENANT_ID }}
+          GRAPH_CLIENT_ID:    ${{ secrets.GRAPH_CLIENT_ID }}
+          GRAPH_REFRESH_TOKEN: ${{ secrets.GRAPH_REFRESH_TOKEN }}
         run: python scraper/read_outlook_via_gmail.py
 
       # ── 4d. Pull yesterday's Par Brink reports email + attachments ────────

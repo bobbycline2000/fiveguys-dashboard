@@ -1,8 +1,8 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-12-11 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-12 by the daily brief audit.*
 
-**Jeff's 11/27 visit: all items fixed and reported to Jeff + Brad (11/30). Brad: "I appreciate your follow through."** They're on the daily walk now: **BOH wall above the ice machine, under the racks, trash can insides, chef base gaskets, shake cooler filter, shake brushes in the gray tote, Oreo bags dated, mushroom/onion water level.** Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
+**Jeff's 12/10–11 visit (Jeff 12/11): do these every day.** (1) **Check every label and expiration date twice before 9 AM** (cut vs whole jalapeño, In Use vs Not in Use). (2) **Every opened bread bag gets a "Used First" label; bread expires 6 days from the truck date.** (3) **4 PM tablet alarm: pull expired hot dogs and meat** (closers too). (4) **AM checklist done by 9 AM, no exceptions** (it was open at 10:30). (5) **Sanitizer 65–85°F** (it was too cold). (6) Clean chef base + gaskets, the drain under the hot table, trash can insides, behind the dress station, under the walk-in racks. (7) **Call Ecolab: the sanitizer dispenser only gives cold water, get hot reconnected.** (8) Fix the soap dispenser by expo, put outlet covers under the fry dump, toss melted/cracked utensils. Tomatoes stay in the walk-in until just before open; shake strawberries on the bottom of the cooler. Openers: tell the closers what you're watching. Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
 **Holidays**
 - **Christmas Eve: close at 4 PM. Christmas Day: closed.** Olo and delivery apps switch automatically. **ezCater does NOT: set the holiday hours in the ezCater Manager Tool.** **New Year's Eve and Day: regular hours.**
@@ -11,6 +11,7 @@
 - **Shake Hacks is LIVE: Dec 7 – Jan 24.** **Board goes up only with the replacement panel:** old panel off, new panel on, strips stuck and checked. **Still no replacement panel? Keep the board down, contact Alyssa Murrell Ruiz (corporate), tell Bobby.** Window cling comes down Jan 25; the register board stays (Combo of the Month in February). No new POS button: ring it as a regular shake with the mix-ins. Combos: PB + Chocolate + Bacon · Salted Caramel + Coffee + Oreo · Chocolate + Strawberry + Oreo. Goal: **5 more shakes a day.**
 - **$10 Bonus Cards are redeemable through Feb 28.** Digital, **key it in.** **1 per transaction**, takes $10 off the subtotal. Not on 3rd-party orders, tips, gift cards or with other discounts. No cash back.
 - **3rd-party promos through Dec 31:** dollars off orders over $30, plus a free shake or regular fry.
+- **Gift cards are paused in the app and online (12/11).** Still good at the register. Never take a gift card number over the phone.
 
 **Brad & Jeff's Standards**
 - **Crew labor 20% or under.** Schedules out **Monday by 5 PM**, built from CrunchTime forecasts. **Keep the Daily Report current every day, forecasts included.**
@@ -18,10 +19,8 @@
 - **"No ticket, no taco":** every employee meal gets rung in. Crew can't have shakes with burgers.
 - **FGU 0% overdue.** Bonuses depend on it.
 - **Winter readiness (Brad 12/2): snow shovels and ice melt on site ASAP.** Need shovels? Tell Jeff. **PFG REFUSED the ice melt on the 12/8 truck (item locked, not approved). Buy it locally or ask Jeff where to get it.**
-- **This week: NO All Market GM Call. District call Thu 12/10, 2:30 PM** (invite comes from Jeff). GM on the call.
 - **KPIs week ending 12/6 (Brad 12/9):** sales **+13.9%**, COGS **24.63% (best in Jeff's district)**, prime 49.37%, crew labor **22.29% (over the 20% goal)**, overtime 7.9 hrs / $175, cash -$49.98. **Cut overtime and get labor to 20%.**
-- **Shift Lead Qualifier (Brad 12/7): print it and post it on the communications board.**
-- **Store hours changes: email Brad, not Zendesk** (Zendesk won't accept them). Temp closures under 5 days still go through Zendesk.
+- **Shift Lead Qualifier (Brad 12/7): post it on the communications board.** **Store hours changes: email Brad, not Zendesk.** Temp closures under 5 days still go through Zendesk.
 - **Opening Manager Food Safety & Cleanliness Checklist (Jeff 12/4): every opener physically walks every area before doors open.** Bread labels, hoods, behind grill/fryers, shake machine + filter, dressing station, walk-in, mop sink, dish racks, chemicals approved + labeled, sanitizer PPM and 65–85°F, thermometer ice-bath check, **two working probes**, veggie wash tested, dumpster lids + gates closed. Fix it on the spot; report broken equipment.
 - **Steritech 100%, MMCCA under 10.** Every bread bag dated in 2 spots, date labels on the **side** of containers, no unapproved chemicals in the building.
 
@@ -35,13 +34,13 @@
 
 **Open Items at Dixie**
 - **11/25 Lunch secret shop scored 20%.** **Debrief Alexandra, Vicki, Lidy and Rodolfo if not done.** Greet, upsell fries/drink/shake, tickets under 6 minutes.
-- **New hires not in FGU yet: Rodolfo (overdue), Samuel, Laura, Hannah, Daiden, Raul.** Get them added and started. **Raul Guerrero:** background check sent 12/10, HR sent his onboarding packet 12/11.
+- **New hires not in FGU yet: Rodolfo (overdue), Samuel, Laura, Daiden, Raul.** Get them added and started. **Raul Guerrero:** background check sent 12/10, HR sent his onboarding packet 12/11.
 - **Payroll needs a pay card for Daiden Gray.** Send it to Victoria Barkhimer if not done.
 - **TriMark smallwares order (colander, cutter blades + bushings + block, grill blades, fry scoops, buckets, labels, ketchup pump) was placed 12/8.** Check it in when it lands.
-- **Alex's certification paperwork is with Jeff** (since 11/27).
-- **Steritech self-assessment 12/5: 98, 0 critical, 2 non-critical** (up from 96). **Fix the 2 non-critical items.**
-- **Mop sink needs caulk:** Zendesk ticket #10414 open with Craig (12/5). Follow up if it isn't done this week.
-- **BOTH probes are broken. ComplianceMate put us on Manual Mode for 15 working days (12/8).** **On the tablet: three lines > Sync > Synchronize Data.** **ThermoWorks RMA # N357291: the prepaid return label came 12/10 (in fg2065). Print it, box both probes (NOT a Priority Mail box), ship Ground, and reply to ThermoWorks with our return address + a contact name.** Ship them or we lose Manual Mode. Tell ComplianceMate (ticket 215294) when they're back. Tablet or internet down? **Paper temp logs every hour.**
+- **Alexandra Campbell is a certified Shift Leader (12/11, 100% on the test).** **Vicki Lucey's QC certification expired: get it renewed.**
+- **Payroll "Active No Pay" list (Jeff 12/11): 45 old Dixie names.** Submit PAFs in Alliance to terminate them, or write the reason + rehire yes/no on the sheet, and send it back to Victoria Barkhimer. **Zack Whitten is on it (last shift 11/15): tell Victoria if he still works here.**
+- **Steritech self-assessment 12/5: 98, 0 critical, 2 non-critical.** **Fix the 2 non-critical items.** **Mop sink caulk:** Zendesk #10414 with Craig (12/5): follow up.
+- **BOTH probes are broken. ComplianceMate put us on Manual Mode for 15 working days (12/8).** **On the tablet: three lines > Sync > Synchronize Data.** **ThermoWorks RMA # N357291: the prepaid return label came 12/10 (in fg2065). Print it, box both probes (NOT a Priority Mail box), ship Ground, and reply to ThermoWorks with our return address + a contact name.** Ship them or we lose Manual Mode. Tell ComplianceMate (ticket 215294) when they're back. **Walk-in sensor stopped reporting overnight 12/12: check the sensor gateway power + internet; still down? ticket ComplianceMate.** Tablet or internet down? **Paper temp logs every hour.**
 - **Secret shop names:** answer the office's request the **same day**, or the crew's payout gets held. **Pam asked 12/9 for the 11/29 Dinner names: reply today if not done.**
 - **Health permit expires Dec 31.** Renew online or call 502-574-6650 (invoice came in October). $100 late fee after 60 days.
 - **Hiring:** HR posted the **Assistant Manager + Shift Leader ads** (12/9). Watch Indeed for applicants.

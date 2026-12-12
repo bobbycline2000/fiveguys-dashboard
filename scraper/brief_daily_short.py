@@ -352,7 +352,8 @@ def _section_action(categorized: dict) -> list[str]:
             # Directives (checklists) must come through whole — Brad's Thanksgiving list was
             # cut at 220 chars (audit 2026-11-25).
             # Jeff's 11/27 site-visit report (~3k chars) was cut mid-sentence at 2000 (audit 2026-11-28).
-            items.append(f"**{who} — {em.get('subject', '')}:** {body[:4000]}{'…' if len(body) > 4000 else ''}")
+            # Jeff's 12/10-11 report (~5.5k) lost its Key Priorities at 4000 (audit 2026-12-12).
+            items.append(f"**{who} — {em.get('subject', '')}:** {body[:7000]}{'…' if len(body) > 7000 else ''}")
     # HR (Jeni Moffatt / payroll / onboarding) lands in "Estep Corporate / Admin" — deadlines
     # like open enrollment were being dropped from the short brief (audit 2026-11-24).
     for em in categorized.get("Estep Corporate / Admin", []):

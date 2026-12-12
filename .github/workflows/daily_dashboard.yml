@@ -392,6 +392,12 @@ jobs:
           MS_TENANT_ID: ${{ secrets.MS_TENANT_ID }}
           MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
           MS_CLIENT_SECRET: ${{ secrets.MS_CLIENT_SECRET }}
+          # Without these the script fell back to Gmail forwarding (4 msgs, 0 work
+          # emails) and its duplicate guard could not see the fg2065 inbox, so a
+          # re-dispatch sent an empty second brief (audit 2026-12-12).
+          GRAPH_TENANT_ID:    ${{ secrets.GRAPH_TENANT_ID }}
+          GRAPH_CLIENT_ID:    ${{ secrets.GRAPH_CLIENT_ID }}
+          GRAPH_REFRESH_TOKEN: ${{ secrets.GRAPH_REFRESH_TOKEN }}
         run: python scraper/read_outlook_via_gmail.py
 
       # ── 5b11a. Refresh + pull Five Guys University (Schoox) training ─────
