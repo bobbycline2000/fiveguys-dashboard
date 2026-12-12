@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "current_month": "2026-12",
   "current_month_label": "December 2026",
   "store_avg_month": 100.0,
@@ -22,6 +22,14 @@
       "month_n": 0,
       "ytd_avg": 87.4,
       "ytd_n": 18
+    },
+    {
+      "first": "Christina",
+      "name": "Christina Torres",
+      "month_avg": null,
+      "month_n": 0,
+      "ytd_avg": null,
+      "ytd_n": 0
     },
     {
       "first": "Cortez",

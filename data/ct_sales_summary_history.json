@@ -1,15 +1,5 @@
 [
   {
-    "business_date": "2026-11-20",
-    "deposit": 646.86,
-    "over_short": 0.0,
-    "book_cash": 646.86,
-    "gross_sales": 6280.24,
-    "net_sales": 5924.94,
-    "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
-  },
-  {
     "business_date": "2026-11-21",
     "deposit": 630.99,
     "over_short": 0.0,
@@ -17,7 +7,7 @@
     "gross_sales": 6240.26,
     "net_sales": 5887.11,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-11-22",
@@ -27,7 +17,7 @@
     "gross_sales": 5196.33,
     "net_sales": 4902.36,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-11-23",
@@ -37,7 +27,7 @@
     "gross_sales": 4445.36,
     "net_sales": 4193.88,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-11-24",
@@ -47,7 +37,7 @@
     "gross_sales": 4067.28,
     "net_sales": 3837.25,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-11-25",
@@ -57,7 +47,7 @@
     "gross_sales": 5872.59,
     "net_sales": 5540.45,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-11-27",
@@ -67,7 +57,7 @@
     "gross_sales": 4350.54,
     "net_sales": 4104.37,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-11-28",
@@ -77,7 +67,7 @@
     "gross_sales": 6320.63,
     "net_sales": 5963.13,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-11-29",
@@ -87,7 +77,7 @@
     "gross_sales": 6353.2,
     "net_sales": 5993.8,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-11-30",
@@ -97,7 +87,7 @@
     "gross_sales": 4856.32,
     "net_sales": 4581.61,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-01",
@@ -107,7 +97,7 @@
     "gross_sales": 3987.02,
     "net_sales": 3761.48,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-02",
@@ -117,7 +107,7 @@
     "gross_sales": 5067.39,
     "net_sales": 4780.7,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-03",
@@ -127,7 +117,7 @@
     "gross_sales": 4977.88,
     "net_sales": 4696.28,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-04",
@@ -137,7 +127,7 @@
     "gross_sales": 6184.73,
     "net_sales": 5834.88,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-05",
@@ -147,7 +137,7 @@
     "gross_sales": 6121.98,
     "net_sales": 5775.7,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-06",
@@ -157,7 +147,7 @@
     "gross_sales": 5425.34,
     "net_sales": 5118.4,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-07",
@@ -167,7 +157,7 @@
     "gross_sales": 4877.31,
     "net_sales": 4601.48,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-08",
@@ -177,7 +167,7 @@
     "gross_sales": 4276.49,
     "net_sales": 4034.53,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-09",
@@ -187,7 +177,7 @@
     "gross_sales": 5806.43,
     "net_sales": 5477.93,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
   },
   {
     "business_date": "2026-12-10",
@@ -197,6 +187,16 @@
     "gross_sales": 5148.11,
     "net_sales": 4856.91,
     "register_count": 1,
-    "captured_at": "2026-12-11T16:48:06"
+    "captured_at": "2026-12-12T03:10:21"
+  },
+  {
+    "business_date": "2026-12-11",
+    "deposit": 0.0,
+    "over_short": -758.93,
+    "book_cash": 758.93,
+    "gross_sales": 5988.96,
+    "net_sales": 5650.18,
+    "register_count": 1,
+    "captured_at": "2026-12-12T03:10:21"
   }
 ]
