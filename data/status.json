@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12 11:08 ET",
+  "generated": "2026-12-13 01:56 ET",
   "overall": "yellow",
   "sources": [
     {
@@ -7,20 +7,20 @@
       "label": "Sales / Labor",
       "status": "yellow",
       "as_of": "2026-12-10",
-      "detail": "report 2026-12-10 (2d ago)"
+      "detail": "report 2026-12-10 (3d ago)"
     },
     {
       "key": "crunchtime",
       "label": "CrunchTime",
-      "status": "green",
+      "status": "yellow",
       "as_of": "2026-12-11",
-      "detail": "report 2026-12-11 (1d ago)"
+      "detail": "report 2026-12-11 (2d ago)"
     },
     {
       "key": "foodcost",
       "label": "Food Cost %",
       "status": "green",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "detail": "food cost plan updated (0d ago)"
     },
     {
@@ -28,20 +28,20 @@
       "label": "Secret Shops",
       "status": "green",
       "as_of": "2026-12-12",
-      "detail": "pull 2026-12-12 (0d ago)"
+      "detail": "pull 2026-12-12 (1d ago)"
     },
     {
       "key": "compliance",
       "label": "ComplianceMate",
       "status": "green",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "detail": "file updated (0d ago)"
     },
     {
       "key": "daily",
       "label": "Daily Numbers",
       "status": "green",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "detail": "file updated (0d ago)"
     }
   ]

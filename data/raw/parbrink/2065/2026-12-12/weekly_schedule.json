@@ -5,53 +5,47 @@
     "report_date": "2026-12-12",
     "week_start": "2026-12-07",
     "week_end": "2026-12-13",
-    "generated": "2026-12-12T07:01:19-04:00",
+    "generated": "2026-12-12T21:49:01-04:00",
     "source_url": "https://fiveguysfr77.ct-teamworx.com/views/manager/tablet/home.jsp"
   },
   "totals_by_day": {
-    "2026-12-12": 79.5
+    "2026-12-12": 76.75
   },
   "schedule": {
     "2026-12-12": {
       "date": "2026-12-12",
       "day_of_week": "Saturday",
-      "scheduled_hours": 79.5,
+      "scheduled_hours": 76.75,
       "shifts": [
-        {
-          "name": "Lidy H.",
-          "role": "Crew",
-          "start": "07:30 AM",
-          "end": "03:00 PM"
-        },
-        {
-          "name": "Katherine V.",
-          "role": "Crew",
-          "start": "09:00 AM",
-          "end": "04:00 PM"
-        },
         {
           "name": "Daiden G.",
           "role": "Crew",
-          "start": "11:00 AM",
-          "end": "07:30 PM"
+          "start": "08:00 AM",
+          "end": "04:00 PM"
+        },
+        {
+          "name": "Emanuela K.",
+          "role": "Crew",
+          "start": "08:00 AM",
+          "end": "03:00 PM"
         },
         {
           "name": "Laura L.",
           "role": "Crew",
-          "start": "12:00 PM",
-          "end": "04:00 PM"
+          "start": "11:00 AM",
+          "end": "07:45 PM"
         },
         {
-          "name": "Francisco M.",
+          "name": "Maylin R.",
           "role": "Crew",
           "start": "03:00 PM",
           "end": "11:00 PM"
         },
         {
-          "name": "Emanuela K.",
+          "name": "Katherine V.",
           "role": "Crew",
           "start": "04:30 PM",
-          "end": "11:00 PM"
+          "end": "10:30 PM"
         },
         {
           "name": "Rodolfo T.",
@@ -60,16 +54,16 @@
           "end": "11:00 PM"
         },
         {
-          "name": "Samuel M.",
-          "role": "Crew",
-          "start": "05:00 PM",
-          "end": "11:00 PM"
+          "name": "Vicki L.",
+          "role": "Shift Lead",
+          "start": "07:00 AM",
+          "end": "04:00 PM"
         },
         {
-          "name": "Robert C.",
-          "role": "General Manager",
-          "start": "07:00 AM",
-          "end": "05:00 PM"
+          "name": "Alexandra C.",
+          "role": "Shift Lead",
+          "start": "12:00 PM",
+          "end": "08:00 PM"
         },
         {
           "name": "Cortez B.",
@@ -89,43 +83,37 @@
   "today": {
     "date": "2026-12-12",
     "day_of_week": "Saturday",
-    "scheduled_hours": 79.5,
+    "scheduled_hours": 76.75,
     "shifts": [
-      {
-        "name": "Lidy H.",
-        "role": "Crew",
-        "start": "07:30 AM",
-        "end": "03:00 PM"
-      },
-      {
-        "name": "Katherine V.",
-        "role": "Crew",
-        "start": "09:00 AM",
-        "end": "04:00 PM"
-      },
       {
         "name": "Daiden G.",
         "role": "Crew",
-        "start": "11:00 AM",
-        "end": "07:30 PM"
+        "start": "08:00 AM",
+        "end": "04:00 PM"
+      },
+      {
+        "name": "Emanuela K.",
+        "role": "Crew",
+        "start": "08:00 AM",
+        "end": "03:00 PM"
       },
       {
         "name": "Laura L.",
         "role": "Crew",
-        "start": "12:00 PM",
-        "end": "04:00 PM"
+        "start": "11:00 AM",
+        "end": "07:45 PM"
       },
       {
-        "name": "Francisco M.",
+        "name": "Maylin R.",
         "role": "Crew",
         "start": "03:00 PM",
         "end": "11:00 PM"
       },
       {
-        "name": "Emanuela K.",
+        "name": "Katherine V.",
         "role": "Crew",
         "start": "04:30 PM",
-        "end": "11:00 PM"
+        "end": "10:30 PM"
       },
       {
         "name": "Rodolfo T.",
@@ -134,16 +122,16 @@
         "end": "11:00 PM"
       },
       {
-        "name": "Samuel M.",
-        "role": "Crew",
-        "start": "05:00 PM",
-        "end": "11:00 PM"
+        "name": "Vicki L.",
+        "role": "Shift Lead",
+        "start": "07:00 AM",
+        "end": "04:00 PM"
       },
       {
-        "name": "Robert C.",
-        "role": "General Manager",
-        "start": "07:00 AM",
-        "end": "05:00 PM"
+        "name": "Alexandra C.",
+        "role": "Shift Lead",
+        "start": "12:00 PM",
+        "end": "08:00 PM"
       },
       {
         "name": "Cortez B.",
