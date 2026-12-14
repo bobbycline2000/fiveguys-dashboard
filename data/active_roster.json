@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T01:43:34",
+  "generated": "2026-12-14T06:36:12",
   "window_start": "2026-11-16",
   "window_end": "2026-12-14",
   "employees": [
@@ -33,7 +33,7 @@
       ],
       "last_worked": "2026-12-11",
       "first_seen_in_window": "2026-12-11",
-      "hours_window": 2.2,
+      "hours_window": 0.0,
       "role": "Manager"
     },
     {
@@ -44,7 +44,7 @@
       ],
       "last_worked": "2026-12-13",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 126.3,
+      "hours_window": 128.8,
       "role": "Manager"
     },
     {
@@ -66,7 +66,7 @@
       ],
       "last_worked": "2026-12-13",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 152.1,
+      "hours_window": 154.5,
       "role": "Manager"
     },
     {
@@ -77,7 +77,7 @@
       ],
       "last_worked": "2026-12-12",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 154.1,
+      "hours_window": 147.3,
       "role": "Manager"
     },
     {
@@ -154,7 +154,7 @@
       ],
       "last_worked": "2026-12-13",
       "first_seen_in_window": "2026-11-19",
-      "hours_window": 98.5,
+      "hours_window": 100.8,
       "role": "Crew"
     },
     {
@@ -176,7 +176,7 @@
       ],
       "last_worked": "2026-12-12",
       "first_seen_in_window": "2026-11-17",
-      "hours_window": 154.3,
+      "hours_window": 156.9,
       "role": "Crew"
     },
     {
@@ -187,7 +187,7 @@
       ],
       "last_worked": "2026-12-13",
       "first_seen_in_window": "2026-11-18",
-      "hours_window": 149.7,
+      "hours_window": 152.0,
       "role": "Crew"
     },
     {
@@ -220,7 +220,7 @@
       ],
       "last_worked": "2026-12-13",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 131.2,
+      "hours_window": 133.6,
       "role": "Crew"
     },
     {
@@ -261,9 +261,9 @@
       "shifts": [
         "11:21-11:21",
         "15:03-17:30",
-        "17:57-20:43"
+        "17:57-23:09"
       ],
-      "hours": 5.22
+      "hours": 7.65
     },
     {
       "name": "Alexandra Campbell",
@@ -279,35 +279,35 @@
       "position": "2. Crew",
       "shifts": [
         "15:01-18:01",
-        "18:19-20:43"
+        "18:19-23:01"
       ],
-      "hours": 5.4
+      "hours": 7.7
     },
     {
       "name": "Katherine Valentin",
       "position": "2. Crew",
       "shifts": [
         "16:34-18:31",
-        "19:03-20:43"
+        "19:03-23:04"
       ],
-      "hours": 3.62
+      "hours": 5.97
     },
     {
       "name": "Rodolfo Trujillo",
       "position": "2. Crew",
       "shifts": [
         "16:53-18:56",
-        "19:30-20:43"
+        "19:30-23:04"
       ],
-      "hours": 3.27
+      "hours": 5.62
     },
     {
       "name": "Madison Cureton",
       "position": "Shift Leader-Hourly",
       "shifts": [
-        "17:27-20:43"
+        "17:27-23:05"
       ],
-      "hours": 3.27
+      "hours": 5.63
     }
   ]
 }

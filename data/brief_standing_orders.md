@@ -1,6 +1,6 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-12-12 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-14 by the daily brief audit.*
 
 **Jeff's 12/10–11 visit (Jeff 12/11): do these every day.** (1) **Check every label and expiration date twice before 9 AM** (cut vs whole jalapeño, In Use vs Not in Use). (2) **Every opened bread bag gets a "Used First" label; bread expires 6 days from the truck date.** (3) **4 PM tablet alarm: pull expired hot dogs and meat** (closers too). (4) **AM checklist done by 9 AM, no exceptions** (it was open at 10:30). (5) **Sanitizer 65–85°F** (it was too cold). (6) Clean chef base + gaskets, the drain under the hot table, trash can insides, behind the dress station, under the walk-in racks. (7) **Call Ecolab: the sanitizer dispenser only gives cold water, get hot reconnected.** (8) Fix the soap dispenser by expo, put outlet covers under the fry dump, toss melted/cracked utensils. Tomatoes stay in the walk-in until just before open; shake strawberries on the bottom of the cooler. Openers: tell the closers what you're watching. Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
@@ -11,7 +11,7 @@
 - **Shake Hacks is LIVE: Dec 7 – Jan 24.** **Board goes up only with the replacement panel:** old panel off, new panel on, strips stuck and checked. **Still no replacement panel? Keep the board down, contact Alyssa Murrell Ruiz (corporate), tell Bobby.** Window cling comes down Jan 25; the register board stays (Combo of the Month in February). No new POS button: ring it as a regular shake with the mix-ins. Combos: PB + Chocolate + Bacon · Salted Caramel + Coffee + Oreo · Chocolate + Strawberry + Oreo. Goal: **5 more shakes a day.**
 - **$10 Bonus Cards are redeemable through Feb 28.** Digital, **key it in.** **1 per transaction**, takes $10 off the subtotal. Not on 3rd-party orders, tips, gift cards or with other discounts. No cash back.
 - **3rd-party promos through Dec 31:** dollars off orders over $30, plus a free shake or regular fry.
-- **Gift cards are paused in the app and online (12/11).** Still good at the register. Never take a gift card number over the phone.
+- **Gift cards are paused in the app and online (12/11).** Still good at the register. Never take a gift card number over the phone. **Review the holiday gift card fraud best practices with every shift lead through New Year's.**
 
 **Brad & Jeff's Standards**
 - **Crew labor 20% or under.** Schedules out **Monday by 5 PM**, built from CrunchTime forecasts. **Keep the Daily Report current every day, forecasts included.**
@@ -27,12 +27,11 @@
 **Kitchen & Tools (Patty Press 11/30 + 12/7)**
 - **Cut potatoes: shake off the extra water before the white buckets.** Use the perforated tub.
 - **New CrunchTime report: Labor > Reports > Employee Attendance.** Shows no-shows, late-ins, early-ins and late-outs with the dollar cost. **Sort by Shift Value Variance and run it weekly.**
-- **Gift card fraud: review the holiday best practices with every shift lead through New Year's.**
 - **Uber Eats:** keep driver wait under 5.5 minutes this quarter to earn free sponsored ads next quarter. Bag it before the driver walks in.
 - **New certification process starts Jan 4:** managers in certification read the new FGU materials before then.
-- **Potatoes may arrive in a wider, shorter temporary bag** (corporate alert 12/3). Same weight, same count: accept the delivery. Gone by Dec 31.
 
 **Open Items at Dixie**
+- **Guest complaint, Marketforce L3 case #5Z7NZL (Sat 12/12 dinner):** app order at 4:18 PM took 33 minutes; six later guests got food first; guest said the crew was "kicking it." Sent to Brad, Jeff and corporate. **Open the case, follow up with the guest and close it.** Make app orders **in ticket order**, and check the app screen every few minutes at dinner.
 - **11/25 Lunch secret shop scored 20%.** **Debrief Alexandra, Vicki, Lidy and Rodolfo if not done.** Greet, upsell fries/drink/shake, tickets under 6 minutes.
 - **New hires not in FGU yet: Rodolfo (overdue), Samuel, Laura, Daiden, Raul.** Get them added and started. **Raul Guerrero:** background check sent 12/10, HR sent his onboarding packet 12/11.
 - **Payroll needs a pay card for Daiden Gray.** Send it to Victoria Barkhimer if not done.

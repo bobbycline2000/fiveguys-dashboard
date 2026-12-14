@@ -689,9 +689,11 @@ def build_secret_shop_corner() -> str:
     if _kpi_parts:
         lines.append("  - " + " · ".join(_kpi_parts))
     if avg.get("month", {}).get("score") is not None:
-        lines.append(f"- **Month average:** {avg['month']['score']}% (n={avg['month']['n']})")
+        # shops.json averages are rolling windows (30/90 days), not calendar month/quarter;
+        # labelled "Month" they contradicted the scoreboard's calendar month (audit 2026-12-14).
+        lines.append(f"- **Last 30 days average:** {avg['month']['score']}% (n={avg['month']['n']})")
     if avg.get("quarter", {}).get("score") is not None:
-        lines.append(f"- **Quarter average:** {avg['quarter']['score']}% (n={avg['quarter']['n']})")
+        lines.append(f"- **Last 90 days average:** {avg['quarter']['score']}% (n={avg['quarter']['n']})")
     lines.append(f"- **Total shops on file:** {len(shops)}")
     lines.append("")
 
