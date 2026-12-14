@@ -284,8 +284,8 @@
    ],
    [
     "STAFFING / TEAM READINESS",
-    "Open positions / attendance concerns: roster 20 (1 new hires not on the clock yet); FGU overdue 0%; CSP 0.01",
-    "Red: CSP 0.01 vs 0. Assign overdue FGU modules; follow up each shift until complete.",
+    "Open positions / attendance concerns: roster 20 (1 new hires not on the clock yet); FGU overdue 0%; CSP 1",
+    "Red: CSP 1 vs 0. Assign overdue FGU modules; follow up each shift until complete.",
     "Bobby Cline",
     "12/18/2026",
     "Not Started"
@@ -299,6 +299,6 @@
     "Not Started"
    ]
   ],
-  "written": "2026-12-14T11:20"
+  "written": "2026-12-14T11:32"
  }
 }
