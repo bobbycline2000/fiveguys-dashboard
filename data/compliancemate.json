@@ -1,12 +1,12 @@
 {
   "meta": {
-    "date": "2026-12-11",
-    "generated": "12/13/2026 at 02:17 AM",
+    "date": "2026-12-12",
+    "generated": "12/14/2026 at 01:34 AM",
     "location": "2065",
     "status": "ok",
     "source": "api"
   },
-  "overall_pct": 55,
+  "overall_pct": 58,
   "lists": [
     {
       "name": "11AM: Time and Temp",
@@ -49,11 +49,6 @@
       "raw": "PM Pre-Shift Check\n100% | 100%"
     },
     {
-      "name": "Friday Milkshake Cleaning Check",
-      "pct": 100,
-      "raw": "Friday Milkshake Cleaning Check\n100% | 100%"
-    },
-    {
       "name": "Closing Checklist",
       "pct": 100,
       "raw": "Closing Checklist\n100% | 100%"
@@ -70,8 +65,8 @@
     },
     {
       "name": "Closing",
-      "pct": 0,
-      "raw": "Closing\n0% | 0%"
+      "pct": 100,
+      "raw": "Closing\n100% | 100%"
     },
     {
       "name": "Weekly Store Inspection",

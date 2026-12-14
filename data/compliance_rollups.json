@@ -1,12 +1,12 @@
 {
   "meta": {
     "store_id": "2065",
-    "anchor_date": "2026-12-11",
-    "days_seen_total": 207,
+    "anchor_date": "2026-12-12",
+    "days_seen_total": 208,
     "days_in_week": 7,
     "days_in_month": 30,
     "days_in_quarter": 69,
-    "generated": "2026-12-13T02:18:36"
+    "generated": "2026-12-14T01:36:45"
   },
   "week": {
     "required_pct_avg": 93.0,

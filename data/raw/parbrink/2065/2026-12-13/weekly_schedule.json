@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "source": "Teamworx Daily Roster (Playwright scrape)",
+    "store_id": "2065",
+    "report_date": "2026-12-13",
+    "week_start": "2026-12-07",
+    "week_end": "2026-12-13",
+    "generated": "2026-12-13T21:34:41-04:00",
+    "source_url": "https://fiveguysfr77.ct-teamworx.com/views/manager/tablet/home.jsp"
+  },
+  "totals_by_day": {
+    "2026-12-13": 71.0
+  },
+  "schedule": {
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "day_of_week": "Sunday",
+      "scheduled_hours": 71.0,
+      "shifts": [
+        {
+          "name": "Lidy H.",
+          "role": "Crew",
+          "start": "08:00 AM",
+          "end": "04:00 PM"
+        },
+        {
+          "name": "Laura L.",
+          "role": "Crew",
+          "start": "09:00 AM",
+          "end": "03:00 PM"
+        },
+        {
+          "name": "Rodolfo T.",
+          "role": "Crew",
+          "start": "09:00 AM",
+          "end": "04:00 PM"
+        },
+        {
+          "name": "Maylin R.",
+          "role": "Crew",
+          "start": "03:00 PM",
+          "end": "11:00 PM"
+        },
+        {
+          "name": "Emanuela K.",
+          "role": "Crew",
+          "start": "04:30 PM",
+          "end": "11:00 PM"
+        },
+        {
+          "name": "Daiden G.",
+          "role": "Crew",
+          "start": "05:00 PM",
+          "end": "10:30 PM"
+        },
+        {
+          "name": "Ailen C.",
+          "role": "Crew",
+          "start": "06:00 PM",
+          "end": "11:00 PM"
+        },
+        {
+          "name": "Robert C.",
+          "role": "General Manager",
+          "start": "06:00 AM",
+          "end": "03:00 PM"
+        },
+        {
+          "name": "Cortez B.",
+          "role": "Shift Lead",
+          "start": "11:00 AM",
+          "end": "07:00 PM"
+        },
+        {
+          "name": "Madison C.",
+          "role": "Shift Lead",
+          "start": "03:00 PM",
+          "end": "11:00 PM"
+        }
+      ]
+    }
+  },
+  "today": {
+    "date": "2026-12-13",
+    "day_of_week": "Sunday",
+    "scheduled_hours": 71.0,
+    "shifts": [
+      {
+        "name": "Lidy H.",
+        "role": "Crew",
+        "start": "08:00 AM",
+        "end": "04:00 PM"
+      },
+      {
+        "name": "Laura L.",
+        "role": "Crew",
+        "start": "09:00 AM",
+        "end": "03:00 PM"
+      },
+      {
+        "name": "Rodolfo T.",
+        "role": "Crew",
+        "start": "09:00 AM",
+        "end": "04:00 PM"
+      },
+      {
+        "name": "Maylin R.",
+        "role": "Crew",
+        "start": "03:00 PM",
+        "end": "11:00 PM"
+      },
+      {
+        "name": "Emanuela K.",
+        "role": "Crew",
+        "start": "04:30 PM",
+        "end": "11:00 PM"
+      },
+      {
+        "name": "Daiden G.",
+        "role": "Crew",
+        "start": "05:00 PM",
+        "end": "10:30 PM"
+      },
+      {
+        "name": "Ailen C.",
+        "role": "Crew",
+        "start": "06:00 PM",
+        "end": "11:00 PM"
+      },
+      {
+        "name": "Robert C.",
+        "role": "General Manager",
+        "start": "06:00 AM",
+        "end": "03:00 PM"
+      },
+      {
+        "name": "Cortez B.",
+        "role": "Shift Lead",
+        "start": "11:00 AM",
+        "end": "07:00 PM"
+      },
+      {
+        "name": "Madison C.",
+        "role": "Shift Lead",
+        "start": "03:00 PM",
+        "end": "11:00 PM"
+      }
+    ]
+  }
+}
