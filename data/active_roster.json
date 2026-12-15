@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T07:28:08",
+  "generated": "2026-12-15T13:15:41",
   "window_start": "2026-11-16",
   "window_end": "2026-12-15",
   "employees": [
@@ -42,9 +42,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-14",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 136.2,
+      "hours_window": 137.5,
       "role": "Manager"
     },
     {
@@ -77,7 +77,7 @@
       ],
       "last_worked": "2026-12-14",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 170.4,
+      "hours_window": 172.0,
       "role": "Manager"
     },
     {
@@ -86,9 +86,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-13",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-17",
-      "hours_window": 158.6,
+      "hours_window": 164.7,
       "role": "Manager"
     },
     {
@@ -174,9 +174,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-14",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-17",
-      "hours_window": 167.4,
+      "hours_window": 172.5,
       "role": "Crew"
     },
     {
@@ -218,9 +218,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-14",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 140.2,
+      "hours_window": 145.1,
       "role": "Crew"
     },
     {
@@ -259,9 +259,9 @@
       "name": "Robert Cline",
       "position": "General Manager-Salary",
       "shifts": [
-        "09:20-02:27"
+        "09:20-04:00"
       ],
-      "hours": 17.13
+      "hours": 18.67
     },
     {
       "name": "Cortez Brown",

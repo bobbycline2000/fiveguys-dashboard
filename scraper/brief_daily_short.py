@@ -404,6 +404,14 @@ def _section_action(categorized: dict) -> list[str]:
             items.append(f"🛒 **Office needs names for the {mo}/{dy} {m.group(3) or ''} shop** (reply to secretshop@estep-co.com today or the payout is held): "
                          + (", ".join(names) if names else "pull the on-shift list from CrunchTime Employee Time Detail."))
             continue
+        # Marketforce L1–L4 guest-complaint cases showed the subject only (audit 2026-12-15).
+        cbody = re.sub(r"\s+", " ", em.get("body") or em.get("snippet") or "").strip()
+        cm = re.search(r"Report #:\s*(\w+).*?Comments:\s*(.*?)(?:Notification Recipients|Do not reply|$)", cbody)
+        if cm:
+            txt = cm.group(2).strip()
+            items.append(f"🛒 **Guest complaint — {subj}** (case #{cm.group(1)}: open it in KnowledgeForce, call the guest, close it): "
+                         f"{txt[:600]}{'…' if len(txt) > 600 else ''}")
+            continue
         items.append(f"🛒 {subj}")
     # FoodLogiQ / Steritech land in other categories; managers must see them (audit 2026-11-22).
     for cat, ems in categorized.items():
