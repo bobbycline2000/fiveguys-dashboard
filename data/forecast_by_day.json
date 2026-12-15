@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-12-14T01:36:45",
-    "today": "2026-12-14",
+    "generated": "2026-12-15T07:22:40",
+    "today": "2026-12-15",
     "this_week_mon": "2026-12-14",
     "next_week_mon": "2026-12-21",
     "week_convention": "Mon-Sun"
@@ -11,7 +11,7 @@
       "date": "2026-12-14",
       "name": "MON",
       "forecast": 3969.0,
-      "actual": 4601.48,
+      "actual": 4279.98,
       "is_next_week": false
     },
     {
@@ -59,28 +59,28 @@
     {
       "date": "2026-12-21",
       "name": "MON",
-      "forecast": 4155.0,
+      "forecast": 4590.0,
       "actual": null,
       "is_next_week": true
     },
     {
       "date": "2026-12-22",
       "name": "TUE",
-      "forecast": 3741.0,
+      "forecast": 5465.0,
       "actual": null,
       "is_next_week": true
     },
     {
       "date": "2026-12-23",
       "name": "WED",
-      "forecast": 5032.0,
+      "forecast": 5534.0,
       "actual": null,
       "is_next_week": true
     },
     {
       "date": "2026-12-24",
       "name": "THU",
-      "forecast": 4814.0,
+      "forecast": 2250.0,
       "actual": null,
       "is_next_week": true
     },

@@ -1,47 +1,47 @@
 {
   "meta": {
     "store_id": "2065",
-    "anchor_date": "2026-12-10",
-    "generated": "2026-12-14T02:11:26",
-    "days_seen_total": 224,
-    "days_in_week": 5,
-    "days_in_month": 27,
-    "days_in_quarter": 86
+    "anchor_date": "2026-12-13",
+    "generated": "2026-12-15T07:20:37",
+    "days_seen_total": 225,
+    "days_in_week": 3,
+    "days_in_month": 25,
+    "days_in_quarter": 84
   },
   "week": {
-    "net_sales": 26187.37,
-    "gross_sales": 26975.37,
-    "order_count": 1012,
-    "guest_count": 4667,
-    "labor_cost": 4410.96,
-    "labor_hours": 359.87,
-    "labor_percent": 16.84,
-    "sales_per_guest": 5.61,
-    "avg_ticket": 25.88,
-    "days": 5
+    "net_sales": 14371.67,
+    "gross_sales": 14863.44,
+    "order_count": 573,
+    "guest_count": 2534,
+    "labor_cost": 2488.66,
+    "labor_hours": 198.42,
+    "labor_percent": 17.32,
+    "sales_per_guest": 5.67,
+    "avg_ticket": 25.08,
+    "days": 3
   },
   "month": {
-    "net_sales": 131518.09,
-    "gross_sales": 136224.73,
-    "order_count": 5051,
-    "guest_count": 23508,
-    "labor_cost": 23819.41,
-    "labor_hours": 1892.98,
-    "labor_percent": 18.11,
-    "sales_per_guest": 5.59,
-    "avg_ticket": 26.04,
-    "days": 27
+    "net_sales": 120973.71,
+    "gross_sales": 125328.25,
+    "order_count": 4662,
+    "guest_count": 21619,
+    "labor_cost": 22104.12,
+    "labor_hours": 1739.23,
+    "labor_percent": 18.27,
+    "sales_per_guest": 5.6,
+    "avg_ticket": 25.95,
+    "days": 25
   },
   "quarter": {
-    "net_sales": 397855.71,
-    "gross_sales": 414662.22,
-    "order_count": 15889,
-    "guest_count": 72131,
-    "labor_cost": 77218.15,
-    "labor_hours": 6384.38,
-    "labor_percent": 19.41,
+    "net_sales": 389251.09,
+    "gross_sales": 405290.97,
+    "order_count": 15521,
+    "guest_count": 70458,
+    "labor_cost": 75369.19,
+    "labor_hours": 6190.28,
+    "labor_percent": 19.36,
     "sales_per_guest": 5.52,
-    "avg_ticket": 25.04,
-    "days": 86
+    "avg_ticket": 25.08,
+    "days": 84
   }
 }
