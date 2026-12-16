@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T13:15:41",
+  "generated": "2026-12-16T04:47:05",
   "window_start": "2026-11-16",
-  "window_end": "2026-12-15",
+  "window_end": "2026-12-16",
   "employees": [
     {
       "name": "Alexandra Campbell",
@@ -20,9 +20,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-08",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 110.1,
+      "hours_window": 117.7,
       "role": "Manager"
     },
     {
@@ -44,7 +44,7 @@
       ],
       "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 137.5,
+      "hours_window": 140.9,
       "role": "Manager"
     },
     {
@@ -64,9 +64,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-14",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 162.9,
+      "hours_window": 170.6,
       "role": "Manager"
     },
     {
@@ -88,7 +88,7 @@
       ],
       "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-17",
-      "hours_window": 164.7,
+      "hours_window": 166.6,
       "role": "Manager"
     },
     {
@@ -97,9 +97,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-14",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-18",
-      "hours_window": 85.2,
+      "hours_window": 89.8,
       "role": "Crew"
     },
     {
@@ -108,9 +108,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-14",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-21",
-      "hours_window": 71.1,
+      "hours_window": 74.3,
       "role": "Crew"
     },
     {
@@ -119,9 +119,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-14",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 114.2,
+      "hours_window": 120.4,
       "role": "Crew"
     },
     {
@@ -130,9 +130,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-12",
+      "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-17",
-      "hours_window": 146.4,
+      "hours_window": 155.1,
       "role": "Crew"
     },
     {
@@ -176,7 +176,7 @@
       ],
       "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-17",
-      "hours_window": 172.5,
+      "hours_window": 175.4,
       "role": "Crew"
     },
     {
@@ -220,7 +220,7 @@
       ],
       "last_worked": "2026-12-15",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 145.1,
+      "hours_window": 146.1,
       "role": "Crew"
     },
     {
@@ -235,85 +235,94 @@
       "role": "Crew"
     }
   ],
-  "yesterday_date": "2026-12-14",
+  "yesterday_date": "2026-12-15",
   "yesterday": [
+    {
+      "name": "Vicki Lucey",
+      "position": "Shift Leader-Hourly",
+      "shifts": [
+        "07:00-10:52",
+        "11:00-15:07"
+      ],
+      "hours": 7.99
+    },
     {
       "name": "Lidy Henry",
       "position": "2. Crew",
       "shifts": [
-        "07:00-16:02",
-        "07:56-09:27"
+        "07:51-10:42",
+        "10:57-16:01"
       ],
-      "hours": 10.56
+      "hours": 7.92
     },
     {
       "name": "Rodolfo Trujillo",
       "position": "2. Crew",
       "shifts": [
-        "08:59-10:36",
-        "10:58-16:00"
+        "08:01-10:40",
+        "10:57-14:14"
       ],
-      "hours": 6.65
-    },
-    {
-      "name": "Robert Cline",
-      "position": "General Manager-Salary",
-      "shifts": [
-        "09:20-04:00"
-      ],
-      "hours": 18.67
+      "hours": 5.93
     },
     {
       "name": "Cortez Brown",
       "position": "Shift Leader-Hourly",
       "shifts": [
-        "11:01-15:25",
-        "15:57-19:03"
+        "12:00-16:42"
       ],
-      "hours": 7.5
+      "hours": 4.7
+    },
+    {
+      "name": "Francisco Llorente Mejias",
+      "position": "2. Crew",
+      "shifts": [
+        "13:56-17:36",
+        "17:54-22:54"
+      ],
+      "hours": 8.67
+    },
+    {
+      "name": "Anthony Pirtle",
+      "position": "Shift Leader-Hourly",
+      "shifts": [
+        "14:59-18:41",
+        "19:05-22:54"
+      ],
+      "hours": 7.52
     },
     {
       "name": "Madison Cureton",
       "position": "Shift Leader-Hourly",
       "shifts": [
-        "14:57-23:25"
+        "15:00-22:41"
       ],
-      "hours": 8.47
-    },
-    {
-      "name": "Maylin Hernandez Rodriguez",
-      "position": "2. Crew",
-      "shifts": [
-        "15:02-17:36",
-        "18:07-23:14"
-      ],
-      "hours": 7.69
+      "hours": 7.68
     },
     {
       "name": "Emanuela Kamara",
       "position": "2. Crew",
       "shifts": [
-        "16:18-18:01",
-        "18:25-23:11"
+        "15:59-18:02",
+        "18:26-22:38"
       ],
-      "hours": 6.49
+      "hours": 6.25
     },
     {
       "name": "Daiden Gray",
       "position": "2. Crew",
       "shifts": [
-        "17:00-18:31",
-        "18:45-23:25"
+        "16:38-19:46"
       ],
-      "hours": 6.19
+      "hours": 3.13
     },
     {
       "name": "Ailen Gonzalez Cardero",
       "position": "2. Crew",
       "shifts": [
-        "18:02-23:14"
+        "17:59-19:32",
+        "19:49-22:54"
       ],
-      "hours": 5.2
+      "hours": 4.63
     }
   ]
 }
