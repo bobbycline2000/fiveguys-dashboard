@@ -11,7 +11,6 @@ The following employees were on shift during that time and should receive recogn
   - Daiden Gray
   - Emanuela Kamara
   - Francisco Llorente Mejias
-  - Jaylon Hamilton
   - Katherine Valentin
   - Maylin Hernandez Rodriguez
   - Robert Cline
