@@ -158,22 +158,6 @@
     ]
    },
    {
-    "name": "Lidy Henry",
-    "ct_name": "Henry, Lidy",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.6,
-      10.67
-     ],
-     [
-      10.92,
-      16.07
-     ]
-    ]
-   },
-   {
     "name": "Maylin Hernandez Rodriguez",
     "ct_name": "Hernandez Rodriguez, Maylin",
     "position": "2. Crew",
@@ -330,26 +314,6 @@
     ]
    },
    {
-    "name": "Ashton Seadler-Wathen",
-    "ct_name": "Seadler-Wathen, Ashton",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      8.0,
-      10.63
-     ],
-     [
-      10.92,
-      16.15
-     ]
-    ]
-   },
-   {
     "name": "DJuan Johnson",
     "ct_name": "Johnson, DJuan",
     "position": "2. Crew",
@@ -386,22 +350,6 @@
      [
       14.98,
       20.2
-     ]
-    ]
-   },
-   {
-    "name": "Lidy Henry",
-    "ct_name": "Henry, Lidy",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      8.0,
-      16.42
      ]
     ]
    },
@@ -602,22 +550,6 @@
     ]
    },
    {
-    "name": "Lidy Henry",
-    "ct_name": "Henry, Lidy",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.73,
-      10.38
-     ],
-     [
-      10.95,
-      16.05
-     ]
-    ]
-   },
-   {
     "name": "Samuel Galban Rocha",
     "ct_name": "Galban Rocha, Samuel",
     "position": "2. Crew",
@@ -702,22 +634,6 @@
      [
       19.82,
       23.08
-     ]
-    ]
-   },
-   {
-    "name": "Francisco Llorente Mejias",
-    "ct_name": "Llorente Mejias, Francisco",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.93,
-      10.55
-     ],
-     [
-      10.97,
-      16.03
      ]
     ]
    },
@@ -826,18 +742,6 @@
     ]
    },
    {
-    "name": "Kasey Wilson",
-    "ct_name": "Wilson, Kasey",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.98,
-      23.82
-     ]
-    ]
-   },
-   {
     "name": "Lidy Henry",
     "ct_name": "Henry, Lidy",
     "position": "2. Crew",
@@ -930,22 +834,6 @@
     ]
    },
    {
-    "name": "Jada Cox",
-    "ct_name": "Cox, Jada",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.98,
-      18.53
-     ],
-     [
-      19.07,
-      23.5
-     ]
-    ]
-   },
-   {
     "name": "Jeremiah Matthews",
     "ct_name": "Matthews, Jeremiah",
     "position": "2. Crew",
@@ -1014,18 +902,6 @@
     ]
    },
    {
-    "name": "Vicki Lucey",
-    "ct_name": "Lucey, Vicki",
-    "position": "Shift Leader-Hourly",
-    "role": "Manager",
-    "intervals": [
-     [
-      7.15,
-      16.27
-     ]
-    ]
-   },
-   {
     "name": "Ailen Gonzalez Cardero",
     "ct_name": "Gonzalez Cardero, Ailen",
     "position": "2. Crew",
@@ -1050,50 +926,6 @@
      [
       20.1,
       23.22
-     ]
-    ]
-   },
-   {
-    "name": "Francisco Llorente Mejias",
-    "ct_name": "Llorente Mejias, Francisco",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.92,
-      10.73
-     ],
-     [
-      10.98,
-      16.05
-     ]
-    ]
-   },
-   {
-    "name": "Kelly Hamilton",
-    "ct_name": "Hamilton, Kelly",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      10.05,
-      16.05
-     ]
-    ]
-   },
-   {
-    "name": "Lidy Henry",
-    "ct_name": "Henry, Lidy",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.9,
-      10.73
-     ],
-     [
-      11.0,
-      16.07
      ]
     ]
    },
@@ -1178,18 +1010,6 @@
     ]
    },
    {
-    "name": "Jeremiah Matthews",
-    "ct_name": "Matthews, Jeremiah",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      9.55,
-      11.27
-     ]
-    ]
-   },
-   {
     "name": "Lidy Henry",
     "ct_name": "Henry, Lidy",
     "position": "2. Crew",
@@ -1270,22 +1090,6 @@
      [
       19.57,
       23.03
-     ]
-    ]
-   },
-   {
-    "name": "Kable Hunt Jr",
-    "ct_name": "Hunt Jr, Kable",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      11.05,
-      13.68
-     ],
-     [
-      14.3,
-      16.22
      ]
     ]
    },
@@ -1510,38 +1314,6 @@
     ]
    },
    {
-    "name": "Kable Hunt Jr",
-    "ct_name": "Hunt Jr, Kable",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      8.2,
-      10.58
-     ],
-     [
-      11.03,
-      16.03
-     ]
-    ]
-   },
-   {
-    "name": "Kaisha Brewer",
-    "ct_name": "Brewer, Kaisha",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.67,
-      10.55
-     ],
-     [
-      10.93,
-      16.02
-     ]
-    ]
-   },
-   {
     "name": "Kasey Wilson",
     "ct_name": "Wilson, Kasey",
     "position": "2. Crew",
@@ -1550,22 +1322,6 @@
      [
       16.1,
       23.5
-     ]
-    ]
-   },
-   {
-    "name": "Lidy Henry",
-    "ct_name": "Henry, Lidy",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.45,
-      10.55
-     ],
-     [
-      10.98,
-      16.02
      ]
     ]
    }
@@ -2206,22 +1962,6 @@
     ]
    },
    {
-    "name": "Lidy Henry",
-    "ct_name": "Henry, Lidy",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.97,
-      10.57
-     ],
-     [
-      10.95,
-      16.1
-     ]
-    ]
-   },
-   {
     "name": "Maylin Hernandez Rodriguez",
     "ct_name": "Hernandez Rodriguez, Maylin",
     "position": "2. Crew",
@@ -2438,22 +2178,6 @@
     ]
    },
    {
-    "name": "Lidy Henry",
-    "ct_name": "Henry, Lidy",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.67,
-      10.65
-     ],
-     [
-      10.95,
-      16.05
-     ]
-    ]
-   },
-   {
     "name": "Mykenize Milledge",
     "ct_name": "Milledge, Mykenize",
     "position": "2. Crew",
@@ -2634,22 +2358,6 @@
      [
       19.42,
       21.02
-     ]
-    ]
-   },
-   {
-    "name": "Lidy Henry",
-    "ct_name": "Henry, Lidy",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.97,
-      10.82
-     ],
-     [
-      10.98,
-      16.02
      ]
     ]
    },
@@ -2998,22 +2706,6 @@
     ]
    },
    {
-    "name": "Kaisha Brewer",
-    "ct_name": "Brewer, Kaisha",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.8,
-      10.58
-     ],
-     [
-      10.92,
-      16.03
-     ]
-    ]
-   },
-   {
     "name": "Maylin Hernandez Rodriguez",
     "ct_name": "Hernandez Rodriguez, Maylin",
     "position": "2. Crew",
@@ -3034,18 +2726,6 @@
      [
       16.93,
       22.73
-     ]
-    ]
-   },
-   {
-    "name": "Zack Whitten",
-    "ct_name": "Whitten, Zack",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      10.93,
-      16.07
      ]
     ]
    }
@@ -3298,22 +2978,6 @@
     ]
    },
    {
-    "name": "Anthony Pirtle",
-    "ct_name": "Pirtle, Anthony",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.9,
-      18.15
-     ],
-     [
-      18.48,
-      22.92
-     ]
-    ]
-   },
-   {
     "name": "Francisco Llorente Mejias",
     "ct_name": "Llorente Mejias, Francisco",
     "position": "2. Crew",
@@ -3414,42 +3078,6 @@
      [
       17.62,
       23.18
-     ]
-    ]
-   },
-   {
-    "name": "DJuan Johnson",
-    "ct_name": "Johnson, DJuan",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      9.38,
-      10.55
-     ],
-     [
-      11.07,
-      14.95
-     ],
-     [
-      15.23,
-      16.17
-     ]
-    ]
-   },
-   {
-    "name": "Emanuela Kamara",
-    "ct_name": "Kamara, Emanuela",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      8.9,
-      10.55
-     ],
-     [
-      10.98,
-      16.23
      ]
     ]
    },
@@ -3742,22 +3370,6 @@
     ]
    },
    {
-    "name": "Emanuela Kamara",
-    "ct_name": "Kamara, Emanuela",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      9.37,
-      11.97
-     ],
-     [
-      12.45,
-      16.35
-     ]
-    ]
-   },
-   {
     "name": "Francisco Llorente Mejias",
     "ct_name": "Llorente Mejias, Francisco",
     "position": "2. Crew",
@@ -3890,22 +3502,6 @@
      [
       17.28,
       21.02
-     ]
-    ]
-   },
-   {
-    "name": "Brianna Gatewood",
-    "ct_name": "Gatewood, Brianna",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      8.03,
-      10.5
-     ],
-     [
-      11.03,
-      13.67
      ]
     ]
    },
@@ -4334,26 +3930,6 @@
     ]
    },
    {
-    "name": "Serina Gaskins",
-    "ct_name": "Gaskins, Serina",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.9,
-      18.95
-     ],
-     [
-      19.42,
-      19.52
-     ],
-     [
-      20.13,
-      23.07
-     ]
-    ]
-   },
-   {
     "name": "Zack Whitten",
     "ct_name": "Whitten, Zack",
     "position": "2. Crew",
@@ -4514,22 +4090,6 @@
      [
       11.17,
       16.18
-     ]
-    ]
-   },
-   {
-    "name": "Elizabeth Brazell",
-    "ct_name": "Brazell, Elizabeth",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.82,
-      17.68
-     ],
-     [
-      18.38,
-      20.13
      ]
     ]
    },
@@ -5178,22 +4738,6 @@
     ]
    },
    {
-    "name": "Emanuela Kamara",
-    "ct_name": "Kamara, Emanuela",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      8.17,
-      10.57
-     ],
-     [
-      10.97,
-      16.22
-     ]
-    ]
-   },
-   {
     "name": "Mykenize Milledge",
     "ct_name": "Milledge, Mykenize",
     "position": "2. Crew",
@@ -5422,22 +4966,6 @@
     ]
    },
    {
-    "name": "Emanuela Kamara",
-    "ct_name": "Kamara, Emanuela",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      8.6,
-      10.62
-     ],
-     [
-      11.03,
-      16.03
-     ]
-    ]
-   },
-   {
     "name": "Javeh Goodman",
     "ct_name": "Goodman, Javeh",
     "position": "2. Crew",
@@ -5513,22 +5041,6 @@
   ],
   "window_source": "knowledgeforce",
   "on_shift": [
-   {
-    "name": "Anthony Pirtle",
-    "ct_name": "Pirtle, Anthony",
-    "position": "Shift Leader-Hourly",
-    "role": "Manager",
-    "intervals": [
-     [
-      15.92,
-      17.55
-     ],
-     [
-      17.98,
-      23.12
-     ]
-    ]
-   },
    {
     "name": "Heather Uebelacker-Maddox",
     "ct_name": "Uebelacker-Maddox, Heather",
@@ -5638,22 +5150,6 @@
      [
       10.93,
       15.95
-     ]
-    ]
-   },
-   {
-    "name": "Serina Gaskins",
-    "ct_name": "Gaskins, Serina",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.83,
-      18.28
-     ],
-     [
-      18.73,
-      23.05
      ]
     ]
    },
@@ -5818,18 +5314,6 @@
   "window_source": "knowledgeforce",
   "on_shift": [
    {
-    "name": "Madison Cureton",
-    "ct_name": "Cureton, Madison",
-    "position": "Shift Leader-Hourly",
-    "role": "Manager",
-    "intervals": [
-     [
-      15.92,
-      23.22
-     ]
-    ]
-   },
-   {
     "name": "Vicki Lucey",
     "ct_name": "Lucey, Vicki",
     "position": "Shift Leader-Hourly",
@@ -5854,22 +5338,6 @@
     ]
    },
    {
-    "name": "Cortez Brown",
-    "ct_name": "Brown, Cortez",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.97,
-      17.58
-     ],
-     [
-      18.08,
-      23.22
-     ]
-    ]
-   },
-   {
     "name": "Emanuela Kamara",
     "ct_name": "Kamara, Emanuela",
     "position": "2. Crew",
@@ -5882,22 +5350,6 @@
      [
       10.98,
       16.8
-     ]
-    ]
-   },
-   {
-    "name": "Francisco Llorente Mejias",
-    "ct_name": "Llorente Mejias, Francisco",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.93,
-      18.0
-     ],
-     [
-      18.23,
-      23.15
      ]
     ]
    },
@@ -6026,22 +5478,6 @@
     ]
    },
    {
-    "name": "Francisco Llorente Mejias",
-    "ct_name": "Llorente Mejias, Francisco",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.9,
-      10.28
-     ],
-     [
-      10.85,
-      16.12
-     ]
-    ]
-   },
-   {
     "name": "Javeh Goodman",
     "ct_name": "Goodman, Javeh",
     "position": "2. Crew",
@@ -6126,22 +5562,6 @@
      [
       10.78,
       16.2
-     ]
-    ]
-   },
-   {
-    "name": "Francisco Llorente Mejias",
-    "ct_name": "Llorente Mejias, Francisco",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.85,
-      18.0
-     ],
-     [
-      18.23,
-      22.8
      ]
     ]
    },
@@ -6406,22 +5826,6 @@
      [
       6.98,
       14.53
-     ]
-    ]
-   },
-   {
-    "name": "Cortez Brown",
-    "ct_name": "Brown, Cortez",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      15.93,
-      18.02
-     ],
-     [
-      18.48,
-      22.83
      ]
     ]
    },
@@ -7066,22 +6470,6 @@
     ]
    },
    {
-    "name": "Vicki Lucey",
-    "ct_name": "Lucey, Vicki",
-    "position": "Shift Leader-Hourly",
-    "role": "Manager",
-    "intervals": [
-     [
-      6.95,
-      10.55
-     ],
-     [
-      10.93,
-      16.25
-     ]
-    ]
-   },
-   {
     "name": "Ailen Gonzalez Cardero",
     "ct_name": "Gonzalez Cardero, Ailen",
     "position": "2. Crew",
@@ -7122,22 +6510,6 @@
      [
       17.82,
       22.98
-     ]
-    ]
-   },
-   {
-    "name": "Lidy Henry",
-    "ct_name": "Henry, Lidy",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.95,
-      10.48
-     ],
-     [
-      10.93,
-      16.03
      ]
     ]
    },
@@ -7222,22 +6594,6 @@
      [
       15.4,
       23.33
-     ]
-    ]
-   },
-   {
-    "name": "Vicki Lucey",
-    "ct_name": "Lucey, Vicki",
-    "position": "Shift Leader-Hourly",
-    "role": "Manager",
-    "intervals": [
-     [
-      6.92,
-      12.98
-     ],
-     [
-      13.45,
-      16.07
      ]
     ]
    },
@@ -7602,42 +6958,6 @@
      [
       14.8,
       23.15
-     ]
-    ]
-   },
-   {
-    "name": "Vicki Lucey",
-    "ct_name": "Lucey, Vicki",
-    "position": "Shift Leader-Hourly",
-    "role": "Manager",
-    "intervals": [
-     [
-      7.02,
-      10.53
-     ],
-     [
-      10.95,
-      16.33
-     ]
-    ]
-   },
-   {
-    "name": "Daiden Gray",
-    "ct_name": "Gray, Daiden",
-    "position": "2. Crew",
-    "role": "Crew",
-    "intervals": [
-     [
-      7.98,
-      10.4
-     ],
-     [
-      10.95,
-      14.47
-     ],
-     [
-      14.62,
-      16.27
      ]
     ]
    },

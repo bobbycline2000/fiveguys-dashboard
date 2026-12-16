@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-16T04:41:48",
+    "generated": "2026-12-16T19:48:55",
     "today": "2026-12-16",
     "this_week_mon": "2026-12-14",
     "next_week_mon": "2026-12-21",
@@ -25,7 +25,7 @@
       "date": "2026-12-16",
       "name": "WED",
       "forecast": 5251.0,
-      "actual": null,
+      "actual": 916.43,
       "is_next_week": false
     },
     {
