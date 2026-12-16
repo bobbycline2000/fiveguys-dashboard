@@ -34,6 +34,11 @@ OUT = MF / "shop_onshift_2026.json"
 EXCLUSIONS = MF / "onshift_exclusions.json"   # Bobby's manual "wasn't there" corrections
 # Bobby's standing rule (2026-11-28): he is never credited on a shop scoring 90% or below.
 GM_NAME, GM_MIN_SCORE = "Robert Cline", 90.0
+# Bobby's rule (2026-12-16): only people actually working the shop's shift get credit.
+# A first-shift person still clocked in for a few minutes of a dinner window (or a
+# second-shifter who clocks in at the tail of a lunch window) is NOT on the shop.
+# Must be on the clock >= MIN_OVERLAP_HRS of the visit window. Bobby is the ONLY exception.
+MIN_OVERLAP_HRS = 0.5
 
 # Same defaults as scrape_shop_participation.DEFAULT_WIN
 DEFAULT_WIN = {"breakfast": (5.0, 11.0), "lunch": (11.0, 15.0),
@@ -117,7 +122,8 @@ def main() -> int:
         for name, p in people.items():
             if display(name) in drop:
                 continue
-            if any(min(b, we) > max(a, ws) for a, b in p["intervals"]):
+            overlap = sum(max(0.0, min(b, we) - max(a, ws)) for a, b in p["intervals"])
+            if overlap > 0 and (overlap >= MIN_OVERLAP_HRS or display(name) == GM_NAME):
                 pos = p["position"]
                 role = "Manager" if (any(w in pos.lower() for w in MGR_WORDS)
                                      or name.startswith("Cline, Robert")) else "Crew"

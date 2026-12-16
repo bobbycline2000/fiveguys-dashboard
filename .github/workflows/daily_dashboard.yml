@@ -351,6 +351,9 @@ jobs:
         env:
           CRUNCHTIME_USERNAME: ${{ secrets.CRUNCHTIME_USERNAME }}
           CRUNCHTIME_PASSWORD: ${{ secrets.CRUNCHTIME_PASSWORD }}
+          GRAPH_TENANT_ID:    ${{ secrets.GRAPH_TENANT_ID }}
+          GRAPH_CLIENT_ID:    ${{ secrets.GRAPH_CLIENT_ID }}
+          GRAPH_REFRESH_TOKEN: ${{ secrets.GRAPH_REFRESH_TOKEN }}
           STORE_ID: "2065"
         run: xvfb-run --server-args="-screen 0 1440x900x24" python scraper/scrape_shop_payout_email.py --store 2065
 

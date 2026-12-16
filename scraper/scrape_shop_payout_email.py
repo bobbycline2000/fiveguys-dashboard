@@ -461,6 +461,42 @@ def write_draft(shop: dict, employees: list[str], store_id: str) -> Path:
     return path
 
 
+def create_outlook_draft(draft_md: str) -> bool:
+    """Put the payout email in the fg2065 Outlook Drafts folder so Bobby sees it
+    and verifies names before sending (Bobby 2026-12-16). Never sends."""
+    import html as _html
+    import requests
+    tid, cid, rt = (os.environ.get(k) for k in
+                    ("GRAPH_TENANT_ID", "GRAPH_CLIENT_ID", "GRAPH_REFRESH_TOKEN"))
+    if not (tid and cid and rt):
+        log("Outlook draft skipped: GRAPH_* env not set")
+        return False
+    head, _, body = draft_md.partition("\n\n")
+    hdr = dict(l.split(": ", 1) for l in head.splitlines() if ": " in l)
+    try:
+        tok = requests.post(
+            f"https://login.microsoftonline.com/{tid}/oauth2/v2.0/token",
+            data={"grant_type": "refresh_token", "client_id": cid, "refresh_token": rt,
+                  "scope": "https://outlook.office.com/Mail.ReadWrite offline_access"},
+            timeout=30)
+        tok.raise_for_status()
+        msg = {"Subject": hdr.get("Subject", "Store 2065 — 100% Secret Shop"),
+               "Body": {"ContentType": "HTML",
+                        "Content": "<pre style='font-family:Calibri,Arial'>"
+                                   + _html.escape(body) + "</pre>"},
+               "ToRecipients": [{"EmailAddress": {"Address": hdr.get("To", TO_EMAIL)}}],
+               "CcRecipients": [{"EmailAddress": {"Address": hdr.get("CC", CC_EMAIL)}}]}
+        r = requests.post("https://outlook.office.com/api/v2.0/me/messages", json=msg,
+                          headers={"Authorization": "Bearer " + tok.json()["access_token"]},
+                          timeout=30)
+        r.raise_for_status()
+        log("Outlook draft created in fg2065 Drafts")
+        return True
+    except Exception as exc:
+        log(f"Outlook draft FAILED: {exc}")
+        return False
+
+
 def append_debug_log(msg: str) -> None:
     now = datetime.now(tz=ET).strftime("%Y-%m-%d %H:%M:%S")
     DEBUG_LOG.parent.mkdir(parents=True, exist_ok=True)
@@ -604,10 +640,12 @@ async def run(store_id: str) -> int:
 
         draft_path = write_draft(shop, employees, store_id)
         log(f"Draft written: {draft_path}")
+        in_outlook = create_outlook_draft(draft_path.read_text(encoding="utf-8"))
 
         note = (
             f"100% shop {job_id} ({shop.get('date')} {shop.get('meal_period')}) — "
             f"draft email at {draft_path}. "
+            f"{'In fg2065 Outlook Drafts' if in_outlook else 'NOT in Outlook - create manually'}. "
             f"Send to {TO_EMAIL} CC {CC_EMAIL}. Review before sending."
         )
         append_debug_log(note)
