@@ -1,16 +1,16 @@
 {
   "store": "2065",
-  "date": "2026-12-15",
-  "day_of_week": "Tuesday",
-  "generated_at": "2026-12-16T06:10:07.722435-04:00",
+  "date": "2026-12-16",
+  "day_of_week": "Wednesday",
+  "generated_at": "2026-12-17T06:14:39.273942-04:00",
   "schedule": {
-    "date": "2026-12-15",
-    "day_of_week": "Tuesday",
+    "date": "2026-12-16",
+    "day_of_week": "Wednesday",
     "am_manager": "Vicki Lucey",
-    "pm_manager": "Madison Cureton",
-    "shift_change_manager": "Cortez Brown & Anthony Pirtle"
+    "pm_manager": "Anthony Pirtle",
+    "shift_change_manager": "Cortez Brown & Alexandra Campbell & Madison Cureton"
   },
   "missing_count": 0,
   "missing_items": [],
-  "markdown": "### \ud83c\udf21\ufe0f Missing Time & Temps & Checklists \u2014 Tuesday 2026-12-15\n\u2705 All temps and checklists complete. Clean day.\n"
+  "markdown": "### \ud83c\udf21\ufe0f Missing Time & Temps & Checklists \u2014 Wednesday 2026-12-16\n\u2705 All temps and checklists complete. Clean day.\n"
 }

@@ -7150,5 +7150,73 @@
     ]
    }
   ]
+ },
+ "21027474": {
+  "date": "2026-12-12",
+  "meal_period": "Lunch",
+  "score": 95.0,
+  "window": [
+   11.0,
+   15.0
+  ],
+  "window_source": "meal-default",
+  "on_shift": [
+   {
+    "name": "Robert Cline",
+    "ct_name": "Cline, Robert",
+    "position": "General Manager-Salary",
+    "role": "Manager",
+    "intervals": [
+     [
+      7.0,
+      17.33
+     ]
+    ]
+   },
+   {
+    "name": "Daiden Gray",
+    "ct_name": "Gray, Daiden",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      11.18,
+      15.15
+     ],
+     [
+      15.43,
+      19.77
+     ]
+    ]
+   },
+   {
+    "name": "Katherine Valentin",
+    "ct_name": "Valentin, Katherine",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      9.02,
+      10.5
+     ],
+     [
+      11.0,
+      16.02
+     ]
+    ]
+   },
+   {
+    "name": "Lidy Henry",
+    "ct_name": "Henry, Lidy",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      8.0,
+      14.67
+     ]
+    ]
+   }
+  ]
  }
 }
