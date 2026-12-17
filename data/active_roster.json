@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T06:13:23",
+  "generated": "2026-12-17T16:24:22",
   "window_start": "2026-11-16",
   "window_end": "2026-12-17",
   "employees": [
@@ -86,9 +86,9 @@
       "positions": [
         "Shift Leader-Hourly"
       ],
-      "last_worked": "2026-12-16",
+      "last_worked": "2026-12-17",
       "first_seen_in_window": "2026-11-17",
-      "hours_window": 175.7,
+      "hours_window": 179.1,
       "role": "Manager"
     },
     {
@@ -174,9 +174,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-16",
+      "last_worked": "2026-12-17",
       "first_seen_in_window": "2026-11-17",
-      "hours_window": 183.3,
+      "hours_window": 186.0,
       "role": "Crew"
     },
     {
@@ -218,9 +218,9 @@
       "positions": [
         "2. Crew"
       ],
-      "last_worked": "2026-12-15",
+      "last_worked": "2026-12-17",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 146.1,
+      "hours_window": 147.3,
       "role": "Crew"
     },
     {

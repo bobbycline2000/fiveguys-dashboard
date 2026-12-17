@@ -7156,11 +7156,39 @@
   "meal_period": "Lunch",
   "score": 95.0,
   "window": [
-   11.0,
-   15.0
+   13.5,
+   16.0
   ],
-  "window_source": "meal-default",
+  "window_source": "knowledgeforce",
   "on_shift": [
+   {
+    "name": "Cortez Brown",
+    "ct_name": "Brown, Cortez",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      14.83,
+      17.65
+     ],
+     [
+      18.2,
+      23.17
+     ]
+    ]
+   },
+   {
+    "name": "Madison Cureton",
+    "ct_name": "Cureton, Madison",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      14.85,
+      22.1
+     ]
+    ]
+   },
    {
     "name": "Robert Cline",
     "ct_name": "Cline, Robert",
@@ -7186,6 +7214,22 @@
      [
       15.43,
       19.77
+     ]
+    ]
+   },
+   {
+    "name": "Francisco Llorente Mejias",
+    "ct_name": "Llorente Mejias, Francisco",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      14.98,
+      18.55
+     ],
+     [
+      18.9,
+      23.13
      ]
     ]
    },

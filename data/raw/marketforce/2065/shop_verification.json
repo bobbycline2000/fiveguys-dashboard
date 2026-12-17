@@ -2628,5 +2628,97 @@
         ]
       }
     ]
+  },
+  "21027474": {
+    "date": "2026-12-12",
+    "meal_period": "Lunch",
+    "score": 95.0,
+    "visit_window_bucket": null,
+    "visit_window_hours": [
+      13.5,
+      16.0
+    ],
+    "verification_status": "UNVERIFIED-EXACT-TIME",
+    "exact_time": null,
+    "exact_time_source": null,
+    "verification_note": "KnowledgeForce does not expose a numeric visit timestamp anywhere in the shop payload (confirmed by full-text search across all comment/narrative fields and the page header) -- only a 2.5-3hr Time-In bucket. The 'Cashier' free-text answer (Q64) names who was working the register at the moment of the visit and is treated as a direct on-clock confirmation when that person's CrunchTime punch overlaps the bucket at all. Everyone else who merely overlaps the bucket (without full coverage or being the named cashier) is listed as an unverified candidate, not silently dropped and not auto-credited.",
+    "cashier_raw": null,
+    "cashier_resolved": null,
+    "cashier_confirmed_on_clock": false,
+    "confirmed_on_clock": [
+      "Bobby"
+    ],
+    "unverified_candidates": [
+      {
+        "employee": "Brown, Cortez - E2065352109",
+        "intervals": [
+          [
+            14.833333333333334,
+            17.65
+          ],
+          [
+            18.2,
+            23.166666666666668
+          ]
+        ]
+      },
+      {
+        "employee": "Cureton, Madison - E2065266168",
+        "intervals": [
+          [
+            14.85,
+            22.1
+          ]
+        ]
+      },
+      {
+        "employee": "Gray, Daiden - E2065361085",
+        "intervals": [
+          [
+            11.183333333333334,
+            15.15
+          ],
+          [
+            15.433333333333334,
+            19.766666666666666
+          ]
+        ]
+      },
+      {
+        "employee": "Henry, Lidy - 1911737",
+        "intervals": [
+          [
+            8.0,
+            14.666666666666666
+          ]
+        ]
+      },
+      {
+        "employee": "Kamara, Emanuela - E2065340844",
+        "intervals": [
+          [
+            15.766666666666667,
+            18.266666666666666
+          ],
+          [
+            18.633333333333333,
+            22.733333333333334
+          ]
+        ]
+      },
+      {
+        "employee": "Llorente Mejias, Francisco - E2065292376",
+        "intervals": [
+          [
+            14.983333333333333,
+            18.55
+          ],
+          [
+            18.9,
+            23.133333333333333
+          ]
+        ]
+      }
+    ]
   }
 }

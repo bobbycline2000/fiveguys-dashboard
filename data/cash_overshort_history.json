@@ -1023,5 +1023,10 @@
     "business_date": "2026-12-15",
     "over_short": 0.0,
     "captured_at": "2026-12-16T19:53:38"
+  },
+  {
+    "business_date": "2026-12-16",
+    "over_short": 0.0,
+    "captured_at": "2026-12-17T16:24:23"
   }
 ]

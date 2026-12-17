@@ -34,10 +34,10 @@
     {
       "first": "Cortez",
       "name": "Cortez Brown",
-      "month_avg": null,
-      "month_n": 0,
-      "ytd_avg": 98.1,
-      "ytd_n": 7
+      "month_avg": 95.0,
+      "month_n": 1,
+      "ytd_avg": 97.8,
+      "ytd_n": 8
     },
     {
       "first": "Jaylon",
@@ -50,10 +50,10 @@
     {
       "first": "Madison",
       "name": "Madison Cureton",
-      "month_avg": null,
-      "month_n": 0,
-      "ytd_avg": 84.9,
-      "ytd_n": 40
+      "month_avg": 95.0,
+      "month_n": 1,
+      "ytd_avg": 85.1,
+      "ytd_n": 41
     },
     {
       "first": "Vicki",
@@ -124,10 +124,10 @@
     {
       "first": "Francisco",
       "name": "Francisco Llorente Mejias",
-      "month_avg": 100.0,
-      "month_n": 1,
-      "ytd_avg": 82.9,
-      "ytd_n": 35
+      "month_avg": 97.5,
+      "month_n": 2,
+      "ytd_avg": 83.3,
+      "ytd_n": 36
     },
     {
       "first": "Robert",
@@ -168,8 +168,11 @@
       "score": 95.0,
       "meal_period": "Lunch",
       "on_shift": [
+        "Cortez Brown",
+        "Madison Cureton",
         "Robert Cline",
         "Daiden Gray",
+        "Francisco Llorente Mejias",
         "Katherine Valentin",
         "Lidy Henry"
       ]
