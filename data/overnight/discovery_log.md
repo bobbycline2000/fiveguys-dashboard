@@ -560,3 +560,6 @@
 
 ## 2026-12-16 — CrunchTime
 +0 new endpoints, +18 new screens
+
+## 2026-12-17 — CrunchTime
++0 new endpoints, +17 new screens
