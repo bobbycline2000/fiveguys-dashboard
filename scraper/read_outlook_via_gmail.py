@@ -2206,8 +2206,12 @@ def main() -> int:
             entry["_hire_info"] = extract_new_hire_info(entry["body"], subject)
 
         # Drop duplicate subjects within a category (same announcement sent twice).
+        # Same subject + DIFFERENT body is a new message: Jeff's "Shift lead qualifier"
+        # deadline (all managers, by 7 PM) was dropped behind a same-subject forward (audit 2026-12-17).
         norm_subj = subject.strip().lower()
+        norm_body = re.sub(r"\s+", " ", entry.get("body") or "").strip()[:200]
         if any(e["subject"].strip().lower() == norm_subj
+               and re.sub(r"\s+", " ", e.get("body") or "").strip()[:200] == norm_body
                for e in categorized.get(category, [])):
             continue
 
