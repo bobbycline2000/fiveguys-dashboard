@@ -2384,7 +2384,7 @@
     "mgr": "VLL",
     "deposit": 0,
     "safe_open": 634,
-    "d1_open": 0,
+    "d1_open": 200,
     "d2_open": 0,
     "safe_mid": 0,
     "d1_mid": 0,
@@ -2394,6 +2394,6 @@
     "d2_close": 0,
     "ct_os": -79.51,
     "notes": "",
-    "submitted_at": "2026-12-18T04:07:04.372Z"
+    "submitted_at": "2026-12-18T04:07:08.637Z"
   }
 ]
