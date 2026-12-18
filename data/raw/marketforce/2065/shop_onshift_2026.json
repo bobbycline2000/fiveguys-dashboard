@@ -7262,5 +7262,105 @@
     ]
    }
   ]
+ },
+ "21026529": {
+  "date": "2026-12-16",
+  "meal_period": "Dinner",
+  "score": 95.0,
+  "window": [
+   19.0,
+   22.0
+  ],
+  "window_source": "knowledgeforce",
+  "on_shift": [
+   {
+    "name": "Anthony Pirtle",
+    "ct_name": "Pirtle, Anthony",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      16.1,
+      22.53
+     ]
+    ]
+   },
+   {
+    "name": "Madison Cureton",
+    "ct_name": "Cureton, Madison",
+    "position": "Shift Leader-Hourly",
+    "role": "Manager",
+    "intervals": [
+     [
+      15.18,
+      23.18
+     ]
+    ]
+   },
+   {
+    "name": "Ailen Gonzalez Cardero",
+    "ct_name": "Gonzalez Cardero, Ailen",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      18.07,
+      19.6
+     ],
+     [
+      19.9,
+      23.15
+     ]
+    ]
+   },
+   {
+    "name": "Francisco Llorente Mejias",
+    "ct_name": "Llorente Mejias, Francisco",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      14.95,
+      17.53
+     ],
+     [
+      17.88,
+      23.1
+     ]
+    ]
+   },
+   {
+    "name": "Maylin Hernandez Rodriguez",
+    "ct_name": "Hernandez Rodriguez, Maylin",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      14.98,
+      18.0
+     ],
+     [
+      18.25,
+      23.1
+     ]
+    ]
+   },
+   {
+    "name": "Samuel Muradas",
+    "ct_name": "Muradas, Samuel",
+    "position": "2. Crew",
+    "role": "Crew",
+    "intervals": [
+     [
+      16.07,
+      18.55
+     ],
+     [
+      19.07,
+      23.15
+     ]
+    ]
+   }
+  ]
  }
 }

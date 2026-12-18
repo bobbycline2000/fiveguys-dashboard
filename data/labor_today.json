@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-16",
-  "labor_percent": 24.5311,
-  "labor_dollars": 1006.73,
-  "actual_hours": 68.51,
-  "scheduled_hours": 70.0,
-  "avg_hourly_wage": 14.69,
-  "labor_percent_wtd": 21.266,
-  "labor_dollars_wtd": 2728.37,
-  "actual_hours_wtd": 210.35,
+  "date": "2026-12-17",
+  "labor_percent": 16.3668,
+  "labor_dollars": 945.66,
+  "actual_hours": 85.85,
+  "scheduled_hours": 68.5,
+  "avg_hourly_wage": 11.02,
+  "labor_percent_wtd": 19.7442,
+  "labor_dollars_wtd": 3674.03,
+  "actual_hours_wtd": 294.41,
   "hourly_breakdown": [
     {
       "label": "11A",
@@ -17,7 +17,7 @@
   ],
   "meta": {
     "source": "crunchtime_api",
-    "pulled_at": "2026-12-17T16:19:01",
-    "calc_id_yesterday": 4
+    "pulled_at": "2026-12-18T16:05:44",
+    "calc_id_yesterday": 5
   }
 }

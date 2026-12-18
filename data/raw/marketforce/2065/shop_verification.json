@@ -2720,5 +2720,56 @@
         ]
       }
     ]
+  },
+  "21026529": {
+    "date": "2026-12-16",
+    "meal_period": "Dinner",
+    "score": 95.0,
+    "visit_window_bucket": null,
+    "visit_window_hours": [
+      19.0,
+      22.0
+    ],
+    "verification_status": "UNVERIFIED-EXACT-TIME",
+    "exact_time": null,
+    "exact_time_source": null,
+    "verification_note": "KnowledgeForce does not expose a numeric visit timestamp anywhere in the shop payload (confirmed by full-text search across all comment/narrative fields and the page header) -- only a 2.5-3hr Time-In bucket. The 'Cashier' free-text answer (Q64) names who was working the register at the moment of the visit and is treated as a direct on-clock confirmation when that person's CrunchTime punch overlaps the bucket at all. Everyone else who merely overlaps the bucket (without full coverage or being the named cashier) is listed as an unverified candidate, not silently dropped and not auto-credited.",
+    "cashier_raw": null,
+    "cashier_resolved": null,
+    "cashier_confirmed_on_clock": false,
+    "confirmed_on_clock": [
+      "Anthony",
+      "Francisco",
+      "Madison",
+      "Maylin"
+    ],
+    "unverified_candidates": [
+      {
+        "employee": "Gonzalez Cardero, Ailen - E2065283102",
+        "intervals": [
+          [
+            18.066666666666666,
+            19.6
+          ],
+          [
+            19.9,
+            23.15
+          ]
+        ]
+      },
+      {
+        "employee": "Muradas, Samuel - E2065361099",
+        "intervals": [
+          [
+            16.066666666666666,
+            18.55
+          ],
+          [
+            19.066666666666666,
+            23.15
+          ]
+        ]
+      }
+    ]
   }
 }
