@@ -477,7 +477,7 @@ dedicated endpoints under `/json/message-center/`. These are distinct from the
 - `GET  /json/message-center/inbox-messages/{messageId}/recipients/{senderId}` — recipient list + per-recipient read status (the "eye" icons in "Sent to: All" dropdown)
 - `GET  /json/message-center/create-new-message/controls` — New Message composer config
 - `GET  /json/message-center/message/recipients` — recipient picker list (employees/positions to message)
-- **Not yet captured (would only fire on actual send):** the `POST /json/message-center/message` (or similar) endpoint that sends a new message. Catch by composing+sending a real test message with capture on.
+- `POST /json/message-center/message` ⚠️ **WRITE** — sends a new message (confirmed 2026-12-20 on a real send, 200). Request body shape not yet recorded; capture it via fetch/XHR intercept on the next Thursday post to make the post pure-requests.
 
 ### Employee List (`Employee List` nav)
 - `POST /json/emn/employee-list` — body `{sortInfo, filter, pagingInfo}` — full employee directory (paginated)
