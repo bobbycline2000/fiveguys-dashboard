@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T15:40:47",
+  "generated": "2026-12-20T13:32:03",
   "window_start": "2026-11-16",
   "window_end": "2026-12-20",
   "employees": [
@@ -11,7 +11,7 @@
       ],
       "last_worked": "2026-12-20",
       "first_seen_in_window": "2026-11-18",
-      "hours_window": 160.3,
+      "hours_window": 162.7,
       "role": "Manager"
     },
     {
@@ -22,7 +22,7 @@
       ],
       "last_worked": "2026-12-20",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 132.9,
+      "hours_window": 135.5,
       "role": "Manager"
     },
     {
@@ -88,7 +88,7 @@
       ],
       "last_worked": "2026-12-20",
       "first_seen_in_window": "2026-11-17",
-      "hours_window": 195.5,
+      "hours_window": 198.3,
       "role": "Manager"
     },
     {
@@ -121,7 +121,7 @@
       ],
       "last_worked": "2026-12-20",
       "first_seen_in_window": "2026-11-16",
-      "hours_window": 133.3,
+      "hours_window": 135.8,
       "role": "Crew"
     },
     {

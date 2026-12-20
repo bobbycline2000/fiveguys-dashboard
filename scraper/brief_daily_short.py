@@ -215,8 +215,10 @@ def _section_cash(today: date) -> list[str]:
     # running total onto closed Thanksgiving 11/26 (audit 2026-11-28).
     _closed = {r.get("date") for r in (_load("daily_numbers.json") or {}).get("rows", [])
                if r.get("net_sales") == 0}
+    # Yesterday's capture is pre-deposit at brief time (12/19 read $896 off while the
+    # Yesterday line said "not final yet"); the Yesterday section owns it (audit 2026-12-20).
     misses = [h for h in hist[-7:] if abs(h.get("over_short") or 0) >= 1
-              and h.get("business_date") not in _closed]
+              and h.get("business_date") not in _closed and h.get("business_date") != y]
     if misses:
         out.append("- 🔴 Cash off in the last 7 days: " + ", ".join(
             f"{h['business_date'][5:]} {_money(abs(h['over_short']))} off"

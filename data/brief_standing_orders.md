@@ -1,6 +1,6 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-12-17 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-20 by the daily brief audit.*
 
 **Jeff's 12/10–11 visit (Jeff 12/11): do these every day.** (1) **Check every label and expiration date twice before 9 AM** (cut vs whole jalapeño, In Use vs Not in Use). (2) **Every opened bread bag gets a "Used First" label; bread expires 6 days from the truck date.** (3) **4 PM tablet alarm: pull expired hot dogs and meat** (closers too). (4) **AM checklist done by 9 AM, no exceptions** (it was open at 10:30). (5) **Sanitizer 65–85°F** (it was too cold). (6) Clean chef base + gaskets, the drain under the hot table, trash can insides, behind the dress station, under the walk-in racks. (7) **Ecolab came 12/16: check the sanitizer dispenser gives HOT water now; still cold? call Ecolab back.** (8) Fix the soap dispenser by expo, put outlet covers under the fry dump, toss melted/cracked utensils. Tomatoes stay in the walk-in until just before open; shake strawberries on the bottom of the cooler. Openers: tell the closers what you're watching. Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
@@ -22,7 +22,7 @@
 - **FGU 0% overdue.** Bonuses depend on it.
 - **Winter readiness (Brad 12/2): snow shovels and ice melt on site ASAP.** Need shovels? Tell Jeff. **PFG REFUSED the ice melt on the 12/8 truck (item locked, not approved). Buy it locally or ask Jeff where to get it.**
 - **KPIs week ending 12/6 (Brad 12/9):** sales **+13.9%**, COGS **24.63% (best in Jeff's district)**, prime 49.37%, crew labor **22.29% (over the 20% goal)**, overtime 7.9 hrs / $175, cash -$49.98. **Cut overtime and get labor to 20%.**
-- **Shift Lead Qualifier (Jeff 12/16): EVERY manager, GMs included, takes the test by 7 PM Thu 12/17** (scan the QR code). Post it on the communications board. **Store hours changes: email Brad, not Zendesk.** Temp closures under 5 days still go through Zendesk.
+- **Store hours changes: email Brad, not Zendesk.** Temp closures under 5 days still go through Zendesk.
 - **Opening Manager Food Safety & Cleanliness Checklist (Jeff 12/4): every opener physically walks every area before doors open.** Bread labels, hoods, behind grill/fryers, shake machine + filter, dressing station, walk-in, mop sink, dish racks, chemicals approved + labeled, sanitizer PPM and 65–85°F, thermometer ice-bath check, **two working probes**, veggie wash tested, dumpster lids + gates closed. Fix it on the spot; report broken equipment.
 - **Steritech 100%, MMCCA under 10.** Every bread bag dated in 2 spots, date labels on the **side** of containers, no unapproved chemicals in the building. **Steritech at 2079 (12/15) lost points for black matter on the dress-station door gaskets, a mouse trap facing the wrong way, mop sink caulk and wrong milkshake pictures. Check all 4 at Dixie.**
 
@@ -40,10 +40,10 @@
 - **TriMark smallwares order (colander, cutter blades + bushings + block, grill blades, fry scoops, buckets, labels, ketchup pump) was placed 12/8.** Check it in when it lands.
 - **Alexandra Campbell is a certified Shift Leader (12/11, 100% on the test).** **Vicki Lucey's QC certification expired: get it renewed.**
 - **Payroll "Active No Pay" list (Jeff 12/11): 45 old Dixie names.** Submit PAFs in Alliance to terminate them, or write the reason + rehire yes/no on the sheet, and send it back to Victoria Barkhimer. **Zack Whitten is on it (last shift 11/15): tell Victoria if he still works here.**
-- **Steritech self-assessment 12/5: 98, 0 critical, 2 non-critical.** **Fix the 2 non-critical items.** **Mop sink caulk:** Jeff opened Zendesk #10473 (12/16): follow up. Chef base gasket was installed 12/16 (Zendesk #10472, done).
+- **Steritech self-assessment 12/5: 98, 0 critical, 2 non-critical.** **Fix the 2 non-critical items.** **Mop sink caulk:** Jeff opened Zendesk #10473 (12/16): follow up. Chef base gasket was installed 12/16 (Zendesk #10472), but **Zendesk sent a new chef base gasket ticket 12/20: check the gasket and reply in Zendesk if it's still bad.**
 - **BOTH probes are broken. ComplianceMate put us on Manual Mode for 15 working days (12/8).** **On the tablet: three lines > Sync > Synchronize Data.** **ThermoWorks RMA # N357291: a new prepaid return label came 12/15 (in fg2065). Print it, box both probes (NOT a Priority Mail box), ship Ground, and reply to ThermoWorks with our return address + a contact name.** Ship them or we lose Manual Mode. ComplianceMate says we haven't replied in 8 days (12/16): **reply to the ticket with the shipping status.** Tell them (ticket 215294) when the probes are back. **Walk-in sensor stopped reporting overnight 12/12: check the sensor gateway power + internet; still down? ticket ComplianceMate.** Tablet or internet down? **Paper temp logs every hour.**
 - **Secret shop names:** answer the office's request the **same day**, or the crew's payout gets held. 11/29 sent 12/16. **12/3 Dinner names still owed to Pam Kelp (asked 12/16).**
 - **Health permit expires Dec 31.** Renew online or call 502-574-6650 (invoice came in October). $100 late fee after 60 days.
-- **Hiring:** HR posted the **Assistant Manager + Shift Leader ads** (12/9). **4 new Shift Leader applicants on Indeed (12/16): review and call the good ones.**
+- **Hiring:** HR posted the **Assistant Manager + Shift Leader ads** (12/9). **New Indeed applicants: 4 Shift Leader (12/16), 1 AGM (12/19), 5 more (12/20): review and call the good ones.**
 
 **Scams:** never refund over the phone. Fake PAR/POS callers ask for catering refunds, and fake delivery-partner callers ask drivers to "call for security." **Log the number and tell Bobby/Jeff.** Holiday gift card scams are up. **Olo orders for a single bottle of water are fraud: mark them Fraud in Olo.**
