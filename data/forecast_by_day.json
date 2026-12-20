@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-12-19T15:24:15",
-    "today": "2026-12-19",
+    "generated": "2026-12-20T15:35:21",
+    "today": "2026-12-20",
     "this_week_mon": "2026-12-14",
     "next_week_mon": "2026-12-21",
     "week_convention": "Mon-Sun"
@@ -46,7 +46,7 @@
       "date": "2026-12-19",
       "name": "SAT",
       "forecast": 5974.0,
-      "actual": null,
+      "actual": 5481.57,
       "is_next_week": false
     },
     {
