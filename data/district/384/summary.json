@@ -1,20 +1,20 @@
 {
   "store_id": "384",
   "store_name": "FG-384 New Albany",
-  "generated": "2026-12-19 15:33 ET",
+  "generated": "2026-12-20 15:46 ET",
   "_status": "live CrunchTime KPIs (WTD); Brink/Steritech pending",
   "kpis": {
     "net_sales": {
-      "value": "$24,606",
-      "raw": 24606.24,
+      "value": "$30,088",
+      "raw": 30087.81,
       "label": "Net Sales",
       "source": "CrunchTime",
       "status": "live",
       "window": "WTD"
     },
     "labor_pct": {
-      "value": "19.4%",
-      "raw": 19.3896,
+      "value": "18.5%",
+      "raw": 18.5356,
       "label": "Labor %",
       "source": "CrunchTime",
       "status": "live",
@@ -33,16 +33,16 @@
       "status": "pending"
     },
     "cash_os": {
-      "value": "$0",
-      "raw": 0.05,
+      "value": "-$896",
+      "raw": -895.95,
       "label": "Cash O/S",
       "source": "CrunchTime",
       "status": "live",
       "window": "WTD"
     },
     "sales_guest": {
-      "value": "$5.55",
-      "raw": 5.5544,
+      "value": "$5.58",
+      "raw": 5.5812,
       "label": "Sales / Guest",
       "source": "CrunchTime",
       "status": "live",
