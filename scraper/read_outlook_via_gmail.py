@@ -1014,111 +1014,115 @@ def build_shift_huddle_plan(today: date, categorized: dict[str, list[dict]] | No
     mgr_phrase = ". ".join(mgr_bits) + ("." if mgr_bits else "")
 
     rotating_ideas = {
-        0: ("Monday -- Jeff's Site Visit: Fix Every Item, Then Keep It Fixed",
-            "**Jeff was in Dec 10-11 and wrote it all down.** Every item gets fixed this week and stays fixed. "
-            "**(1) THE AM CHECKLIST.** **Done and signed by 9:00 AM -- every day.** On 12/11 it was still "
-            "open at 10:30. **(2) THE LABELS.** Caramel = **'In Use'** label when it's in use. Jalapenos = "
-            "**'Cut Jalapeno'**, not 'Whole.' **Bread expires 6 days from the truck date**, every bag labeled, "
-            "**every opened bag gets a 'Used First' label.** **(3) THE 4 PM ALARM.** **Set a daily 4 PM alarm "
-            "on the tablet** -- check hot dogs and every meat for expiration and **pull it.** On 12/10 expired "
-            "hot dogs were still on the line after 5. **(4) THE DIRT.** Sweep **under the walk-in racks**, clean "
-            "**inside every trash can**, wipe **chef base + gaskets**, clear debris **behind the dress station, "
-            "on the expo station, on the fry dump, and on the drain under the hot table.** **(5) THE SANITIZER.** "
-            "**65-85 F** -- test it, every bucket. **(6) THE PROBES.** **Both probes are out -- ship them to "
-            "ThermoWorks (RMA N357291)** or we lose Manual Mode; **paper temp logs every hour** until they're "
-            "back. **(7) THE SCHEDULE.** Out **today by 5 PM** from the CrunchTime forecast -- **Christmas Eve "
-            f"close at 4 PM, Christmas Day closed.** **(8) CASH.** {deposit_phrase}."),
-        1: ("Tuesday -- Labor to 20%: Overtime Is Money We Don't Have",
-            "**Brad's KPIs, week ending 12/6:** sales **+13.9%**, COGS **24.63% -- best in Jeff's district** -- "
-            "but **crew labor 22.29%, over the 20% goal, and 7.9 hours of overtime ($175).** Food cost is "
-            "won. Labor is the gap. **(1) THE CLOCK.** **Nobody clocks in early, nobody stays late without the "
-            "MOD's OK.** Check the hours **before** the shift, not after. **(2) THE HOURLY CHECK.** Labor "
-            "checked **every hour** -- slow hour? **Cut on the lull, never the close.** **(3) THE BREAKS.** "
-            "**30-minute breaks actually taken** and punched. **(4) THE MEALS.** **Every employee meal rung in "
-            "-- no ticket, no taco.** **(5) THE REPORT.** Run **Labor > Reports > Employee Attendance** in "
-            "CrunchTime -- **sort by Shift Value Variance** and fix the early-ins and late-outs. "
-            f"Where we stand: {labor_phrase}. **Goal: 20% or under, zero overtime this week.**"),
-        2: ("Wednesday -- COGS: 24.63% Is Best in the District -- Hold It Through Shake Hacks",
-            "**Our food cost was the best in Jeff's district last week (24.63%).** Shake Hacks is the new way to "
-            "lose it. **(1) THE SHAKE.** **One measured pump of fudge, mix-ins measured -- not a handful.** "
-            "Coffee shakes rung in as coffee, **every remake rung in.** Crew can't have shakes with burgers. "
-            "**(2) THE STRAWBERRIES + TOMATOES.** **Keep them in the walk-in (strawberries on the bottom) until "
-            "right before open** -- Jeff's call, keeps temps right and stops waste. **(3) THE ONIONS.** **Expired "
-            "onions were found in the dress station** -- date them, rotate them, toss on time. **(4) THE BREAD.** "
-            "**6 days from the truck, 'Used First' on every open bag, FIFO** -- nothing stale on a burger. "
-            "**(5) THE FRIES.** **Fill the cup to the line, one scoop of extras.** Shake the water off cut "
-            "potatoes before the white buckets. **(6) THE BASICS.** Patties **3.5 oz, no pre-drop**, every "
-            f"remake and tossed patty **on the waste sheet.** Where we stand: {cogs_phrase}. "
-            "**Wednesday close: Milkshake Pump Cleaning done and signed by the closer.**"),
-        3: ("Thursday -- Steritech: 98 to 100 -- Close the Site-Visit Gaps",
-            "**Self-assessment 12/5 came back 98, 0 critical, 2 non-critical.** Jeff's visit shows where the "
-            "last 2 points hide. **(1) THE WALK.** **Opening Manager Food Safety & Cleanliness Checklist -- every "
-            "area, physically walked, signed by 9 AM.** **(2) THE HAND SINKS.** **The soap dispenser by expo "
-            "was dead** -- every dispenser tested at open, broken cartridge swapped **that shift.** **(3) THE "
-            "LABELS.** Date labels on the **side**, correct product name, correct In Use / Not in Use status. "
-            "**(4) THE LIDS.** **Lids on mushrooms, onions and lettuce**, mushroom/onion **water at the right "
-            "level**, **wet dishes stacked to air dry.** **(5) THE TEMPS.** **Probes are out for repair -- "
-            "paper log every hour, sanitizer 65-85 F.** **(6) THE REPAIRS.** **Outlet covers under the fry "
-            "dump**, **Ecolab called to reconnect the hot water** on the dispenser, cracked smallwares tossed "
-            "(fry scoops and spatulas replaced -- check in the TriMark order). **Steritech goal 100, MMCCA "
-            "under 10.**"),
-        4: ("Friday -- Shop Review: Back-to-Back 100s -- Make It Three",
-            f"Pull the board and read it out loud. {shop_phrase}. **That's two dinner 100s in a row (Nov 29 + "
-            "Dec 3)** -- the same dinner window that scored **52** on Nov 19. **Same store, different habits.** "
-            f"**Where we stand:** {month_ytd_phrase} {mgr_phrase} Tonight, do exactly what the 100s did: **greet at "
-            "the door, straight to the register. Fries, drink AND a Shake Hack. Order repeated back. One person "
-            "runs the board, call it at 6 minutes, under 8 always. Eye contact and a thank-you at the handoff. "
-            "Condiment bar every 15, restroom every 30.** 4 of every 6 shops are at dinner -- **the next one "
-            "could be tonight.**"),
-        5: ("Saturday -- Holiday Volume: Line Holds, Sidewalk's Clear, Food's In Date",
-            "**Third-party promos run through Dec 31 -- expect heavier app and delivery volume.** **(1) THE "
-            "LINE.** **Nobody steps off the line during the dinner rush** -- breaks, trash and stock runs "
-            "**before 5 or after the rush.** **(2) THE BOARD.** One person runs it, **call it out at 6 "
-            "minutes**, goal **under 6.** **(3) THE APPS.** **Dedicated bagger for app and delivery**; **Uber "
-            "driver wait under 5.5 minutes** -- bag it before the driver walks in. **Single-bottle-of-water Olo "
-            "order = Fraud.** **(4) THE 4 PM CHECK.** **Tablet alarm at 4 -- hot dogs and meats checked and "
-            "pulled if expired.** The closer owns it, not the opener. **(5) WINTER.** **PFG refused the ice "
-            "melt -- buy it locally or ask Jeff.** Sidewalk and door clear **before** guests show up. **(6) THE "
-            f"MONEY.** {labor_phrase} -- **check it hourly, trim on a real lull, never the close, no "
-            f"overtime.** **Closing Checklist signed before anyone leaves.** {deposit_phrase}."),
-        6: ("Sunday -- Finish the Week: Count the Cash, Log It, Hand Off a Clean Store",
-            "Sunday is where the week gets finished -- or does not. **(1) THE CASH.** **12/9 came back off and "
-            "no counts were logged on 12/10 or 12/11.** **Every closing count logged on the Safe & Drawer page "
-            f"-- no skipped nights.** {deposit_phrase}. Banks **Safe $700 / Drawer 1 $200 / Drawer 2 $200.** "
-            "**(2) THE HOLIDAYS.** **Christmas Eve (Thu 12/24) close at 4 PM. Christmas Day closed.** **ezCater "
-            "does NOT switch automatically -- set the hours in the ezCater Manager Tool.** New Year's: regular "
-            "hours. **(3) THE SCAMS.** **Never refund over the phone.** Fake PAR/POS and delivery callers get "
-            "logged and reported. **$10 Bonus Cards: key it in, 1 per transaction.** **(4) THE CLOSE.** **Closing "
-            "Checklist and every paper temp log complete and signed** before the closer leaves. Trash cans "
-            "cleaned inside, debris cleared behind the dress station, **onions and bread in date.** **(5) THE "
-            f"STOCK.** Re-par potatoes, condiments, cups, **shake mix and mix-ins.** Recap: {cogs_phrase}. "
-            f"{labor_phrase}. **Shout-out: Alexandra passed her shift leader certification with a 100% (Jeff 12/11).** "
-            "Hand the openers a Monday-ready store."),
+        0: ("Monday -- Christmas Week Setup: Short Thursday, Closed Friday, Nothing Missed",
+            "**This week has 4 normal days, a 4 PM close and a closed day.** Get it set up today. **(1) THE "
+            "SCHEDULE.** Out **today by 5 PM** from the CrunchTime forecast. **Christmas Eve (Thu 12/24) close "
+            "at 4 PM. Christmas Day (Fri 12/25) closed.** Schedule the hours we're open, not last week's hours. "
+            "**(2) THE TRUCK.** **PFG's Thursday truck comes WEDNESDAY 12/23.** **Order in by 11 AM.** PFG is "
+            "closed 12/25-26. **(3) THE BREAD.** **Order every day of the holiday week by hand in BOSS**, in the "
+            "right amounts, before our bakery's cutoff. After the cutoff it can't be changed. **(4) EZCATER.** "
+            "**It does NOT switch by itself. Set the Christmas hours in the ezCater Manager Tool today.** "
+            "**(5) THE PROBES.** **Ship both to ThermoWorks (RMA N357291, Ground, not a Priority box).** "
+            "Until they're back, **paper temp logs every hour.** **(6) THE REPAIRS.** Follow up on the **chef "
+            "base gasket** (Zendesk) and the **mop sink caulk** (#10414). **The fence a driver hit on 12/18:** "
+            "Craig has the incident report. Keep the area safe and tell Bobby if it gets worse. **(7) CASH.** "
+            f"{deposit_phrase}."),
+        1: ("Tuesday -- Labor: Hit 20% on a Short Week",
+            "**Short weeks are where labor gets away from us.** Wednesday 12/16 ran **24.53%** against a 20% "
+            "goal. Christmas Eve closes at 4, so every hour has to count. **(1) THE CLOCK.** **Nobody clocks "
+            "in early. Nobody stays late unless the MOD says OK.** **(2) THE HOURLY CHECK.** Check labor **every "
+            "hour.** If an hour is slow, **cut during the lull, never at close.** **(3) CHRISTMAS EVE.** **Plan "
+            "the 4 PM close so cuts start at 2. Closing tasks start early, and nobody is still on the clock at "
+            "5 waiting around.** **(4) THE OVERTIME.** **Zero.** Anyone getting close to 40 gets flagged to "
+            "Bobby **before** their shift. **(5) THE BREAKS.** **30-minute breaks taken and punched.** **(6) THE "
+            "MEALS.** **Every employee meal gets rung in. No ticket, no taco.** **(7) THE REPORT.** Run **Labor > "
+            "Reports > Employee Attendance** and **sort by Shift Value Variance.** Fix the early-ins and "
+            f"late-outs. Where we stand: {labor_phrase}. **Goal: 20% or under, zero overtime.**"),
+        2: ("Wednesday -- COGS: Truck Day + Don't Over-Prep for a 4 PM Close",
+            "**The truck comes TODAY (Wed 12/23), not Thursday.** Tomorrow we close at 4, then we're closed a "
+            "full day. **Anything over-prepped now ends up in the trash.** **(1) THE TRUCK.** **Check it in "
+            "right. Old product goes to the front (FIFO). Date every case.** **(2) THE PREP.** **Prep for a "
+            "half day on Thursday**, not a full one. Lettuce, tomatoes, onions and cut potatoes go **to the "
+            "forecast, not to habit.** **(3) THE BREAD.** **6 days from the truck date.** **Every opened bag "
+            "gets a 'Used First' label.** Check the BOSS order covers Saturday's reopen. **(4) THE SHAKE.** "
+            "**One measured pump of fudge, and measure the mix-ins.** **Blackberry is off online ordering "
+            "(12/18) and comes off the POS 1/24. Use up what we have and don't reorder it.** **(5) THE "
+            "FRIES.** **Fill the cup to the line, one scoop of extras.** Shake the water off cut potatoes. "
+            "**(6) THE WASTE.** **Every remake and every tossed patty goes on the waste sheet.** Where we "
+            f"stand: {cogs_phrase}."),
+        3: ("Thursday -- Christmas Eve: Steritech Gave Us a 100 -- Close Like They're Back Saturday",
+            "**Steritech came in Friday 12/18 and gave Dixie a 100: 0 critical, 0 non-critical, Low Risk.** "
+            "The Matt Murrell cleanliness check found **8 core issues, under our goal of 10.** **That's the "
+            "standard now.** We close at 4 today and stay closed all of Christmas Day. **Whatever we leave "
+            "tonight is what we walk into Saturday.** **(1) THE COLD STUFF.** **Everything wrapped, lidded and "
+            "dated.** Lids on the **mushrooms, onions and lettuce.** **Nothing open in the walk-in.** **(2) THE "
+            "HOT LINE.** **Pull and toss the hot dogs and meat.** Clean the grill, the fryers, and the drain "
+            "under the hot table. **(3) THE GASKETS.** **Wipe the dress-station door gaskets and the chef base "
+            "gaskets.** Black matter on those gaskets cost 2079 points. **(4) THE DISHES.** **Wet dishes stacked "
+            "to air dry.** **No standing water** in the sinks or on the floor. **(5) THE TRASH.** **Every can "
+            "emptied and cleaned inside.** Dumpster lids and gates closed. **(6) THE TEMPS.** **The last paper "
+            "temp log is filled in and signed before anyone leaves.** **(7) THE CASH.** "
+            f"{deposit_phrase}. **Merry Christmas, team. You earned that 100.**"),
+        4: ("Friday -- Shop Review: Two 95s, Same 5 Points -- Ticket Time",
+            "**(Closed Christmas Day? Read this at Saturday's huddle.)** Pull the board and read it out loud. "
+            f"{shop_phrase}. **Both shops this month scored 95: 12/12 Lunch and 12/16 Dinner.** **Both lost their "
+            "only 5 points on the same question: the food took 8 to 10 minutes.** Service, Quality, Cleanliness "
+            "and Customer Satisfaction were otherwise perfect. **The only thing between us and two more 100s "
+            "is speed.** **(1) CALL IT AT 6.** **Whoever runs the board calls out every ticket at 6 minutes.** "
+            "**(2) MEAT ON EARLY.** **Patties go on before the order is done**, and the grill stays loaded at "
+            "rush. **(3) ONE PERSON ON THE BOARD.** **Nobody leaves the line at dinner.** **(4) APPS IN TICKET "
+            "ORDER.** The 12/12 complaint was an app order that took **33 minutes.** **Check the app screen every "
+            f"few minutes.** **Where we stand:** {month_ytd_phrase} {mgr_phrase} **Out the door by 8, every "
+            "ticket.**"),
+        5: ("Saturday -- Reopen After Christmas: Restart Right, Then Run Fast",
+            "**We've been closed for a day and a half. Open like it's day one.** **(1) THE RESTART.** **Check "
+            "the walk-in and every cooler temp before you prep anything.** If something was out of temp, "
+            "throw it out. **Check dates on everything left from Thursday.** **(2) THE FRYERS.** **Check and "
+            "filter the oil** before the first drop. **(3) THE SANITIZER.** **65-85 F, tested at open.** **(4) THE "
+            "AM CHECKLIST.** **Signed by 9:00 AM.** **(5) THE RUSH.** The day after Christmas is busy and "
+            "**3rd-party promos run through 12/31.** **Use a dedicated bagger for app and delivery orders.** "
+            "**Uber drivers wait under 5.5 minutes.** **Call each ticket at 6 minutes and get it out by 8.** "
+            "**(6) GIFT CARDS + BONUS CARDS.** **$10 Bonus Cards: key them in, 1 per order.** **Never take a gift "
+            "card number over the phone.** **(7) THE 4 PM CHECK.** **Tablet alarm at 4: check the hot dogs and "
+            f"meats and pull anything expired.** **(8) THE MONEY.** {labor_phrase}. **Check it every hour.** "
+            "**Cut during a real lull, never at close.**"),
+        6: ("Sunday -- Finish the Year Strong: Cash Logged, Permit Renewed, New Year's Ready",
+            "**One more week in 2026.** Finish it clean. **(1) THE CASH.** **No closing counts were logged on "
+            "12/15 or 12/16.** **Every night gets logged on the Safe & Drawer page, no skipped nights.** "
+            f"{deposit_phrase}. Banks are **Safe $700, Drawer 1 $200, Drawer 2 $200.** **(2) THE PERMIT.** **The "
+            "health permit expires THURSDAY 12/31.** Renew it online or call 502-574-6650. **(3) THE HOURS.** "
+            "**New Year's Eve and New Year's Day are regular hours.** **Switch ezCater back from the Christmas "
+            "hours.** **PFG's Thursday truck comes WEDNESDAY 12/30 again.** **(4) THE CERTIFICATION.** **The new "
+            "manager certification process starts Mon 1/4.** Managers in certification **read the new FGU "
+            "material before then.** **(5) THE NEW HIRES.** **Raul is processed and good to start.** Get every "
+            "new hire into FGU. **(6) THE STOCK.** Re-par potatoes, condiments, cups, **shake mix and "
+            f"mix-ins.** Recap: {cogs_phrase}. {labor_phrase}. **Shout-out: Steritech 100 on 12/18, and both "
+            "shops this month at 95. Jeff told the whole district to congratulate this team.** Hand the "
+            "openers a Monday-ready store."),
     }
     biweekly_themes = [
-        ("Even Weeks -- Christmas Week: Labor to 20%, No Overtime, Shake Hacks Every Guest",
-         "**Christmas week.** Short day Thursday (close 4 PM), closed Friday -- **the schedule has to match "
-         "the hours, not last week's.** Brad's 12/6 numbers: **COGS 24.63% (best in the district), crew labor "
-         "22.29% with 7.9 hours of overtime.** This sprint closes the labor gap. **(1) THE HOURS.** Schedule "
-         "built from the CrunchTime forecast; **no early clock-ins, no stay-lates without the MOD.** **(2) THE "
-         "HOURLY CHECK.** Labor checked **every hour**; cut on a lull, **never the close.** **(3) THE "
-         "OVERTIME.** **Zero.** Anyone near 40 gets flagged to Bobby **before** the shift. **(4) THE BREAKS.** "
-         "30 minutes, taken and punched. **(5) THE SHAKE.** **'Would you like fries, a drink, and a shake with "
-         "that? Try a Shake Hack.'** -- every guest, measured mix-ins, every one rung in. Goal **5 more shakes "
-         "a day.** **(6) THE CLOCK.** Call it at **6 minutes**, under 8 always. **(7) THE CASH.** "
-         f"{deposit_phrase}. Count at open ($700 / $200 / $200), count at close, **log it every night.** "
-         f"**(8) THE MONEY.** {cogs_phrase}. {labor_phrase}."),
-        ("Odd Weeks -- Site Visit Fix Week: Labels, 4 PM Check, AM Checklist by 9",
-         "**Jeff's Dec 10-11 visit is this week's playbook.** Nothing he found should be there the next time "
-         "someone walks in -- **Steritech, Jeff, or a secret shopper.** **(1) THE AM CHECKLIST.** **Signed by "
-         "9:00 AM, every day** -- it was still open at 10:30 on 12/11. **(2) THE LABELS.** **Correct product, "
-         "correct status ('In Use'), bread 6 days from the truck, 'Used First' on every opened bag.** **(3) THE "
-         "4 PM ALARM.** Tablet alarm set; **hot dogs and meats checked and pulled.** **(4) THE COLD CHAIN.** "
-         "**Tomatoes and strawberries stay in the walk-in until right before open.** **(5) THE SANITIZER.** "
-         "**65-85 F, tested at open and mid-shift.** **(6) THE HIDDEN DIRT.** Under walk-in racks, inside trash "
-         "cans, chef base + gaskets, behind the dress station, the hot-table drain. **(7) THE PROBES.** **Ship "
-         "both to ThermoWorks (RMA N357291)** -- **paper temp logs every hour** until they're back. **(8) THE "
-         f"STANDARD.** Two dinner 100s in a row -- **87% is the line.** {deposit_phrase}."),
+        ("Even Weeks -- Christmas Week: Out by 8 Minutes, Labor to 20%, Close It Like a 100",
+         "**Christmas week.** We close at 4 PM Thursday and stay closed Friday. **Three numbers this week.** "
+         "**(1) TICKET TIME.** **Both shops this month scored 95, and both lost their only points because the "
+         "food took 8-10 minutes.** **Call it at 6. Out by 8. Meat on early, one person on the board, app "
+         "orders in ticket order.** **(2) LABOR.** **Wednesday 12/16 ran 24.53%.** **No early clock-ins, check "
+         "labor hourly, cut during the lull (never at close), zero overtime.** **The schedule matches the "
+         "holiday hours.** **(3) THE STANDARD.** **Steritech 12/18 was a 100 with 0 critical and 0 "
+         "non-critical.** **Close Christmas Eve so Saturday's opener walks into a 100 store.** Everything "
+         "wrapped and dated, gaskets wiped, no standing water, trash cans cleaned. **(4) THE CASH.** "
+         f"{deposit_phrase}. **Count at open and at close, and log it every night.** **(5) THE MONEY.** "
+         f"{cogs_phrase}. {labor_phrase}."),
+        ("Odd Weeks -- New Year Week: Hold the 100, Beat 8 Minutes, Certification-Ready by Jan 4",
+         "**We start 2027 as a 100 store.** Steritech gave us a 100 on 12/18 and Jeff told the whole district. "
+         "**Keep it that way every day, not just audit day.** **(1) THE AM CHECKLIST.** **Signed by 9:00 AM, "
+         "every day.** **(2) THE LABELS.** **Right product and right status. Bread is good for 6 days from the "
+         "truck, and every opened bag gets a 'Used First' label.** **(3) THE 4 PM ALARM.** **Hot dogs and meats "
+         "get checked and pulled.** **(4) THE SANITIZER.** **65-85 F at open and at mid-shift.** **(5) TICKET "
+         "TIME.** **Our last two shops lost points only on speed (8-10 minutes).** **Call it at 6 and get it "
+         "out by 8. The next shop could be a 100.** **(6) THE CALENDAR.** **Health permit renewed by 12/31.** "
+         "**New Year's hours are regular.** **The PFG truck comes Wednesday 12/30.** **The new manager "
+         "certification starts 1/4, so read the FGU material now.** **(7) THE STANDARD.** **87% is the line "
+         f"for every shift.** {deposit_phrase}."),
     ]
 
     rot_title, rot_body = rotating_ideas[dow]
