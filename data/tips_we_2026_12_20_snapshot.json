@@ -1,0 +1,133 @@
+{
+  "weekEnding": "12/20/2026",
+  "weekStart": "12/14/2026",
+  "chargedTips": 821.75,
+  "poolHours": 469.11,
+  "tipsPerHour": 1.7517,
+  "sumPayout": 821.74,
+  "delta": -0.01,
+  "payouts": {
+    "Brown, Cortez": {
+      "hours": 37.04,
+      "payout": 64.88,
+      "employeeId": 1472868,
+      "employeeNumber": "E2065352109",
+      "positionCode": 5,
+      "positionName": "Shift Leader-Hourly"
+    },
+    "Campbell, Alexandra": {
+      "hours": 35.48,
+      "payout": 62.15,
+      "employeeId": 1512153,
+      "employeeNumber": "E2065356898",
+      "positionCode": 5,
+      "positionName": "Shift Leader-Hourly"
+    },
+    "Cureton, Madison": {
+      "hours": 40.45,
+      "payout": 70.86,
+      "employeeId": 860503,
+      "employeeNumber": "E2065266168",
+      "positionCode": 5,
+      "positionName": "Shift Leader-Hourly"
+    },
+    "Gonzalez Cardero, Ailen": {
+      "hours": 19.51,
+      "payout": 34.18,
+      "employeeId": 885532,
+      "employeeNumber": "E2065283102",
+      "positionCode": 1,
+      "positionName": "2. Crew"
+    },
+    "Gray, Daiden": {
+      "hours": 25.28,
+      "payout": 44.28,
+      "employeeId": 1560661,
+      "employeeNumber": "E2065361085",
+      "positionCode": 1,
+      "positionName": "2. Crew"
+    },
+    "Hamilton, Jaylon": {
+      "hours": 2.55,
+      "payout": 4.47,
+      "employeeId": 891947,
+      "employeeNumber": "E1731287671",
+      "positionCode": 5,
+      "positionName": "Shift Leader-Hourly"
+    },
+    "Henry, Lidy": {
+      "hours": 47.83,
+      "payout": 83.78,
+      "employeeId": 336368,
+      "employeeNumber": "1911737",
+      "positionCode": 1,
+      "positionName": "2. Crew"
+    },
+    "Hernandez Rodriguez, Maylin": {
+      "hours": 38.69,
+      "payout": 67.77,
+      "employeeId": 891008,
+      "employeeNumber": "E2065286918",
+      "positionCode": 1,
+      "positionName": "2. Crew"
+    },
+    "Kamara, Emanuela": {
+      "hours": 31.67,
+      "payout": 55.48,
+      "employeeId": 1329622,
+      "employeeNumber": "E2065340844",
+      "positionCode": 1,
+      "positionName": "2. Crew"
+    },
+    "Llorente Mejias, Francisco": {
+      "hours": 40.47,
+      "payout": 70.89,
+      "employeeId": 898843,
+      "employeeNumber": "E2065292376",
+      "positionCode": 1,
+      "positionName": "2. Crew"
+    },
+    "Lucey, Vicki": {
+      "hours": 42.11,
+      "payout": 73.76,
+      "employeeId": 375652,
+      "employeeNumber": "E047592186",
+      "positionCode": 5,
+      "positionName": "Shift Leader-Hourly"
+    },
+    "Muradas, Samuel": {
+      "hours": 18.76,
+      "payout": 32.86,
+      "employeeId": 1560872,
+      "employeeNumber": "E2065361099",
+      "positionCode": 1,
+      "positionName": "2. Crew"
+    },
+    "Pirtle, Anthony": {
+      "hours": 29.1,
+      "payout": 50.98,
+      "employeeId": 1391230,
+      "employeeNumber": "E2065345128",
+      "positionCode": 5,
+      "positionName": "Shift Leader-Hourly"
+    },
+    "Trujillo, Rodolfo": {
+      "hours": 36.2,
+      "payout": 63.41,
+      "employeeId": 1537885,
+      "employeeNumber": "E2065359120",
+      "positionCode": 1,
+      "positionName": "2. Crew"
+    },
+    "Valentin, Katherine": {
+      "hours": 23.97,
+      "payout": 41.99,
+      "employeeId": 1514134,
+      "employeeNumber": "E2065357246",
+      "positionCode": 1,
+      "positionName": "2. Crew"
+    }
+  },
+  "gmHours": 40.34,
+  "gmNote": "1 day of PTO"
+}
