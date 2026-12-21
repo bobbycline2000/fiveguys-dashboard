@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "current_month": "2026-12",
   "current_month_label": "December 2026",
   "store_avg_month": 96.7,
@@ -82,14 +82,6 @@
       "ytd_n": 7
     },
     {
-      "first": "Mykenize",
-      "name": "Mykenize Milledge",
-      "month_avg": null,
-      "month_n": 0,
-      "ytd_avg": 87.5,
-      "ytd_n": 11
-    },
-    {
       "first": "Lidy",
       "name": "Lidy Henry",
       "month_avg": 95.0,
@@ -120,14 +112,6 @@
       "month_n": 3,
       "ytd_avg": 83.6,
       "ytd_n": 37
-    },
-    {
-      "first": "Javeh",
-      "name": "Javeh Goodman",
-      "month_avg": null,
-      "month_n": 0,
-      "ytd_avg": 83.4,
-      "ytd_n": 8
     },
     {
       "first": "Robert",
