@@ -1,17 +1,17 @@
 {
   "meta": {
     "store_id": "2065",
-    "anchor_date": "2026-12-19",
-    "days_seen_total": 214,
-    "days_in_week": 6,
+    "anchor_date": "2026-12-20",
+    "days_seen_total": 215,
+    "days_in_week": 7,
     "days_in_month": 29,
     "days_in_quarter": 68,
-    "generated": "2026-12-20T15:50:44"
+    "generated": "2026-12-21T19:42:28"
   },
   "week": {
     "required_pct_avg": 100.0,
     "lists_at_100_avg": 9.0,
-    "days": 6
+    "days": 7
   },
   "month": {
     "required_pct_avg": 93.7,
@@ -19,8 +19,8 @@
     "days": 29
   },
   "quarter": {
-    "required_pct_avg": 94.2,
-    "lists_at_100_avg": 8.4,
+    "required_pct_avg": 94.3,
+    "lists_at_100_avg": 8.5,
     "days": 68
   }
 }
