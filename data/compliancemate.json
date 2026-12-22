@@ -1,12 +1,12 @@
 {
   "meta": {
-    "date": "2026-12-20",
-    "generated": "12/21/2026 at 07:56 PM",
+    "date": "2026-12-21",
+    "generated": "12/22/2026 at 05:24 PM",
     "location": "2065",
     "status": "ok",
     "source": "api"
   },
-  "overall_pct": 53,
+  "overall_pct": 55,
   "lists": [
     {
       "name": "11AM: Time and Temp",
@@ -55,8 +55,8 @@
     },
     {
       "name": "Pre Open",
-      "pct": 0,
-      "raw": "Pre Open\n0% | 0%"
+      "pct": 41,
+      "raw": "Pre Open\n41% | 39%"
     },
     {
       "name": "Shift Change",
