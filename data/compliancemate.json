@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-21",
-    "generated": "12/22/2026 at 05:41 PM",
+    "date": "2026-12-22",
+    "generated": "12/23/2026 at 12:50 AM",
     "location": "2065",
     "status": "ok",
     "source": "api"
@@ -49,14 +49,19 @@
       "raw": "PM Pre-Shift Check\n100% | 100%"
     },
     {
+      "name": "Tuesday Milkshake Cleaning Check",
+      "pct": 100,
+      "raw": "Tuesday Milkshake Cleaning Check\n100% | 100%"
+    },
+    {
       "name": "Closing Checklist",
       "pct": 100,
       "raw": "Closing Checklist\n100% | 100%"
     },
     {
       "name": "Pre Open",
-      "pct": 41,
-      "raw": "Pre Open\n41% | 39%"
+      "pct": 0,
+      "raw": "Pre Open\n0% | 0%"
     },
     {
       "name": "Shift Change",
