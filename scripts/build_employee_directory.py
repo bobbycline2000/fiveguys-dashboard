@@ -28,7 +28,7 @@ EMPLOYEES = [
     ("Robert Muncy Jr",            "(PHONE PENDING)", "Crew"),
     ("Rodolfo Trujillo",           "(786) 494-9911", "Crew"),
     ("Samuel Muradas",             "(305) 458-0475", "Crew"),
-    ("Raul Guerrero",              "(502) 718-7415", "Starting"),
+    ("Raul Guerrero",              "(502) 718-7415", "Crew"),
     ("Laura Logan",                "(502) 379-2480", "Crew"),
 ]
 
