@@ -366,6 +366,11 @@ sched_hrs_today = f"{sched['today']['scheduled_hours']:.1f}" if (sched and sched
 if sales_summary and sales_summary.get("net_sales"):
     _pb_net = sales_summary["net_sales"]
     sales_net = f"${_pb_net:,.0f}"
+    # The date-chip must match the day the sales card shows. When CrunchTime is
+    # behind (login/posting failure) Par Brink is newer, so use its date.
+    _pb_date = str(sales_summary.get("meta", {}).get("report_date") or "")
+    if _pb_date > str(report_date_str or ""):
+        header_date_chip = datetime.strptime(_pb_date, "%Y-%m-%d").strftime("%A, %B %d &nbsp;%Y").replace(" 0", " ")
 else:
     _pb_net = latest["sales"]["net"] or 0
     sales_net = f"${_pb_net:,.0f}"
@@ -691,7 +696,10 @@ if cogs and cogs.get("items"):
         "Food Cost top 3 variance items",
         flags=DOTALL)
 
-    week_lbl = f'{cogs["meta"]["week_start"][5:].replace("-","/")}–{cogs["meta"]["week_end"][5:].replace("-","/")}'
+    # Items can come from an earlier week than the headline % (inventory lag).
+    _vs = cogs["meta"].get("variance_week_start") or cogs["meta"]["week_start"]
+    _ve = cogs["meta"].get("variance_week_end") or cogs["meta"]["week_end"]
+    week_lbl = f'{_vs[5:].replace("-","/")}–{_ve[5:].replace("-","/")}'
     rep(r'(<div class="ctrl-section-lbl"><span>Top 3 Variance Items</span><span class="goal-tag">)[^<]*(</span></div>)',
         rf'\g<1>{week_lbl}\g<2>',
         "variance week label")

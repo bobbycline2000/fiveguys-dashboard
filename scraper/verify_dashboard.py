@@ -69,13 +69,13 @@ def _load_latest_parbrink(report: str):
 
 
 def _pb_is_current(pb_data, ct_report_date: str) -> bool:
-    """True if Par Brink report_date is within 1 day of the CrunchTime report_date."""
+    """True if Par Brink report_date is newer than, or within 1 day of, CrunchTime's."""
     if not pb_data or not ct_report_date:
         return False
     try:
         pb_d = date.fromisoformat(pb_data.get("meta", {}).get("report_date", ""))
         ct_d = date.fromisoformat(ct_report_date)
-        return abs((pb_d - ct_d).days) <= 1
+        return (pb_d - ct_d).days >= -1
     except (ValueError, TypeError):
         return False
 
@@ -136,6 +136,10 @@ def main():
 
     # Check 3: the report_date's day name is in the date-chip
     report_date = data.get("meta", {}).get("report_date")
+    # Mirror wire_dashboard.py: the chip follows Par Brink when it is newer.
+    pb_date = str((pb_sales or {}).get("meta", {}).get("report_date") or "")
+    if report_date and (pb_sales or {}).get("net_sales") and pb_date > report_date:
+        report_date = pb_date
     if report_date:
         try:
             rpt_dt = datetime.strptime(report_date, "%Y-%m-%d")
