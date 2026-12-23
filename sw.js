@@ -1,7 +1,7 @@
 // Five Guys 2065 Ops — service worker
 // Cache-first for app shell, network-first for data so live numbers stay fresh.
 
-const VERSION = 'fg-2065-ops-45e1f7dfea-2026-12-23';
+const VERSION = 'fg-2065-ops-5d2a6a1460-2026-12-23';
 const SCOPE = '/fiveguys-dashboard';
 
 // App-shell files we want available offline.
