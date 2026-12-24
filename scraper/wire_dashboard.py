@@ -716,7 +716,8 @@ KPI_SUB_OPEN = r'<div class="kpi-sub[^"]*"[^>]*>'
 # $127,634 instead of ~$32K WTD). If CT net_week > 5x today's Par Brink net, treat as garbage.
 _ct_net_week = latest['sales'].get('net_week')
 _ct_net_week_sane = (
-    _ct_net_week is not None
+    not _ct_stale
+    and _ct_net_week is not None
     and (_pb_net == 0 or _ct_net_week <= _pb_net * 14)  # max ~2 weeks of sales
     and _ct_net_week < 100_000  # hard cap: no single-store WTD should exceed $100K
 )
@@ -730,8 +731,13 @@ _ct_ly_week = latest['sales'].get('ly_week')
 sales_ly_week = "—" if (_ct_stale or _ct_ly_week is None) else f"${_ct_ly_week:,.0f}"
 _ct_fc_week = latest['sales'].get('forecast_week')
 sales_forecast_week = "—" if (_ct_stale or _ct_fc_week is None) else f"${_ct_fc_week:,.0f}"
-_pg_week = latest['sales'].get('per_guest_week')
+_pg_week = None if _ct_stale else latest['sales'].get('per_guest_week')
 per_guest_week = f"${_pg_week:.2f}" if _pg_week is not None else "—"
+# No current CrunchTime figure: compute Sales / Guest from Par Brink (net / guests).
+if per_guest == "—" and sales_summary and sales_summary.get("net_sales") and sales_summary.get("guest_count"):
+    per_guest = f"${sales_summary['net_sales'] / sales_summary['guest_count']:.2f}"
+if per_guest_week == "—" and rollups and rollups.get("week", {}).get("sales_per_guest"):
+    per_guest_week = f"${rollups['week']['sales_per_guest']:.2f}"
 
 # Month / Quarter rollup-derived strings (data-month / data-quarter attrs)
 if rollups:
