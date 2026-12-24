@@ -2424,10 +2424,10 @@
     "d1_mid": 200,
     "d2_mid": 200,
     "safe_close": 634,
-    "d1_close": 0,
+    "d1_close": 200,
     "d2_close": 0,
     "ct_os": 0,
     "notes": "",
-    "submitted_at": "2026-12-24T03:42:05.548Z"
+    "submitted_at": "2026-12-24T03:42:08.107Z"
   }
 ]
