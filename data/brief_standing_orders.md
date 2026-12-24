@@ -1,12 +1,12 @@
 ## 📌 Standing Orders — Every Manager, Every Shift
 
-*These stay in the brief every day until they're done or expire. Last updated 2026-12-23 by the daily brief audit.*
+*These stay in the brief every day until they're done or expire. Last updated 2026-12-24 by the daily brief audit.*
 
 **Jeff's 12/10–11 visit (Jeff 12/11): do these every day.** (1) **Check every label and expiration date twice before 9 AM** (cut vs whole jalapeño, In Use vs Not in Use). (2) **Every opened bread bag gets a "Used First" label; bread expires 6 days from the truck date.** (3) **4 PM tablet alarm: pull expired hot dogs and meat** (closers too). (4) **AM checklist done by 9 AM, no exceptions** (it was open at 10:30). (5) **Sanitizer 65–85°F** (it was too cold). (6) Clean chef base + gaskets, the drain under the hot table, trash can insides, behind the dress station, under the walk-in racks. (7) **Ecolab came 12/16: check the sanitizer dispenser gives HOT water now; still cold? call Ecolab back.** (8) Fix the soap dispenser by expo, put outlet covers under the fry dump, toss melted/cracked utensils. Tomatoes stay in the walk-in until just before open; shake strawberries on the bottom of the cooler. Openers: tell the closers what you're watching. Keep the **ICE OUT OF ORDER** sign up until the machine is fixed.
 
 **Holidays**
-- **Christmas Eve: close at 4 PM. Christmas Day: closed.** Olo and delivery apps switch automatically. **ezCater does NOT: set the holiday hours in the ezCater Manager Tool.** **New Year's Eve and Day: regular hours.**
-- **PFG truck, both holiday weeks (PFG 12/14): this week's Thursday truck comes TODAY, WED 12/23. Next week's comes WED 12/30.** Monday trucks don't change. **Get the 12/30 order in by 11 AM on order day.** Jeff 12/16: we had near misses at Thanksgiving, double-check the order day. PFG is closed 12/25–26.
+- **TODAY, Christmas Eve: close at 4 PM. Christmas Day (Fri): closed.** Olo and delivery apps switch automatically. **ezCater does NOT: set the holiday hours in the ezCater Manager Tool.** **New Year's Eve and Day: regular hours.**
+- **PFG truck (PFG 12/14): no truck today, it was moved to Wed 12/23. Not checked in yet? Do it before close. Next week's Thursday truck comes WED 12/30.** Monday trucks don't change. **Get the 12/30 order in by 11 AM on order day.** Jeff 12/16: we had near misses at Thanksgiving, double-check the order day. PFG is closed 12/25–26.
 - **Holiday bread (Patty Press 12/14): new routes are already in BOSS. Order every day of the holiday week by hand, in the right amounts, before our bakery's deadline** (some bakeries moved it up; after the deadline orders can't be added, changed or canceled).
 
 **Promotions**
@@ -32,7 +32,7 @@
 - **New certification process starts Jan 4:** managers in certification read the new FGU materials before then.
 
 **Open Items at Dixie**
-- **CrunchTime and store email logins stopped working for the brief on Tue 12/22.** Until Bobby fixes them, sales, labor, schedule and deposit numbers here may be old, and new emails may be missing. **Check CrunchTime and the fg2065 inbox yourself every shift.** Two emails the brief could not read: **Patty Press (week of 12/21)** and **"Secret Shopper Winners 12.10-12.16."** Open both.
+- **CrunchTime and store email logins stopped working for the brief on Tue 12/22.** Until Bobby fixes them, sales, labor, schedule and deposit numbers here may be old, and **no new email since midday 12/22 has been read into this brief.** **Check CrunchTime and the fg2065 inbox yourself every shift.** Two emails the brief could not read: **Patty Press (week of 12/21)** and **"Secret Shopper Winners 12.10-12.16."** Open both.
 - **Saturday 12/19 deposit ($896 book cash) was NOT entered in CrunchTime when we last checked** (Mon 12/21, 6:35 AM). **Look it up in CrunchTime. If it's still missing, find the 12/19 bag and enter it today.** Bag not in the safe? **Tell Bobby now.** **PFG REFUSED salt + pepper packets (G8140, G8182, "not approved, locked") for the 12/22 truck: count what we have; buy locally or ask Jeff before we run out.**
 - **Guest complaint, Marketforce L3 case #5Z7NZL (Sat 12/12 dinner):** app order at 4:18 PM took 33 minutes; six later guests got food first; guest said the crew was "kicking it." Sent to Brad, Jeff and corporate. **Open the case, follow up with the guest and close it.** Make app orders **in ticket order**, and check the app screen every few minutes at dinner.
 - **Last two secret shops: 95% (12/12 Lunch) and 95% (12/16 Dinner).** Find the missed points and fix them. **11/25 Lunch scored 20%.** **Debrief Alexandra, Vicki, Lidy and Rodolfo if not done.** Greet, upsell fries/drink/shake, tickets under 6 minutes.

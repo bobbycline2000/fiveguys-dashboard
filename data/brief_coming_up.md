@@ -1,6 +1,6 @@
 - **Shake Hacks live Dec 7 – Jan 24.** Still no replacement register panel? Contact Alyssa Murrell Ruiz.
-- **Today, Wed 12/23:** PFG truck comes (not Thursday). **Wed 12/30:** same again, order in by 11 AM. Holiday bread: order the whole week by hand in BOSS.
-- **Thu 12/31:** health permit renewal deadline. **Thu 12/24 Christmas Eve: close 4 PM. Fri 12/25: closed** (set ezCater hours by hand).
-- **Mon 1/4:** new manager certification process takes effect.
+- **Today, Thu 12/24, Christmas Eve: close 4 PM. Fri 12/25: closed** (set ezCater hours by hand).
+- **Wed 12/30:** PFG truck comes (not Thursday), order in by 11 AM. Holiday bread: order the whole week by hand in BOSS.
+- **Thu 12/31:** health permit renewal deadline. **Mon 1/4:** new manager certification process takes effect.
 - **Costs:** ground beef down again Dec 16–31; Cintas aprons + towels cheaper; potato freight +12% through Feb 28; Q1 fuel surcharge forecast up ~$173; Coca-Cola up 3–4% Jan 1.
 - **2027 sales calendar** (comes in the holiday signage package): keep it posted in the office.
