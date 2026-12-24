@@ -2422,12 +2422,12 @@
     "d2_open": 200,
     "safe_mid": 634,
     "d1_mid": 200,
-    "d2_mid": 0,
+    "d2_mid": 200,
     "safe_close": 0,
     "d1_close": 0,
     "d2_close": 0,
     "ct_os": 0,
     "notes": "",
-    "submitted_at": "2026-12-24T03:42:00.549Z"
+    "submitted_at": "2026-12-24T03:42:02.888Z"
   }
 ]
