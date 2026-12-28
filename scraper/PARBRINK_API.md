@@ -30,8 +30,8 @@
 
 ### Credentials (verified 2026-04-23, used in production scripts)
 - Username: `fg2065@estep-co.com`
-- Password: `Muscle426$$` (TWO dollar signs — single-$ fails, corrected 2026-04-23)
-- Stored in `.env` of `github/fiveguys-dashboard` and inline in `scraper/bulk_pull_brink_history.py`
+- Password: `PARBRINK_PASSWORD` in `.env` (never write the value in this public repo)
+- Stored in `.env` of `github/fiveguys-dashboard`; the scripts read it from there
 
 ### Login flow (no MFA)
 ```

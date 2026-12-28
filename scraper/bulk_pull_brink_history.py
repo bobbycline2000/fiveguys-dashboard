@@ -40,6 +40,20 @@ import os as _os
 _localappdata = _os.environ.get("LOCALAPPDATA") or str(Path.home() / ".cache")
 PROFILE_DIR = Path(_localappdata) / "scg-brink-profile"
 
+def _brink_password() -> str:
+    """PARBRINK_PASSWORD from the environment, else .env. Never hard-code it: this repo is public."""
+    pw = _os.environ.get("PARBRINK_PASSWORD")
+    env_path = ROOT / ".env"
+    if not pw and env_path.exists():
+        for line in env_path.read_text(encoding="utf-8-sig").splitlines():
+            k, _, v = line.strip().partition("=")
+            if k.strip() == "PARBRINK_PASSWORD":
+                pw = v.strip().strip('"').strip("'")
+    if not pw:
+        sys.exit("ERROR: PARBRINK_PASSWORD is not set (.env or environment).")
+    return pw
+
+
 REPORT_URL = "https://admin5.parpos.com/Reports/Report/HourlySalesAndLabor/"
 
 ROW_RE = re.compile(
@@ -134,7 +148,7 @@ def main():
                 ctx.close()
                 sys.exit(1)
             page.locator("input#Username, input#username").first.fill("fg2065@estep-co.com")
-            page.locator("input#Password, input#password").first.fill("Muscle426$$")
+            page.locator("input#Password, input#password").first.fill(_brink_password())
             page.locator("button:has-text('Continue'), input[type=submit], #submitLogin").first.click()
             page.wait_for_load_state("networkidle", timeout=30000)
             if "/Public/Login" in page.url:

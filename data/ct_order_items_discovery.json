@@ -11,7 +11,7 @@
     "method": "POST",
     "status": 200,
     "phase": "login",
-    "request_body": "{\"username\":\"BOBBY.CLINE\",\"password\":\"Muscle426$\",\"language\":null}",
+    "request_body": "{\"username\":\"BOBBY.CLINE\",\"password\":\"REDACTED\",\"language\":null}",
     "response_truncated": "{\"success\":true,\"contentMap\":{}}",
     "response_full_length": 32
   },

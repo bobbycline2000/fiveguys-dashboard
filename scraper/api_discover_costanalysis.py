@@ -46,6 +46,7 @@ async def on_response(response):
         request = response.request
         try: req_body = request.post_data
         except Exception: req_body = None
+        if req_body and "password" in req_body.lower(): req_body = "[REDACTED login body]"
 
         entry = {
             "method": request.method, "status": response.status,

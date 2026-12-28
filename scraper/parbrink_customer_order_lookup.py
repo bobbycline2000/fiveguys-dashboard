@@ -68,7 +68,9 @@ def _load_env() -> tuple[str, str]:
             k, v = line.split("=", 1)
             os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
     username = os.environ.get("BRINK_USERNAME", "fg2065@estep-co.com")
-    password = os.environ.get("BRINK_PASSWORD", "Muscle426$$")
+    password = os.environ.get("BRINK_PASSWORD") or os.environ.get("PARBRINK_PASSWORD")
+    if not password:
+        sys.exit("ERROR: PARBRINK_PASSWORD is not set (.env or environment).")
     return username, password
 
 
