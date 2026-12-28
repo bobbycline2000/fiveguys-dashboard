@@ -1,17 +1,20 @@
 {
   "meta": {
     "store": "2065",
-    "week_start": "2026-12-14",
-    "week_end": "2026-12-20",
-    "week_label": "12/14-12/20",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "week_label": "12/21-12/27",
     "month": "December",
-    "generated": "2026-12-21T21:26:50",
-    "notes": []
+    "generated": "2026-12-28T23:11:44",
+    "notes": [
+      "Brink sales cover 2/7 days",
+      "COGS week is 2026-12-14\u20132026-12-20 (source lag)"
+    ]
   },
   "sales": {
-    "forecast": 34603,
-    "net_sales": 35922.11,
-    "over_under": 1319.11
+    "forecast": 29052,
+    "net_sales": 8034.32,
+    "over_under": -21017.68
   },
   "food_cost": {
     "cogs_pct": 20.8,
@@ -27,17 +30,17 @@
     ]
   },
   "labor": {
-    "hourly_labor_pct": 18.38,
+    "hourly_labor_pct": 22.54,
     "labor_all_in_pct": null,
     "labor_no_salary_pct": null,
-    "ot_hours": 10.86,
+    "ot_hours": 0.0,
     "qtd_labor_pct": null,
     "qtd_labor_no_salary_pct": null,
-    "labor_hours": 519.87,
+    "labor_hours": 148.1,
     "cogs_labor_all_in_pct": null
   },
   "tips": {
-    "charged_tips": 821.75
+    "charged_tips": 581.64
   },
   "food_safety": {
     "steritech_pct": null,
