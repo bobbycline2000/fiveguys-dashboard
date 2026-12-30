@@ -389,9 +389,16 @@ def main():
         return 0
     after = write(H, header, rows)
     hist = json.loads(HIST.read_text(encoding="utf-8")) if HIST.exists() else {}
-    hist[sun.isoformat()] = {"red": [l for _, l, _, _ in reds], "rows": rows, "written": dt.datetime.now().isoformat(timespec="minutes")}
+    old = hist.get(sun.isoformat()) or {}
+    vals = synopsis_column(H, sun)[0]
+    hist[sun.isoformat()] = {"red": [l for _, l, _, _ in reds], "rows": rows, "written": dt.datetime.now().isoformat(timespec="minutes"),
+                             "values": vals, "ot": ot_by_employee(jar, sun - dt.timedelta(6)),
+                             **({"sent": old["sent"]} if old.get("sent") else {})}
     HIST.write_text(json.dumps(hist, indent=1), encoding="utf-8")
     print(f"\nWROTE '{TAB}' ({len(after['values'])} rows). History -> {HIST.name}")
+    # Bobby 2026-12-30: red items also go to Jeff (email) and the shift leaders (Teamworx).
+    # This only BUILDS both messages; skills/weekly-synopsis-fill.md Step 3 sends them.
+    subprocess.run([sys.executable, str(ROOT / "scraper" / "build_synopsis_poa.py"), SYN.f(sun)], cwd=ROOT)
     return 0
 
 
