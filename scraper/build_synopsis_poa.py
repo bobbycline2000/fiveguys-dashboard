@@ -150,7 +150,7 @@ def jeff_email(sun, grp, src, hist):
     body = f"""<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#222">
 <div style="background:#DA291C;color:#fff;padding:10px 14px;font-weight:bold">KY-2065 Dixie Highway: Plan of Action, week ending {d(sun)}</div>
 <p>Jeff,</p>
-<p>Here is my plan for the {n} item{'s' if n != 1 else ''} in red on this week's synopsis. I'm reviewing it with my shift leaders this week,
+<p>Here is my plan for the {n} item{'s' if n != 1 else ''} in red on this week's synopsis. I'm going over it with my shift leaders in person and by group text,
 and the full version is on the 2065 Dixie Hwy tab of your action plan sheet.</p>
 <table style="border-collapse:collapse;font-size:13px">
 <tr style="background:#002855;color:#fff"><th style="{th}">Area</th><th style="{th}">Result</th><th style="{th}">Plan</th><th style="{th}">Due</th></tr>
@@ -180,10 +180,10 @@ def teamworx_posts(sun, grp, src):
         if es:
             return (f"Líderes de turno: esto salió en rojo en el reporte de la semana que terminó el {sun.day} de {MES[sun.month - 1]}, "
                     "y este es nuestro plan.\n\n" + "\n\n".join(out) +
-                    "\n\nLéanlo antes de su próximo turno. Lo repasamos juntos esta semana. Si algo les impide hacerlo, díganme.\n\n- Bobby")
+                    "\n\nLéanlo antes de su próximo turno. Lo repaso con ustedes en persona cuando trabajemos juntos, y pueden hacer preguntas en el grupo de texto.\n\n- Bobby")
         return (f"Shift leaders: these came up red on our synopsis for the week ending {sun.month}/{sun.day}, and this is our plan.\n\n"
                 + "\n\n".join(out) +
-                "\n\nRead this before your next shift. We'll go over it together this week. If something is in your way, tell me.\n\n- Bobby")
+                "\n\nRead this before your next shift. I'll go over it with you in person when we work together, and you can ask questions in the group text.\n\n- Bobby")
     en, es = side(False), side(True)
     both = en + "\n\n---\n\n" + es
     if len(both) <= TW_LIMIT:
