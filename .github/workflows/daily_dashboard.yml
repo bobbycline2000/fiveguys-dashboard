@@ -330,10 +330,10 @@ jobs:
         continue-on-error: true
         run: python scraper/build_shop_performance.py
 
-      # ── 5b3c. Build Shop_Tracker_2065_2026.xlsx for download ──────────────
+      # ── 5b3c. Build Shop_Tracker_2065_<year>.xlsx for download ────────────
       # Reads shops.json + shop_onshift_2026.json, emits the Excel tracker with
       # monthly tabs Jan→current, Manager/Crew sections, plus Q1-Q4 Summary tabs.
-      # The dashboard sidebar links to this file.
+      # One file per year; the script points the sidebar links at the newest.
       - name: Build Shop Tracker Excel
         continue-on-error: true
         env:
@@ -601,7 +601,7 @@ jobs:
           # data/labor_today.json (and everything else on the line) for weeks
           # whenever data/cm_results_source.html was absent — root cause of the
           # "Labor % dashboard.html does NOT contain X%" backup-run FAIL emails.
-          for f in dashboard.html district.html Shop_Tracker_2065_2026.xlsx safe_drawer.html safe_drawer_log.xlsx safe_drawer_log.pdf data/latest.json data/labor_today.json data/compliancemate.json data/period_rollups.json data/compliance_rollups.json data/cash_overshort_history.json data/ct_sales_summary_history.json data/safe_drawer_log.json data/cm_results_source.html data/cm_page_text.txt data/team_notes.json data/forecast_by_day.json data/forecast_history.json data/fgu_training.json data/fgu_reconciliation.json data/fgu_overdue_history.json data/active_roster.json data/shop_performance.json; do
+          for f in dashboard.html district.html Shop_Tracker_2065_*.xlsx safe_drawer.html safe_drawer_log.xlsx safe_drawer_log.pdf data/latest.json data/labor_today.json data/compliancemate.json data/period_rollups.json data/compliance_rollups.json data/cash_overshort_history.json data/ct_sales_summary_history.json data/safe_drawer_log.json data/cm_results_source.html data/cm_page_text.txt data/team_notes.json data/forecast_by_day.json data/forecast_history.json data/fgu_training.json data/fgu_reconciliation.json data/fgu_overdue_history.json data/active_roster.json data/shop_performance.json; do
             git add -- "$f" 2>/dev/null || true
           done
           git add briefs/ || true

@@ -15,7 +15,8 @@ Matches original training-tracker format exactly:
             MTD SCORE = AVERAGE formula, MTD DOLLARS = Python-computed
 
 Bug fixes vs v2:
-  * Year filter: ONLY 2026 (date >= 2026-01-01). Eliminates 2025-Jun bleed-in.
+  * One workbook per calendar year, 2026 onward (Shop_Tracker_<store>_<year>.xlsx).
+    A new year starts its own file at its first shop; sidebar links follow it.
   * Employee scores: integer score value or blank — not "Y" / "N".
   * MTD DOLLARS: $230 / len(on_shift) per 100%-shop worked, summed.
   * Roster: current active list from scripts/build_employee_directory.py.
@@ -24,6 +25,7 @@ Bug fixes vs v2:
 
 import json
 import os
+import re
 from collections import defaultdict
 from datetime import date as dt
 from pathlib import Path
@@ -53,7 +55,12 @@ HERE      = Path(__file__).resolve().parent
 DASH_ROOT = HERE.parent
 DATA_ROOT = DASH_ROOT / "data" / "raw" / "marketforce"
 STORE_ID  = os.environ.get("STORE_ID", "2065")
-OUT       = DASH_ROOT / "Shop_Tracker_2065_2026.xlsx"
+FIRST_YEAR = 2026                                   # no tracker before this year
+LINK_PAGES = ("dashboard.html", "district.html")    # sidebar download links
+
+
+def out_path(year: int) -> Path:
+    return DASH_ROOT / f"Shop_Tracker_{STORE_ID}_{year}.xlsx"
 
 
 def _find_latest_shops_json() -> Path:
@@ -69,7 +76,7 @@ def _find_latest_shops_json() -> Path:
 
 
 SHOPS_JSON = _find_latest_shops_json()
-ONSHIFT_JSON = DATA_ROOT / STORE_ID / "shop_onshift_2026.json"   # built by build_shop_onshift.py
+ONSHIFT_JSON = DATA_ROOT / STORE_ID / "shop_onshift_2026.json"   # built by build_shop_onshift.py; holds ALL shops since 2026-01-01
 
 # Roster is no longer hardcoded: each tab lists exactly the people CrunchTime
 # Employee Time Detail shows on the clock during that month's shop windows
@@ -158,7 +165,7 @@ def compute_mtd_dollars(month_shops: list, raw_by_shop: dict,
 
 # ── Sheet builder ──────────────────────────────────────────────────────────
 
-def build_sheet(wb: Workbook, month_name: str, shops: list,
+def build_sheet(wb: Workbook, month_name: str, year: int, shops: list,
                 raw_by_shop: dict, sections: list) -> None:
     ws = wb.create_sheet(month_name)
     ws.sheet_view.showGridLines = False
@@ -188,7 +195,7 @@ def build_sheet(wb: Workbook, month_name: str, shops: list,
     # ── Row 1: Title ────────────────────────────────────────────────────────
     ws.merge_cells(f"A{r}:{last_col}{r}")
     _set(ws.cell(r, 1),
-         f"SECRET SHOPPER SCORES — {month_name.upper()} 2026",
+         f"SECRET SHOPPER SCORES — {month_name.upper()} {year}",
          bold=True, size=14, fg=WHITE, bg=RED, border=False, h="center")
     ws.row_dimensions[r].height = 28
     r += 1   # → 2
@@ -353,7 +360,7 @@ def build_sheet(wb: Workbook, month_name: str, shops: list,
 QUARTERS = {1: (1, 3), 2: (4, 6), 3: (7, 9), 4: (10, 12)}
 
 
-def build_quarter_sheet(wb: Workbook, q: int, shops: list, onshift: dict) -> None:
+def build_quarter_sheet(wb: Workbook, q: int, year: int, shops: list, onshift: dict) -> None:
     """Per-person quarter breakdown, Managers then Crew."""
     ws = wb.create_sheet(f"Q{q} Summary")
     ws.sheet_view.showGridLines = False
@@ -366,7 +373,7 @@ def build_quarter_sheet(wb: Workbook, q: int, shops: list, onshift: dict) -> Non
 
     r = 1
     ws.merge_cells(f"A{r}:{last}{r}")
-    _set(ws.cell(r, 1), f"SECRET SHOPPER — Q{q} 2026 ({MONTHS[m0][:3]}–{MONTHS[m1][:3]})",
+    _set(ws.cell(r, 1), f"SECRET SHOPPER — Q{q} {year} ({MONTHS[m0][:3]}–{MONTHS[m1][:3]})",
          bold=True, size=14, fg=WHITE, bg=RED, border=False)
     ws.row_dimensions[r].height = 28
     r += 1
@@ -424,19 +431,15 @@ def build_quarter_sheet(wb: Workbook, q: int, shops: list, onshift: dict) -> Non
 
 # ── Main ───────────────────────────────────────────────────────────────────
 
-def build() -> None:
-    shops_data = json.loads(SHOPS_JSON.read_text(encoding="utf-8"))
-    all_shops  = sorted(shops_data["shops"], key=lambda s: s["date"])
-    shops_2026 = [s for s in all_shops if s["date"] >= "2026-01-01"]
-
-    onshift = json.loads(ONSHIFT_JSON.read_text(encoding="utf-8"))
-    missing = [s["job_id"] for s in shops_2026 if s["job_id"] not in onshift]
+def build_year(year: int, shops: list, onshift: dict) -> Path:
+    """One workbook holding only `year`'s shops, so months never mix across years."""
+    missing = [s["job_id"] for s in shops if s["job_id"] not in onshift]
     if missing:
         raise SystemExit(f"Run build_shop_onshift.py first — no on-shift data for {missing}")
     raw_by_shop = {j: [p["name"] for p in v["on_shift"]] for j, v in onshift.items()}
 
     by_month: dict[int, list] = defaultdict(list)
-    for s in shops_2026:
+    for s in shops:
         by_month[int(s["date"][5:7])].append(s)
 
     wb = Workbook()
@@ -450,18 +453,49 @@ def build() -> None:
                 roles[p["name"]] = p["role"]
         sections = [("Manager", sorted(n for n, r_ in roles.items() if r_ == "Manager")),
                     ("CREW",    sorted(n for n, r_ in roles.items() if r_ == "Crew"))]
-        build_sheet(wb, MONTHS[m], month_shops, raw_by_shop, sections)
+        build_sheet(wb, MONTHS[m], year, month_shops, raw_by_shop, sections)
 
     for q, (m0, m1) in QUARTERS.items():
-        q_shops = [s for s in shops_2026 if m0 <= int(s["date"][5:7]) <= m1]
+        q_shops = [s for s in shops if m0 <= int(s["date"][5:7]) <= m1]
         if q_shops:
-            build_quarter_sheet(wb, q, q_shops, onshift)
+            build_quarter_sheet(wb, q, year, q_shops, onshift)
 
-    wb.save(OUT)
-    print(f"Saved: {OUT}  tabs: {wb.sheetnames}")
+    out = out_path(year)
+    wb.save(out)
+    print(f"Saved: {out}  tabs: {wb.sheetnames}")
     for m in sorted(by_month):
         sh = by_month[m]
         print(f"  {MONTHS[m]:12s}: {len(sh):2d} shop(s), {sum(1 for s in sh if s['score'] == 100.0)} x 100%")
+    return out
+
+
+def point_links_to(out: Path) -> None:
+    """Sidebar download links always serve the newest year's tracker."""
+    for page in LINK_PAGES:
+        path = DASH_ROOT / page
+        if not path.exists():
+            continue
+        old = path.read_bytes()
+        new = re.sub(rb"Shop_Tracker_%s_\d{4}\.xlsx" % STORE_ID.encode(), out.name.encode(), old)
+        if new != old:
+            path.write_bytes(new)
+            print(f"{page}: Shop Tracker link -> {out.name}")
+
+
+def build() -> None:
+    shops_data = json.loads(SHOPS_JSON.read_text(encoding="utf-8"))
+    onshift = json.loads(ONSHIFT_JSON.read_text(encoding="utf-8"))
+
+    by_year: dict[int, list] = defaultdict(list)
+    for s in sorted(shops_data["shops"], key=lambda s: s["date"]):
+        if int(s["date"][:4]) >= FIRST_YEAR:
+            by_year[int(s["date"][:4])].append(s)
+
+    out = None
+    for year in sorted(by_year):                    # oldest first; newest gets the link
+        out = build_year(year, by_year[year], onshift)
+    if out:
+        point_links_to(out)
 
 
 if __name__ == "__main__":
