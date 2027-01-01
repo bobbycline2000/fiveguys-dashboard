@@ -171,6 +171,20 @@ With `Accept: text/html` (Python's default), it served the FULL page HTML (29 KB
 **Validated 2026-05-04:** Returns 6 checklists for KY-2065 with names, list IDs, and percentages
 matching the live dashboard exactly.
 
+## Daily Time and Temp PDF (found 2026-12-31)
+
+`GET /groups/{GROUP_ID}/report_service/single_location_report_results?per_page=10` lists the
+generated reports, one per day, about 6:15 AM for the day before. Links whose href contains
+`time_and_temp` are signed S3 PDFs that expire in 24 hours, so fetch the page fresh each time.
+
+- Page 2 has **Elapsed Time** and **Initials** per slot. In the one example seen (2:17) a time under
+  4 minutes is red text (`0xff0000`); 4:06 and 4:10 are black. Initials are blue (`0x0000ff`).
+- Blue values (`0x1c5ef8`) are temps below target. PDF targets are tighter than the entry ranges
+  on the responses page (34-41F vs 20-41F for cold items). Use the PDF's.
+- Text is rotated: in PyMuPDF, x is the row and y is the slot (11AM has the highest y).
+- Raw entry timestamps: `/groups/{GROUP_ID}/locations/{LOCATION_ID}/responses?date=&list_id=`.
+  First-to-last entry matches Elapsed Time. This also makes LATE checks possible.
+
 ## Other endpoints (not yet captured but visible in nav)
 
 These would be the next discovery passes:
