@@ -2455,13 +2455,13 @@
     "d1_open": 200,
     "d2_open": 200,
     "safe_mid": 0,
-    "d1_mid": 0,
+    "d1_mid": 200,
     "d2_mid": 200,
     "safe_close": 0,
     "d1_close": 0,
     "d2_close": 200,
     "ct_os": 0,
     "notes": "",
-    "submitted_at": "2027-01-02T03:36:54.944Z"
+    "submitted_at": "2027-01-02T03:36:57.056Z"
   }
 ]
